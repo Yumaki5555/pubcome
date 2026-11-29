@@ -1,287 +1,287 @@
 {
- "updated": "2026-11-28T12:45+09:00",
+ "updated": "2026-11-29T11:51+09:00",
  "status": {
   "北海道": {
    "url": "https://www.pref.hokkaido.lg.jp/public.html",
    "error": null,
    "open": 9,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "青森県": {
    "url": "https://www.pref.aomori.lg.jp/soshiki/soumu/koho/iken.html",
    "error": null,
    "open": 1,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "岩手県": {
    "url": "https://www.pref.iwate.jp/public_comment/index.html",
    "error": null,
    "open": 36,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "宮城県": {
    "url": "https://www.pref.miyagi.jp/soshiki/kohou/publiccmentitiran.html",
    "error": null,
    "open": 6,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "秋田県": {
    "url": "https://www.pref.akita.lg.jp/pages/genre/12272",
    "error": null,
    "open": 17,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "山形県": {
    "url": "https://www.pref.yamagata.jp/kensei/joho/kocho/publiccomment/index.html",
    "error": null,
    "open": 2,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "福島県": {
    "url": "https://www.pref.fukushima.lg.jp/sec/01010e/koucho1-004.html",
    "error": null,
    "open": 2,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "茨城県": {
    "url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/category/public-comment.html",
    "error": null,
    "open": 8,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "栃木県": {
    "url": "https://www.pref.tochigi.lg.jp/kensei/iken/public-comment/index.html",
-   "error": "HTTP Error 504: Gateway Time-out",
+   "error": null,
    "open": 3,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "群馬県": {
    "url": "https://www.pref.gunma.jp/page/16405.html",
    "error": null,
    "open": 4,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "埼玉県": {
    "url": "https://www.pref.saitama.lg.jp/a0301/kenminc/bosyuu.html",
    "error": null,
    "open": 6,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "千葉県": {
    "url": "https://www.pref.chiba.lg.jp/cate/kt/kenminsanka/ikenboshuu/iken/index.html",
    "error": null,
    "open": 12,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "東京都": {
    "url": "https://www.metro.tokyo.lg.jp/purpose/opinion",
    "error": null,
    "open": 4,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "神奈川県": {
    "url": "https://www.pref.kanagawa.jp/pub/list-2.html",
    "error": null,
    "open": 5,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "新潟県": {
    "url": "https://www.pref.niigata.lg.jp/sec/kaikaku/1189463573014.html",
    "error": null,
    "open": 1,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "富山県": {
    "url": "https://www.pref.toyama.jp/kensei/kenseisanka/kenseisanka/publiccomment/index.html",
    "error": null,
    "open": 0,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "石川県": {
    "url": "https://www.pref.ishikawa.lg.jp/kensei/koho/publiccomment/index.html",
    "error": null,
    "open": 0,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "福井県": {
    "url": "https://www.pref.fukui.lg.jp/doc/kouho/pabukome/pubcome.html",
    "error": null,
    "open": 0,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "山梨県": {
    "url": "https://www.pref.yamanashi.jp/gyoukaku/public/index.html",
    "error": null,
    "open": 1,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "長野県": {
    "url": "https://www.pref.nagano.lg.jp/koho/kensei/koho/public/index.html",
    "error": null,
    "open": 2,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "岐阜県": {
    "url": "https://www.pref.gifu.lg.jp/page/203.html",
    "error": null,
    "open": 3,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "静岡県": {
    "url": "https://www.pref.shizuoka.jp/kensei/gyoseikaikaku/johokokai/1002310/1067293/index.html",
    "error": null,
    "open": 2,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "愛知県": {
    "url": "https://www.pref.aichi.jp/adv/ba.php?id=600",
    "error": null,
    "open": 2,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "三重県": {
    "url": "https://www.pref.mie.lg.jp/KOUKAI/33773024450.htm",
    "error": null,
    "open": 3,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "滋賀県": {
    "url": "https://www.pref.shiga.lg.jp/bj00/10105.html",
    "error": null,
    "open": 0,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "京都府": {
    "url": "https://www.pref.kyoto.jp/comment/",
    "error": null,
    "open": 0,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "大阪府": {
    "url": "https://www.pref.osaka.lg.jp/o070050/fumin/public/index.html",
    "error": null,
    "open": 3,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "兵庫県": {
    "url": "https://web.pref.hyogo.lg.jp/kk12/ac09_000000032.html",
    "error": null,
    "open": 3,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "奈良県": {
    "url": "https://www.pref.nara.lg.jp/kenseijouhou/kouhou/kenminnokoe/publiccomment/index.html",
    "error": null,
    "open": 0,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "和歌山県": {
    "url": "https://www.pref.wakayama.lg.jp/prefg/000200/ikenbosyu_index.html",
    "error": null,
    "open": 0,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "鳥取県": {
    "url": "https://www.pref.tottori.lg.jp/publiccomment/",
    "error": null,
    "open": 0,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "島根県": {
    "url": "https://www.pref.shimane.lg.jp/admin/seisaku/koho/come/",
    "error": null,
    "open": 0,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "岡山県": {
    "url": "https://www.pref.okayama.jp/page/detail-27145.html",
    "error": null,
    "open": 24,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "広島県": {
    "url": "https://www.pref.hiroshima.lg.jp/soshiki/19/1177324369710.html",
    "error": null,
    "open": 0,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "山口県": {
    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/21/13213.html",
    "error": null,
    "open": 0,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "徳島県": {
    "url": "https://www.pref.tokushima.lg.jp/public_comment/",
    "error": null,
    "open": 5,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "香川県": {
    "url": "https://www.pref.kagawa.lg.jp/cgi-bin/page/list.php?tpl_type=2&page_type=9",
    "error": null,
    "open": 2,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "愛媛県": {
    "url": "https://www.pref.ehime.jp/adv/ba.php?id=19",
    "error": null,
    "open": 0,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "高知県": {
    "url": "https://www.pref.kochi.lg.jp/ikenkobo/",
    "error": null,
    "open": 2,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "福岡県": {
    "url": "https://www.pref.fukuoka.lg.jp/life/8/72/259/",
    "error": null,
    "open": 1,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "佐賀県": {
    "url": "https://www.pref.saga.lg.jp/list00726.html",
    "error": null,
    "open": 0,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "長崎県": {
    "url": "https://www.pref.nagasaki.jp/public-comments/",
    "error": null,
    "open": 2,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "熊本県": {
    "url": "https://www.pref.kumamoto.jp/site/public-comment/",
    "error": null,
    "open": 2,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "大分県": {
    "url": "https://www.pref.oita.jp/site/public-comment/",
    "error": null,
    "open": 1,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "宮崎県": {
    "url": "https://www.pref.miyazaki.lg.jp/kense/koho/p-comment/index.html",
    "error": null,
    "open": 2,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "鹿児島県": {
    "url": "https://www.pref.kagoshima.jp/kohokocho/public/index.html",
    "error": null,
    "open": 2,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "沖縄県": {
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/index.html",
    "error": null,
    "open": 6,
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   }
  },
  "items": [
@@ -292,7 +292,7 @@
    "url": "https://web.pref.hyogo.lg.jp/sr13/tabunka_pc.html",
    "start": "2026-11-10",
    "deadline": "2026-11-30",
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-11",
    "detail": {
     "files": [
@@ -323,7 +323,7 @@
    "url": "https://www.pref.chiba.lg.jp/seisaku/iken/2026/sangyouseityouplan2.html",
    "start": null,
    "deadline": "2026-11-30",
-   "checked": "2026-11-27",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-13",
    "detail": {
     "files": [
@@ -360,7 +360,7 @@
    "url": "https://www.pref.saitama.lg.jp/a1102/machidukuri-saitama-plan/20261014.html",
    "start": "2026-11-01",
    "deadline": "2026-11-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-25",
    "tags": [],
    "detail": {
@@ -385,7 +385,7 @@
    "url": "https://www.pref.osaka.lg.jp/o130160/jumachi/mansionplan/index.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-31",
    "detail": {
     "files": [
@@ -426,7 +426,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102678.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-31",
    "tags": [],
    "detail": {
@@ -455,7 +455,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102679.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-30",
    "tags": [],
    "detail": {
@@ -484,7 +484,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102680.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-30",
    "tags": [],
    "detail": {
@@ -513,7 +513,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102681.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-30",
    "tags": [],
    "detail": {
@@ -542,7 +542,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102511.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-31",
    "tags": [],
    "detail": {
@@ -571,7 +571,7 @@
    "url": "https://www.pref.aichi.jp/press-release/assessment/tatekae2026.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-27",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-30",
    "detail": {
     "files": [
@@ -628,7 +628,7 @@
    "url": "https://www.my.metro.tokyo.lg.jp/w/039-20261030-275387137",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-04",
    "detail": {
     "files": [],
@@ -644,7 +644,7 @@
    "url": "https://www.pref.kanagawa.jp/docs/v2x/pub/c2036390.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-27",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-30",
    "detail": {
     "files": [
@@ -681,7 +681,7 @@
    "url": "https://www.pref.gunma.jp/page/783698.html",
    "start": "2026-11-21",
    "deadline": "2026-11-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-21",
    "tags": [],
    "detail": {
@@ -710,7 +710,7 @@
    "url": "https://www.pref.shizuoka.jp/kensei/gyoseikaikaku/johokokai/1002310/1067293/1067295/1086284.html",
    "start": "2026-10-29",
    "deadline": "2026-11-30",
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-29",
    "detail": {
     "files": [
@@ -739,7 +739,7 @@
    "url": "https://www.pref.shizuoka.jp/kensei/gyoseikaikaku/johokokai/1002310/1067293/1067295/1086205.html",
    "start": "2026-11-02",
    "deadline": "2026-11-30",
-   "checked": "2026-11-23",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-02",
    "detail": {
     "files": [
@@ -797,7 +797,7 @@
    "url": "https://www.pref.gunma.jp/page/780603.html",
    "start": "2026-11-02",
    "deadline": "2026-12-01",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-02",
    "tags": [
     "モスク・宗教施設"
@@ -951,7 +951,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1062418.html",
    "start": "2026-11-04",
    "deadline": "2026-12-03",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-26",
    "tags": []
   },
@@ -1024,7 +1024,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102688.html",
    "start": "2026-11-06",
    "deadline": "2026-12-07",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-28",
    "tags": [],
    "detail": {
@@ -1135,7 +1135,7 @@
    "url": "https://www.pref.saitama.lg.jp/a0701/iryou-keikaku/comment-8th-2026.html",
    "start": "2026-11-10",
    "deadline": "2026-12-09",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -1226,7 +1226,7 @@
    "url": "https://www.pref.kagoshima.jp/ah07/kasen/ryuuikisuigaitaisaku.html",
    "start": "2026-11-09",
    "deadline": "2026-12-09",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-07",
    "tags": [],
    "detail": {
@@ -1545,7 +1545,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/kasen/kyukita_kasenseibikeikaku_pubcome.html",
    "start": "2026-11-12",
    "deadline": "2026-12-11",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-14",
    "tags": [],
    "detail": {
@@ -1586,7 +1586,7 @@
    "url": "https://www.pref.tochigi.lg.jp/d05/syokuhinnross/20261111public.html",
    "start": "2026-11-12",
    "deadline": "2026-12-11",
-   "checked": "2026-11-27",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-12",
    "tags": []
   },
@@ -1700,7 +1700,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041966.html",
    "start": "2026-11-16",
    "deadline": "2026-12-15",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-16",
    "tags": [],
    "detail": {
@@ -1793,7 +1793,7 @@
    "url": "https://www.pref.ibaraki.jp/hokenfukushi/seiei/suido/seiei/minpaku/pabukome.html",
    "start": "2026-11-17",
    "deadline": "2026-12-16",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-17",
    "tags": [
     "民泊"
@@ -1816,7 +1816,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/886475.html",
    "start": "2026-11-18",
    "deadline": "2026-12-17",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -1853,7 +1853,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1064506.html",
    "start": "2026-11-18",
    "deadline": "2026-12-17",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -1890,7 +1890,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1064784.html",
    "start": "2026-11-18",
    "deadline": "2026-12-17",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -1948,7 +1948,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102659.html",
    "start": "2026-11-18",
    "deadline": "2026-12-17",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-06",
    "tags": [],
    "detail": {
@@ -2030,7 +2030,7 @@
    "url": "https://www.pref.ibaraki.jp/hokenfukushi/fukushi/jinken/jinkenkeikaku_publiccomment.html",
    "start": "2026-11-18",
    "deadline": "2026-12-17",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-25",
    "tags": [],
    "detail": {
@@ -2059,7 +2059,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1064541.html",
    "start": "2026-11-19",
    "deadline": "2026-12-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20",
    "tags": [
     "社会保障"
@@ -2102,7 +2102,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1103303.html",
    "start": "2026-11-19",
    "deadline": "2026-12-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -2195,7 +2195,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102524.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -2232,7 +2232,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102525.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -2269,7 +2269,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102526.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -2306,7 +2306,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102527.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -2343,7 +2343,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102528.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -2380,7 +2380,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102529.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -2417,7 +2417,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041941.html",
    "start": "2026-11-19",
    "deadline": "2026-12-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -2539,7 +2539,7 @@
    "url": "https://www.pref.saitama.lg.jp/a0806/kankodukuri/daiyonki.html",
    "start": "2026-11-20",
    "deadline": "2026-12-21",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20",
    "tags": [],
    "detail": {
@@ -2609,7 +2609,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1065581.html",
    "start": "2026-11-18",
    "deadline": "2026-12-21",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -2646,7 +2646,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1103254.html",
    "start": "2026-11-20",
    "deadline": "2026-12-21",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-13",
    "tags": [],
    "detail": {
@@ -2724,7 +2724,7 @@
    "url": "https://www.pref.tochigi.lg.jp/c07/joseishien/2026joseishien4.html",
    "start": "2026-11-20",
    "deadline": "2026-12-21",
-   "checked": "2026-11-27",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20",
    "tags": []
   },
@@ -2735,7 +2735,7 @@
    "url": "https://www.pref.tochigi.lg.jp/e09/pabukome_kokuhounneihousin.html",
    "start": "2026-11-20",
    "deadline": "2026-12-21",
-   "checked": "2026-11-27",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20",
    "tags": [
     "社会保障"
@@ -2781,7 +2781,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1015327.html",
    "start": "2026-11-19",
    "deadline": "2026-12-23",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20",
    "tags": [],
    "detail": {
@@ -2834,7 +2834,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1103387.html",
    "start": "2026-11-24",
    "deadline": "2026-12-23",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-21",
    "tags": [],
    "detail": {
@@ -2941,7 +2941,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1065238.html",
    "start": "2026-11-25",
    "deadline": "2026-12-24",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-26",
    "tags": [],
    "detail": {
@@ -2978,7 +2978,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1065269.html",
    "start": "2026-11-25",
    "deadline": "2026-12-24",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-26",
    "tags": [],
    "detail": {
@@ -3040,7 +3040,7 @@
    "url": "https://www.pref.ibaraki.jp/doboku/jutaku/kikaku/02jutakusesaku/juseikatsu/juseikatsukihon-kaitei2026.html",
    "start": "2026-11-25",
    "deadline": "2026-12-24",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-25",
    "tags": [],
    "detail": {
@@ -3276,7 +3276,7 @@
    "url": "http://www.pref.okayama.lg.jp/page/1063942.html",
    "start": "2026-11-24",
    "deadline": "2026-12-25",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-25",
    "tags": [
     "社会保障"
@@ -3405,7 +3405,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042165.html",
    "start": "2026-11-26",
    "deadline": "2026-12-25",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-26",
    "tags": [],
    "detail": {
@@ -3548,7 +3548,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/syoufuku/r8syougaikeikaku-ikenbosyu.html",
    "start": "2026-11-27",
    "deadline": "2026-12-26",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-28",
    "tags": [
     "社会保障"
@@ -3805,7 +3805,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/souzou/pabukomer8.html",
    "start": "2026-11-27",
    "deadline": "2026-12-28",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-28",
    "tags": [],
    "detail": {
@@ -3830,7 +3830,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1103427.html",
    "start": "2026-11-27",
    "deadline": "2026-12-28",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-27",
    "tags": [
     "子育て"
@@ -4172,7 +4172,7 @@
    "url": "https://www.pref.hokkaido.lg.jp/hf/kms/kodomopc.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-20",
    "list": true
   },
@@ -4417,7 +4417,7 @@
    "url": "https://www.pref.hokkaido.lg.jp/kn/kss/kaiganhozen_kihonkeikaku_publiccomment.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-20",
    "list": true
   },
@@ -4500,7 +4500,7 @@
    "url": "https://www.pref.hokkaido.lg.jp/ss/tsk/240384.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-27"
   },
   "https://www.pref.hokkaido.lg.jp/kz/gxs/116726.html": {
@@ -4928,7 +4928,7 @@
    "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/seikatsu/koutsuanzen_12keikaku_jisskekka.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-30"
   },
   "https://www.pref.aomori.lg.jp/soshiki/sangyo/innovation/keikaku_12_kekka.html": {
@@ -5158,7 +5158,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1103427.html",
    "start": "2026-11-27",
    "deadline": "2026-12-28",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-27"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1103387.html#d05e208a5b": {
@@ -5168,7 +5168,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1103387.html",
    "start": "2026-11-24",
    "deadline": "2026-12-23",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-21"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1103303.html#d07c33ad3c": {
@@ -5178,7 +5178,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1103303.html",
    "start": "2026-11-19",
    "deadline": "2026-12-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102688.html#2c7b67c021": {
@@ -5188,7 +5188,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102688.html",
    "start": "2026-11-06",
    "deadline": "2026-12-07",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-28"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102659.html#11dfa72f94": {
@@ -5198,7 +5198,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102659.html",
    "start": "2026-11-18",
    "deadline": "2026-12-17",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-06"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1103254.html#fe72a68ba2": {
@@ -5208,7 +5208,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1103254.html",
    "start": "2026-11-20",
    "deadline": "2026-12-21",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-13"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102678.html#50e0b0fef4": {
@@ -5218,7 +5218,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102678.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-31"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102679.html#862310df5e": {
@@ -5228,7 +5228,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102679.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-30"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102680.html#8110aa7a18": {
@@ -5238,7 +5238,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102680.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-30"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102681.html#13358ef96e": {
@@ -5248,7 +5248,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102681.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-30"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102511.html#d7e93d8729": {
@@ -5258,7 +5258,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102511.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-31"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102524.html#8759cad767": {
@@ -5268,7 +5268,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102524.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102525.html#c1e0142bc9": {
@@ -5278,7 +5278,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102525.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102526.html#25fc07c579": {
@@ -5288,7 +5288,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102526.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102527.html#a7eacc2e1b": {
@@ -5298,7 +5298,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102527.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102528.html#660534e88e": {
@@ -5308,7 +5308,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102528.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102529.html#b97720643b": {
@@ -5318,7 +5318,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102529.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1103427.html": {
@@ -5688,7 +5688,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102678.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-31",
    "detail": {
     "files": [
@@ -5716,7 +5716,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102679.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-27",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-30",
    "detail": {
     "files": [
@@ -5744,7 +5744,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102680.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-27",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-30",
    "detail": {
     "files": [
@@ -5772,7 +5772,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102681.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-27",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-30",
    "detail": {
     "files": [
@@ -5800,7 +5800,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102511.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-31",
    "detail": {
     "files": [
@@ -6074,7 +6074,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/kasen/kyukita_kasenseibikeikaku_pubcome.html",
    "start": "2026-11-12",
    "deadline": "2026-12-11",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-14"
   },
   "https://www.pref.miyagi.jp/soshiki/syoufuku/r8syougaikeikaku-ikenbosyu.html#10fd885fdd": {
@@ -6084,7 +6084,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/syoufuku/r8syougaikeikaku-ikenbosyu.html",
    "start": "2026-11-27",
    "deadline": "2026-12-26",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-28"
   },
   "https://www.pref.miyagi.jp/soshiki/souzou/pabukomer8.html#42501c4691": {
@@ -6094,7 +6094,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/souzou/pabukomer8.html",
    "start": "2026-11-27",
    "deadline": "2026-12-28",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-28"
   },
   "https://www.pref.miyagi.jp/soshiki/kasen/sendaiwannenganpabukome.html#c1cf0f6967": {
@@ -6104,7 +6104,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/kasen/sendaiwannenganpabukome.html",
    "start": "2026-08-10",
    "deadline": "2026-09-10",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.miyagi.jp/soshiki/kasen/sanrikuminamienganpabukome.html#37a067ca34": {
@@ -6114,7 +6114,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/kasen/sanrikuminamienganpabukome.html",
    "start": "2026-08-10",
    "deadline": "2026-09-10",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.miyagi.jp/site/myu/pc2026.html#cbc799199f": {
@@ -6124,7 +6124,7 @@
    "url": "https://www.pref.miyagi.jp/site/myu/pc2026.html",
    "start": "2026-09-10",
    "deadline": "2026-10-09",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.miyagi.jp/site/kengikai/public_comment_20260918.html#1fc177e881": {
@@ -6134,7 +6134,7 @@
    "url": "https://www.pref.miyagi.jp/site/kengikai/public_comment_20260918.html",
    "start": "2026-09-18",
    "deadline": "2026-10-16",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.miyagi.jp/soshiki/kankyo-s/kihonkeikaku5-public-comment.html#38f720b865": {
@@ -6144,7 +6144,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/kankyo-s/kihonkeikaku5-public-comment.html",
    "start": "2026-10-05",
    "deadline": "2026-11-04",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-06"
   },
   "https://www.pref.miyagi.jp/soshiki/sanzin/12syokunou-plan/pabucome.html#97d66fae26": {
@@ -6154,7 +6154,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/sanzin/12syokunou-plan/pabucome.html",
    "start": "2026-10-06",
    "deadline": "2026-11-05",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-06"
   },
   "https://www.pref.miyagi.jp/soshiki/sinkou/tikatsu-sanson/sansonhousin.html#db94881a6d": {
@@ -6164,7 +6164,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/sinkou/tikatsu-sanson/sansonhousin.html",
    "start": "2026-10-23",
    "deadline": "2026-11-22",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-24"
   },
   "https://www.pref.miyagi.jp/soshiki/kasen/kyukita_kasenseibikeikaku_pubcome.html": {
@@ -6470,7 +6470,7 @@
    "url": "https://www.pref.miyagi.jp/site/hyoka/r8seika-hyoka.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-30"
   },
   "https://www.pref.miyagi.jp/site/hyoka/r7seika-hyoka.html": {
@@ -6530,7 +6530,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-23",
    "list": true
   },
@@ -6541,7 +6541,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/100200",
    "start": "2026-11-17",
    "deadline": "2026-12-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-17"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#bd1fc80687": {
@@ -6551,7 +6551,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-04",
    "deadline": "2027-01-05",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-25"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#ac73fe77ae": {
@@ -6561,7 +6561,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-08",
    "deadline": "2027-01-08",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-27"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#be15e9e525": {
@@ -6571,7 +6571,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-11",
    "deadline": "2027-01-12",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-20"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#20a2f012ef": {
@@ -6581,7 +6581,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-11",
    "deadline": "2027-01-12",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-20"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#b8fa7b10df": {
@@ -6591,7 +6591,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-11",
    "deadline": "2027-01-12",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-21"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#0470c7e995": {
@@ -6601,7 +6601,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-11",
    "deadline": "2027-01-12",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-21"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#9c2e015cef": {
@@ -6611,7 +6611,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-11",
    "deadline": "2027-01-12",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-23"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#d0421b7b0b": {
@@ -6621,7 +6621,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-11",
    "deadline": "2027-01-12",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-23"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#6ef18fd636": {
@@ -6631,7 +6631,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-11",
    "deadline": "2027-01-12",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-24"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#987af2ce81": {
@@ -6641,7 +6641,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-14",
    "deadline": "2027-01-14",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-05"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#767aef9904": {
@@ -6651,7 +6651,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-15",
    "deadline": "2027-01-16",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-27"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#a36a6600e7": {
@@ -6661,7 +6661,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-18",
    "deadline": "2027-01-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-24"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#4c56e66b72": {
@@ -6671,7 +6671,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-18",
    "deadline": "2027-01-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-24"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#ab827cadbe": {
@@ -6681,7 +6681,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-22",
    "deadline": "2027-01-23",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-24"
   },
   "https://www.pref.akita.lg.jp/pages/archive/98619#bb369f1105": {
@@ -6691,7 +6691,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/98619",
    "start": "2026-08-07",
    "deadline": "2026-09-07",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-09"
   },
   "https://www.pref.akita.lg.jp/pages/archive/100200": {
@@ -6937,7 +6937,7 @@
    "url": "http://www.pref.fukushima.jp/sec/16005d/kotsuanzenkeikaku12.html",
    "start": "2026-08-28",
    "deadline": "2026-10-22",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-07"
   },
   "https://www.pref.fukushima.lg.jp/sec/01010e/koucho-public2026.html#b7fa44cfe3": {
@@ -6947,7 +6947,7 @@
    "url": "https://www.pref.fukushima.lg.jp/sec/01010e/koucho-public2026.html",
    "start": "2026-09-25",
    "deadline": "2026-10-15",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16"
   },
   "https://www.pref.fukushima.lg.jp/sec/01010e/koucho-public2026.html#d3a5891bc6": {
@@ -6957,7 +6957,7 @@
    "url": "https://www.pref.fukushima.lg.jp/sec/01010e/koucho-public2026.html",
    "start": "2026-10-23",
    "deadline": "2026-11-24",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-26"
   },
   "https://www.pref.fukushima.lg.jp/sec/32011a/chukan-minaoshi.html#9fe1cee7b7": {
@@ -6967,7 +6967,7 @@
    "url": "https://www.pref.fukushima.lg.jp/sec/32011a/chukan-minaoshi.html",
    "start": "2026-11-16",
    "deadline": "2026-12-15",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-16"
   },
   "https://www.pref.fukushima.lg.jp/sec/16035a/eia-jyourei-kaisei.html#784eace142": {
@@ -6977,7 +6977,7 @@
    "url": "https://www.pref.fukushima.lg.jp/sec/16035a/eia-jyourei-kaisei.html",
    "start": "2026-10-15",
    "deadline": "2026-11-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-15"
   },
   "https://www.pref.fukushima.lg.jp/sec/41025a/ryuuikitisui-soan.html": {
@@ -6987,7 +6987,7 @@
    "url": "https://www.pref.fukushima.lg.jp/sec/41025a/ryuuikitisui-soan.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20"
   },
   "https://www.pref.fukushima.lg.jp/sec/01010a/kokuminhogokeikaku-public-comment-kekka.html": {
@@ -7039,7 +7039,7 @@
    "url": "https://www.pref.ibaraki.jp/hokenfukushi/seiei/suido/seiei/minpaku/pabukome.html",
    "start": "2026-11-17",
    "deadline": "2026-12-16",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-17"
   },
   "https://www.pref.ibaraki.jp/hokenfukushi/fukushi/jinken/jinkenkeikaku_publiccomment.html#0a4fb0a427": {
@@ -7049,7 +7049,7 @@
    "url": "https://www.pref.ibaraki.jp/hokenfukushi/fukushi/jinken/jinkenkeikaku_publiccomment.html",
    "start": "2026-11-18",
    "deadline": "2026-12-17",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-25"
   },
   "https://www.pref.ibaraki.jp/doboku/jutaku/kikaku/02jutakusesaku/juseikatsu/juseikatsukihon-kaitei2026.html#41e9217d29": {
@@ -7059,7 +7059,7 @@
    "url": "https://www.pref.ibaraki.jp/doboku/jutaku/kikaku/02jutakusesaku/juseikatsu/juseikatsukihon-kaitei2026.html",
    "start": "2026-11-25",
    "deadline": "2026-12-24",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-25"
   },
   "https://www.pref.ibaraki.jp/shiru/kensei-sanka-iken/index.html": {
@@ -7069,7 +7069,7 @@
    "url": "https://www.pref.ibaraki.jp/shiru/kensei-sanka-iken/index.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-27"
   },
   "https://www.pref.ibaraki.jp/hokenfukushi/seiei/suido/seiei/minpaku/pabukome.html": {
@@ -7183,7 +7183,7 @@
    "url": "https://www.pref.ibaraki.jp/bugai/koho/kocho/data/sodan/kensei.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-27"
   },
   "https://www.pref.ibaraki.jp/hokenfukushi/fukushi/jinken/jinkenkeikaku_publiccomment.html#8f3ec98dfb": {
@@ -7196,6 +7196,46 @@
    "checked": "2026-11-24",
    "first_seen": "2026-11-19"
   },
+  "https://www.pref.tochigi.lg.jp/kensei/iken/index.html": {
+   "id": "3545a8b530",
+   "pref": "栃木県",
+   "title": "県政への参加・意見・相談",
+   "url": "https://www.pref.tochigi.lg.jp/kensei/iken/index.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  "https://www.pref.tochigi.lg.jp/c05/kocho/iken.html": {
+   "id": "cc1540eb6e",
+   "pref": "栃木県",
+   "title": "皆さまから寄せられたご意見、ご提案の状況",
+   "url": "https://www.pref.tochigi.lg.jp/c05/kocho/iken.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  "https://www.pref.tochigi.lg.jp/c05/pref/kouhou/iken/akusesukennminnsoudann.html": {
+   "id": "b8298e3ef5",
+   "pref": "栃木県",
+   "title": "知事にアクセス・県民相談について",
+   "url": "https://www.pref.tochigi.lg.jp/c05/pref/kouhou/iken/akusesukennminnsoudann.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  "https://www.pref.tochigi.lg.jp/c05/kensei/kouhou/hp/banner.html": {
+   "id": "18cfc2a8ef",
+   "pref": "栃木県",
+   "title": "広告掲載のご案内",
+   "url": "https://www.pref.tochigi.lg.jp/c05/kensei/kouhou/hp/banner.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
   "https://www.pref.tochigi.lg.jp/c07/joseishien/2026joseishien4.html#f6f15478a1": {
    "id": "3cf70950ea",
    "pref": "栃木県",
@@ -7203,7 +7243,7 @@
    "url": "https://www.pref.tochigi.lg.jp/c07/joseishien/2026joseishien4.html",
    "start": "2026-11-20",
    "deadline": "2026-12-21",
-   "checked": "2026-11-27",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20"
   },
   "https://www.pref.tochigi.lg.jp/e09/pabukome_kokuhounneihousin.html#ae3f05fc4d": {
@@ -7213,7 +7253,7 @@
    "url": "https://www.pref.tochigi.lg.jp/e09/pabukome_kokuhounneihousin.html",
    "start": "2026-11-20",
    "deadline": "2026-12-21",
-   "checked": "2026-11-27",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20"
   },
   "https://www.pref.tochigi.lg.jp/d05/syokuhinnross/20261111public.html#bbf782256c": {
@@ -7223,8 +7263,201 @@
    "url": "https://www.pref.tochigi.lg.jp/d05/syokuhinnross/20261111public.html",
    "start": "2026-11-12",
    "deadline": "2026-12-11",
-   "checked": "2026-11-27",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-12"
+  },
+  "https://www.pref.tochigi.lg.jp/c07/joseishien/2026joseishien4.html": {
+   "id": "cc593179c3",
+   "pref": "栃木県",
+   "title": "栃木県困難な問題を抱える女性への支援及びDV防止等基本計画(素案)",
+   "url": "https://www.pref.tochigi.lg.jp/c07/joseishien/2026joseishien4.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29",
+   "list": true
+  },
+  "https://www.pref.tochigi.lg.jp/e09/pabukome_kokuhounneihousin.html": {
+   "id": "8d0349cb2d",
+   "pref": "栃木県",
+   "title": "栃木県国民健康保険運営方針(第3期)中間見直し素案",
+   "url": "https://www.pref.tochigi.lg.jp/e09/pabukome_kokuhounneihousin.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29",
+   "list": true
+  },
+  "https://www.pref.tochigi.lg.jp/d05/syokuhinnross/20261111public.html": {
+   "id": "a9195626e4",
+   "pref": "栃木県",
+   "title": "栃木県食品ロス削減推進計画改定案",
+   "url": "https://www.pref.tochigi.lg.jp/d05/syokuhinnross/20261111public.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29",
+   "list": true
+  },
+  "http://www.pref.tochigi.lg.jp/keisatu/syoukai/public/index.html": {
+   "id": "8a47221206",
+   "pref": "栃木県",
+   "title": "栃木県公衆に著しく迷惑をかける行為等の防止に関する条例の一部改正案",
+   "url": "http://www.pref.tochigi.lg.jp/keisatu/syoukai/public/index.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  "https://www.pref.tochigi.lg.jp/c56/kyougikai/kyougikai2.html": {
+   "id": "bbfd4b28a7",
+   "pref": "栃木県",
+   "title": "「栃木県配偶者暴力防止対策ネットワーク会議」及び「栃木県困難な問題を抱える女性支援調整会議」について",
+   "url": "https://www.pref.tochigi.lg.jp/c56/kyougikai/kyougikai2.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  "https://www.pref.tochigi.lg.jp/c07/life/jyosei/dv/dv-plan-4ji.html": {
+   "id": "44853bdda7",
+   "pref": "栃木県",
+   "title": "配偶者からの暴力の防止及び被害者の保護等に関する基本計画(第4次改定版)",
+   "url": "https://www.pref.tochigi.lg.jp/c07/life/jyosei/dv/dv-plan-4ji.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  "https://www.pref.tochigi.lg.jp/kensei/kennososhiki/index.html": {
+   "id": "810e2f7e20",
+   "pref": "栃木県",
+   "title": "庁舎・組織の案内",
+   "url": "https://www.pref.tochigi.lg.jp/kensei/kennososhiki/index.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  "https://www.pref.tochigi.lg.jp/e09/kaigi.html": {
+   "id": "f2b8502c3e",
+   "pref": "栃木県",
+   "title": "栃木県国民健康保険運営協議会・栃木県国保運営方針連携会議",
+   "url": "https://www.pref.tochigi.lg.jp/e09/kaigi.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  "https://www.pref.tochigi.lg.jp/e09/r2_kokuhoshinsakai_kekka.html": {
+   "id": "7cd40f59f0",
+   "pref": "栃木県",
+   "title": "栃木県国民健康保険審査会について",
+   "url": "https://www.pref.tochigi.lg.jp/e09/r2_kokuhoshinsakai_kekka.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  "https://www.pref.tochigi.lg.jp/e09/kouhou/20140301koukikoureisyairyousinnsakai.html": {
+   "id": "d1d9c865a4",
+   "pref": "栃木県",
+   "title": "栃木県後期高齢者医療審査会について",
+   "url": "https://www.pref.tochigi.lg.jp/e09/kouhou/20140301koukikoureisyairyousinnsakai.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  "https://www.pref.tochigi.lg.jp/e09/koronagenmen.html": {
+   "id": "1d56e5ce30",
+   "pref": "栃木県",
+   "title": "新型コロナウイルス感染症の影響による国民健康保険税の減免について",
+   "url": "https://www.pref.tochigi.lg.jp/e09/koronagenmen.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  "https://www.pref.tochigi.lg.jp/e09/unneihousin.html": {
+   "id": "122795268c",
+   "pref": "栃木県",
+   "title": "栃木県国民健康保険運営方針",
+   "url": "https://www.pref.tochigi.lg.jp/e09/unneihousin.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  "https://www.pref.tochigi.lg.jp/e09/akajisakugenkaisyou.html": {
+   "id": "5bf7321cb1",
+   "pref": "栃木県",
+   "title": "赤字削減・解消計画",
+   "url": "https://www.pref.tochigi.lg.jp/e09/akajisakugenkaisyou.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  "https://www.pref.tochigi.lg.jp/d05/cleanvolunteerproject.html": {
+   "id": "203d63688e",
+   "pref": "栃木県",
+   "title": "県職員ボランティア清掃について",
+   "url": "https://www.pref.tochigi.lg.jp/d05/cleanvolunteerproject.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  "https://www.pref.tochigi.lg.jp/d05/eco/haikibutsu/haikibutsu/shigenkunkansuishinkeikaku030415.html": {
+   "id": "a06b2ebe77",
+   "pref": "栃木県",
+   "title": "栃木県環境総合計画【資源循環対策関連】〔令和8(2026)年度~令和12(2030)年度〕",
+   "url": "https://www.pref.tochigi.lg.jp/d05/eco/haikibutsu/haikibutsu/shigenkunkansuishinkeikaku030415.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  "https://www.pref.tochigi.lg.jp/d05/ecotabi.html": {
+   "id": "8babfee213",
+   "pref": "栃木県",
+   "title": "エコたび栃木プロジェクト参加校募集!",
+   "url": "https://www.pref.tochigi.lg.jp/d05/ecotabi.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  "https://www.pref.tochigi.lg.jp/d05/syokuhinnross/tochigisyokuhinnross.html": {
+   "id": "e914a15488",
+   "pref": "栃木県",
+   "title": "食品ロス削減について",
+   "url": "https://www.pref.tochigi.lg.jp/d05/syokuhinnross/tochigisyokuhinnross.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  "https://www.pref.tochigi.lg.jp/d05/shigenjunkan/documents/foodlossjissyo-bosyu2025kettei.html": {
+   "id": "653d0ef4ea",
+   "pref": "栃木県",
+   "title": "R7(2025)年度事業系食品ロス削減対策実証事業協力事業者の決定について",
+   "url": "https://www.pref.tochigi.lg.jp/d05/shigenjunkan/documents/foodlossjissyo-bosyu2025kettei.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  "https://www.pref.tochigi.lg.jp/d05/spogomi2022.html": {
+   "id": "11a3a79282",
+   "pref": "栃木県",
+   "title": "「スポGOMI大会inとちぎ」について",
+   "url": "https://www.pref.tochigi.lg.jp/d05/spogomi2022.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
   },
   "https://www.pref.gunma.jp/page/778016.html#1e66ca87b0": {
    "id": "8f460b2dae",
@@ -7233,7 +7466,7 @@
    "url": "https://www.pref.gunma.jp/page/778016.html",
    "start": "2026-10-13",
    "deadline": "2026-11-12",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-25"
   },
   "https://www.pref.gunma.jp/page/780603.html#57a8dab35e": {
@@ -7243,7 +7476,7 @@
    "url": "https://www.pref.gunma.jp/page/780603.html",
    "start": "2026-11-02",
    "deadline": "2026-12-01",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-02"
   },
   "https://www.pref.gunma.jp/page/783698.html#99484d878a": {
@@ -7253,7 +7486,7 @@
    "url": "https://www.pref.gunma.jp/page/783698.html",
    "start": "2026-11-21",
    "deadline": "2026-11-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-21"
   },
   "https://www.pref.gunma.jp/page/780603.html": {
@@ -7299,7 +7532,7 @@
    "url": "https://www.pref.gunma.jp/page/783698.html",
    "start": "2026-11-21",
    "deadline": "2026-11-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-21",
    "detail": {
     "files": [
@@ -7327,7 +7560,7 @@
    "url": "https://www.pref.saitama.lg.jp/a1102/machidukuri-saitama-plan/20261014.html",
    "start": "2026-11-01",
    "deadline": "2026-11-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-25"
   },
   "https://www.pref.saitama.lg.jp/a0701/iryou-keikaku/comment-8th-2026.html#10451ae1df": {
@@ -7337,7 +7570,7 @@
    "url": "https://www.pref.saitama.lg.jp/a0701/iryou-keikaku/comment-8th-2026.html",
    "start": "2026-11-10",
    "deadline": "2026-12-09",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.saitama.lg.jp/a0806/kankodukuri/daiyonki.html#c81b8a2408": {
@@ -7347,7 +7580,7 @@
    "url": "https://www.pref.saitama.lg.jp/a0806/kankodukuri/daiyonki.html",
    "start": "2026-11-20",
    "deadline": "2026-12-21",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20"
   },
   "https://www.pref.saitama.lg.jp/a0301/kenminc/index.html": {
@@ -7539,7 +7772,7 @@
    "url": "https://www.pref.saitama.lg.jp/a1102/machidukuri-saitama-plan/20261014.html",
    "start": "2026-11-01",
    "deadline": "2026-11-30",
-   "checked": "2026-11-25",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-25",
    "detail": {
     "files": [
@@ -7747,7 +7980,7 @@
    "url": "https://www.pref.chiba.lg.jp/seisaku/iken/2026/sangyouseityouplan2.html",
    "start": null,
    "deadline": "2026-11-30",
-   "checked": "2026-11-27",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-13",
    "detail": {
     "files": [
@@ -7939,7 +8172,7 @@
    "url": "https://www.pref.chiba.lg.jp/jinji/ninyou/iken/2026/ninyokisoku-kaisei.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-05"
   },
   "https://www.pref.chiba.lg.jp/seihou/iken/r8/ikenboshuu-shintaku.html": {
@@ -8289,7 +8522,7 @@
    "url": "https://www.pref.chiba.lg.jp/shigen/iken/2026/kouikikakeikaku-iken.html",
    "start": "2026-11-27",
    "deadline": "2026-12-28",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-28"
   },
   "https://www.pref.chiba.lg.jp/bousaik/iken/2026/kokuhokeikaku.html#8bf7142721": {
@@ -8299,7 +8532,7 @@
    "url": "https://www.pref.chiba.lg.jp/bousaik/iken/2026/kokuhokeikaku.html",
    "start": "2026-11-16",
    "deadline": "2026-12-11",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-17"
   },
   "https://www.pref.chiba.lg.jp/seisaku/iken/2026/sangyouseityouplan2.html#61672309f9": {
@@ -8309,7 +8542,7 @@
    "url": "https://www.pref.chiba.lg.jp/seisaku/iken/2026/sangyouseityouplan2.html",
    "start": "2026-11-13",
    "deadline": "2026-11-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-13"
   },
   "https://www.pref.chiba.lg.jp/suisan/iken/r8/teguri3.html#4eb983bb2f": {
@@ -8319,7 +8552,7 @@
    "url": "https://www.pref.chiba.lg.jp/suisan/iken/r8/teguri3.html",
    "start": "2026-11-12",
    "deadline": "2026-12-11",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-12"
   },
   "https://www.pref.chiba.lg.jp/seihou/iken/r8/koueki-ikenboshuu.html#701cb6c169": {
@@ -8329,7 +8562,7 @@
    "url": "https://www.pref.chiba.lg.jp/seihou/iken/r8/koueki-ikenboshuu.html",
    "start": "2026-10-22",
    "deadline": "2026-11-21",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-22"
   },
   "https://www.pref.chiba.lg.jp/seihou/iken/r8/ikenboshuu-shintaku.html#e9e24de736": {
@@ -8339,7 +8572,7 @@
    "url": "https://www.pref.chiba.lg.jp/seihou/iken/r8/ikenboshuu-shintaku.html",
    "start": "2026-10-22",
    "deadline": "2026-11-20",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-22"
   },
   "https://www.pref.chiba.lg.jp/hoken/iken/2026/tyuukanminaosi.html#eac9abbc8b": {
@@ -8349,7 +8582,7 @@
    "url": "https://www.pref.chiba.lg.jp/hoken/iken/2026/tyuukanminaosi.html",
    "start": "2026-10-16",
    "deadline": "2026-11-16",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-17"
   },
   "https://www.pref.chiba.lg.jp/shinrin/iken/r8/r8syubyoukaisei.html#6c0e767d4e": {
@@ -8359,7 +8592,7 @@
    "url": "https://www.pref.chiba.lg.jp/shinrin/iken/r8/r8syubyoukaisei.html",
    "start": "2026-10-15",
    "deadline": "2026-11-16",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-15"
   },
   "https://www.pref.chiba.lg.jp/suisan/iken/r8/baikago.html#1870ebb70c": {
@@ -8369,7 +8602,7 @@
    "url": "https://www.pref.chiba.lg.jp/suisan/iken/r8/baikago.html",
    "start": "2026-10-02",
    "deadline": "2026-11-02",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-02"
   },
   "https://www.pref.chiba.lg.jp/seihou/iken/r8/koubunshokanri.html#f6ad60ae6a": {
@@ -8379,7 +8612,7 @@
    "url": "https://www.pref.chiba.lg.jp/seihou/iken/r8/koubunshokanri.html",
    "start": "2026-08-24",
    "deadline": "2026-09-24",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/ontai/iken/2026/jorei.html#f6f6cd4be2": {
@@ -8389,7 +8622,7 @@
    "url": "https://www.pref.chiba.lg.jp/ontai/iken/2026/jorei.html",
    "start": "2026-08-24",
    "deadline": "2026-09-24",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/suiho/iken/r8/shidouyoukouiken2026.html#ff4f3f5880": {
@@ -8399,7 +8632,7 @@
    "url": "https://www.pref.chiba.lg.jp/suiho/iken/r8/shidouyoukouiken2026.html",
    "start": "2026-09-01",
    "deadline": "2026-11-02",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/suisan/iken/r8/kajiki.html#27e589b598": {
@@ -8409,7 +8642,7 @@
    "url": "https://www.pref.chiba.lg.jp/suisan/iken/r8/kajiki.html",
    "start": "2026-08-14",
    "deadline": "2026-10-28",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/juutaku/iken/2026/iken.html#2a104bc57c": {
@@ -8419,7 +8652,7 @@
    "url": "https://www.pref.chiba.lg.jp/juutaku/iken/2026/iken.html",
    "start": "2026-09-01",
    "deadline": "2026-10-14",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/kankou/iken/2026/shukuhakuzeiseido.html#9bf0c83c6e": {
@@ -8429,7 +8662,7 @@
    "url": "https://www.pref.chiba.lg.jp/kankou/iken/2026/shukuhakuzeiseido.html",
    "start": "2026-06-26",
    "deadline": "2026-10-09",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/gakuji/iken/2026/ikennkoubo2026.html#5ffc2cfb9a": {
@@ -8439,7 +8672,7 @@
    "url": "https://www.pref.chiba.lg.jp/gakuji/iken/2026/ikennkoubo2026.html",
    "start": "2026-07-27",
    "deadline": "2026-10-01",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/suisan/iken/r8/kaikugyojyoukeikaku.html#2c259014f0": {
@@ -8449,7 +8682,7 @@
    "url": "https://www.pref.chiba.lg.jp/suisan/iken/r8/kaikugyojyoukeikaku.html",
    "start": "2026-07-21",
    "deadline": "2026-09-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/gyoshigen/iken/2026/r8-unagi.html#77a06d4ece": {
@@ -8459,7 +8692,7 @@
    "url": "https://www.pref.chiba.lg.jp/gyoshigen/iken/2026/r8-unagi.html",
    "start": "2026-07-15",
    "deadline": "2026-09-11",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/suisan/iken/r8/itabiki.html#adaa2748e8": {
@@ -8469,7 +8702,7 @@
    "url": "https://www.pref.chiba.lg.jp/suisan/iken/r8/itabiki.html",
    "start": "2026-05-25",
    "deadline": "2026-09-09",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/seisaku/iken/2026/sangyouseityouplan.html#4799dd0a98": {
@@ -8479,7 +8712,7 @@
    "url": "https://www.pref.chiba.lg.jp/seisaku/iken/2026/sangyouseityouplan.html",
    "start": "2026-06-11",
    "deadline": "2026-09-04",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/kouen/iken/2026/kisokukaisei.html": {
@@ -8583,7 +8816,7 @@
    "url": "https://www.pref.chiba.lg.jp/kankou/iken/2026/shukuhakuzeiseido.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-24"
   },
   "https://www.pref.chiba.lg.jp/gakuji/iken/2026/ikennkoubo2026.html": {
@@ -9113,7 +9346,7 @@
    "url": "https://www.pref.chiba.lg.jp/kenchiku/iken/r07/mana4-bosyuu.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28",
    "list": true
   },
@@ -9297,6 +9530,16 @@
    "checked": "2026-11-28",
    "first_seen": "2026-11-19"
   },
+  "https://www.pref.chiba.lg.jp/kyouiku/seisaku/iken/2025/3rd-plan-2nd-iken.html": {
+   "id": "7dd93d23f9",
+   "pref": "千葉県",
+   "title": "県立高校改革推進プラン・第2次実施プログラム(案)",
+   "url": "https://www.pref.chiba.lg.jp/kyouiku/seisaku/iken/2025/3rd-plan-2nd-iken.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
   "https://www.pref.chiba.lg.jp/gyoshigen/iken/2025/keikakukijun.html": {
    "id": "fc69522824",
    "pref": "千葉県",
@@ -9304,7 +9547,7 @@
    "url": "https://www.pref.chiba.lg.jp/gyoshigen/iken/2025/keikakukijun.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/suisan/iken/r7/azisababoukeami.html": {
@@ -9314,7 +9557,7 @@
    "url": "https://www.pref.chiba.lg.jp/suisan/iken/r7/azisababoukeami.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/suisan/iken/r7/kakouriyousaba.html": {
@@ -9324,7 +9567,7 @@
    "url": "https://www.pref.chiba.lg.jp/suisan/iken/r7/kakouriyousaba.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/kyouiku/syokuin/iken/2024/kanrikisoku2.html": {
@@ -9334,7 +9577,7 @@
    "url": "https://www.pref.chiba.lg.jp/kyouiku/syokuin/iken/2024/kanrikisoku2.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/senkan/iken/2025/senkankaisei.html": {
@@ -9344,7 +9587,7 @@
    "url": "https://www.pref.chiba.lg.jp/senkan/iken/2025/senkankaisei.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/shigen/iken/2025/kaigan-keikaku.html": {
@@ -9354,7 +9597,7 @@
    "url": "https://www.pref.chiba.lg.jp/shigen/iken/2025/kaigan-keikaku.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/gyoshigen/iken/2025/r7-unagi.html": {
@@ -9364,7 +9607,7 @@
    "url": "https://www.pref.chiba.lg.jp/gyoshigen/iken/2025/r7-unagi.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/eishi/iken/2025/r7iken-seikatsu1.html": {
@@ -9374,7 +9617,7 @@
    "url": "https://www.pref.chiba.lg.jp/eishi/iken/2025/r7iken-seikatsu1.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/gakuji/iken/2024/saisoku.html": {
@@ -9384,7 +9627,7 @@
    "url": "https://www.pref.chiba.lg.jp/gakuji/iken/2024/saisoku.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/taiki/iken/2025/s-kokujikaisei.html": {
@@ -9394,7 +9637,7 @@
    "url": "https://www.pref.chiba.lg.jp/taiki/iken/2025/s-kokujikaisei.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/seisaku/iken/2025/sougoukeikaku.html": {
@@ -9404,7 +9647,7 @@
    "url": "https://www.pref.chiba.lg.jp/seisaku/iken/2025/sougoukeikaku.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/suisan/iken/r6/teguri3-boshuu.html": {
@@ -9414,7 +9657,7 @@
    "url": "https://www.pref.chiba.lg.jp/suisan/iken/r6/teguri3-boshuu.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/suiho/iken/r7/osendojoyoukou.html": {
@@ -9424,7 +9667,7 @@
    "url": "https://www.pref.chiba.lg.jp/suiho/iken/r7/osendojoyoukou.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/kenchiku/iken/r07/teikihoukoku.html": {
@@ -9434,7 +9677,7 @@
    "url": "https://www.pref.chiba.lg.jp/kenchiku/iken/r07/teikihoukoku.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/youchi/iken/2025/r7-pubcom.html": {
@@ -9444,7 +9687,7 @@
    "url": "https://www.pref.chiba.lg.jp/youchi/iken/2025/r7-pubcom.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/kaiku/iken/r6/kaikuiken.html": {
@@ -9454,7 +9697,7 @@
    "url": "https://www.pref.chiba.lg.jp/kaiku/iken/r6/kaikuiken.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/kenchiku/iken/r07/jyoureikaisetsu2025.html": {
@@ -9464,7 +9707,7 @@
    "url": "https://www.pref.chiba.lg.jp/kenchiku/iken/r07/jyoureikaisetsu2025.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/kouhou/iken/r7/tyuusya-kyoka.html": {
@@ -9474,7 +9717,7 @@
    "url": "https://www.pref.chiba.lg.jp/kouhou/iken/r7/tyuusya-kyoka.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/kouhou/iken/r7/koutu-saisoku.html": {
@@ -9484,7 +9727,7 @@
    "url": "https://www.pref.chiba.lg.jp/kouhou/iken/r7/koutu-saisoku.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/jinji/ninyou/iken/2025/digital-kaisei.html": {
@@ -9494,7 +9737,7 @@
    "url": "https://www.pref.chiba.lg.jp/jinji/ninyou/iken/2025/digital-kaisei.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/haishi/iken/2025/izikanriyoukou.html": {
@@ -9504,7 +9747,7 @@
    "url": "https://www.pref.chiba.lg.jp/haishi/iken/2025/izikanriyoukou.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/jika/iken/2025/kihonkeikakuminaoshi.html": {
@@ -9514,7 +9757,7 @@
    "url": "https://www.pref.chiba.lg.jp/jika/iken/2025/kihonkeikakuminaoshi.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/chiroui/iken/2025/roui-jyouhou-kisoku.html": {
@@ -9524,7 +9767,7 @@
    "url": "https://www.pref.chiba.lg.jp/chiroui/iken/2025/roui-jyouhou-kisoku.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/kaiku/iken/r7/kaikukaisei.html": {
@@ -9534,7 +9777,7 @@
    "url": "https://www.pref.chiba.lg.jp/kaiku/iken/r7/kaikukaisei.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/kaiku/iken/r7/naisuikaisei.html": {
@@ -9544,7 +9787,7 @@
    "url": "https://www.pref.chiba.lg.jp/kaiku/iken/r7/naisuikaisei.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/bunshin/iken/2025/r7kaikankisokukaisei.html": {
@@ -9554,7 +9797,7 @@
    "url": "https://www.pref.chiba.lg.jp/bunshin/iken/2025/r7kaikankisokukaisei.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/suisan/umigyo-kihonkousou/umigyoukihonkousou-boshuu.html": {
@@ -9564,7 +9807,7 @@
    "url": "https://www.pref.chiba.lg.jp/suisan/umigyo-kihonkousou/umigyoukihonkousou-boshuu.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/kenshidou/iken/2024/fukushihoushinan.html": {
@@ -9574,7 +9817,7 @@
    "url": "https://www.pref.chiba.lg.jp/kenshidou/iken/2024/fukushihoushinan.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/yard/iken/2024/zandosinsakizyun.html": {
@@ -9584,7 +9827,7 @@
    "url": "https://www.pref.chiba.lg.jp/yard/iken/2024/zandosinsakizyun.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/dantai/iken/2022/engankaizenshikin2022.html": {
@@ -9594,7 +9837,7 @@
    "url": "https://www.pref.chiba.lg.jp/dantai/iken/2022/engankaizenshikin2022.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/shinrin/iken/r6/kizyun-sisinkaisei.html": {
@@ -9604,7 +9847,7 @@
    "url": "https://www.pref.chiba.lg.jp/shinrin/iken/r6/kizyun-sisinkaisei.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/shizen/iken/2024/shikkoukaisei2.html": {
@@ -9614,7 +9857,7 @@
    "url": "https://www.pref.chiba.lg.jp/shizen/iken/2024/shikkoukaisei2.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/kkbunka/iken/2024/iken2024.html": {
@@ -9624,7 +9867,7 @@
    "url": "https://www.pref.chiba.lg.jp/kkbunka/iken/2024/iken2024.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/taiki/iken/2024/voc-iken-boshu.html": {
@@ -9634,7 +9877,7 @@
    "url": "https://www.pref.chiba.lg.jp/taiki/iken/2024/voc-iken-boshu.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/shoufuku/iken/2024/gambleplaniken.html": {
@@ -9644,7 +9887,7 @@
    "url": "https://www.pref.chiba.lg.jp/shoufuku/iken/2024/gambleplaniken.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/zeimu/iken/2024/202502/202502.html": {
@@ -9654,7 +9897,7 @@
    "url": "https://www.pref.chiba.lg.jp/zeimu/iken/2024/202502/202502.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/kosodate/iken/2024/kodomokeikaku.html": {
@@ -9664,7 +9907,7 @@
    "url": "https://www.pref.chiba.lg.jp/kosodate/iken/2024/kodomokeikaku.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/dejisui/iken/2024/digital-kikai.html": {
@@ -9674,7 +9917,7 @@
    "url": "https://www.pref.chiba.lg.jp/dejisui/iken/2024/digital-kikai.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/shoubou/iken/2024/kouikika.html": {
@@ -9684,7 +9927,7 @@
    "url": "https://www.pref.chiba.lg.jp/shoubou/iken/2024/kouikika.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/kouhou/iken/r6/juhotouken-syobun.html": {
@@ -9694,7 +9937,7 @@
    "url": "https://www.pref.chiba.lg.jp/kouhou/iken/r6/juhotouken-syobun.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/kouen/iken/2024/kisokukaisei.html": {
@@ -9704,7 +9947,7 @@
    "url": "https://www.pref.chiba.lg.jp/kouen/iken/2024/kisokukaisei.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/seihou/iken/r6/bunshokan-ikenboshuu.html": {
@@ -9714,7 +9957,7 @@
    "url": "https://www.pref.chiba.lg.jp/seihou/iken/r6/bunshokan-ikenboshuu.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/sanjin/iken/2024/syougai-kisokukaisei.html": {
@@ -9724,7 +9967,7 @@
    "url": "https://www.pref.chiba.lg.jp/sanjin/iken/2024/syougai-kisokukaisei.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/kouhou/iken/r6/fuzoku-kisoku.html": {
@@ -9734,7 +9977,7 @@
    "url": "https://www.pref.chiba.lg.jp/kouhou/iken/r6/fuzoku-kisoku.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/kouhou/iken/r6/kouan-kisoku.html": {
@@ -9744,7 +9987,7 @@
    "url": "https://www.pref.chiba.lg.jp/kouhou/iken/r6/kouan-kisoku.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/seihou/iken/r6/koueki-ikenboshuu.html": {
@@ -9754,7 +9997,7 @@
    "url": "https://www.pref.chiba.lg.jp/seihou/iken/r6/koueki-ikenboshuu.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/tokei/iken/2024/moridosekousaisoku.html": {
@@ -9764,7 +10007,7 @@
    "url": "https://www.pref.chiba.lg.jp/tokei/iken/2024/moridosekousaisoku.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/tokei/iken/2024/moridokyokashinsakijunn.html": {
@@ -9774,7 +10017,7 @@
    "url": "https://www.pref.chiba.lg.jp/tokei/iken/2024/moridokyokashinsakijunn.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/tokei/iken/2024/moridogyouseishidoushishinn.html": {
@@ -9784,7 +10027,7 @@
    "url": "https://www.pref.chiba.lg.jp/tokei/iken/2024/moridogyouseishidoushishinn.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/tokei/iken/2024/kaihatusaisokukaisei2024.html": {
@@ -9794,7 +10037,7 @@
    "url": "https://www.pref.chiba.lg.jp/tokei/iken/2024/kaihatusaisokukaisei2024.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/tokei/iken/2024/kaihatukaisetukaisei2024.html": {
@@ -9804,7 +10047,7 @@
    "url": "https://www.pref.chiba.lg.jp/tokei/iken/2024/kaihatukaisetukaisei2024.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/kenchiku/jigyousha/kenchiku/kijunhou/index.html": {
@@ -9814,7 +10057,7 @@
    "url": "https://www.pref.chiba.lg.jp/kenchiku/jigyousha/kenchiku/kijunhou/index.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/kenchiku/jigyousha/kenchiku/kijunhou/iken-index.html": {
@@ -9824,7 +10067,7 @@
    "url": "https://www.pref.chiba.lg.jp/kenchiku/jigyousha/kenchiku/kijunhou/iken-index.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.chiba.lg.jp/suisan/iken/r8/baikago.html#07c597b641": {
@@ -9834,7 +10077,7 @@
    "url": "https://www.pref.chiba.lg.jp/suisan/iken/r8/baikago.html",
    "start": "2026-10-02",
    "deadline": "2026-11-02",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-02"
   },
   "https://www.pref.chiba.lg.jp/seihou/iken/r8/koueki-ikenboshuu.html#2df4d28cb4": {
@@ -9844,7 +10087,7 @@
    "url": "https://www.pref.chiba.lg.jp/seihou/iken/r8/koueki-ikenboshuu.html",
    "start": "2026-10-22",
    "deadline": "2026-11-20",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-22"
   },
   "https://www.pref.chiba.lg.jp/kyouiku/taiiku/iken/2026/bukatudoutiikitennkai.html#a8e5d0a70b": {
@@ -9854,7 +10097,7 @@
    "url": "https://www.pref.chiba.lg.jp/kyouiku/taiiku/iken/2026/bukatudoutiikitennkai.html",
    "start": "2026-09-18",
    "deadline": "2026-10-19",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/koukikeikaku.html#3b3e48517f": {
@@ -9864,7 +10107,7 @@
    "url": "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/koukikeikaku.html",
    "start": "2026-11-09",
    "deadline": "2026-12-07",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-10"
   },
   "https://www.my.metro.tokyo.lg.jp/w/039-20261030-275387137": {
@@ -9874,7 +10117,7 @@
    "url": "https://www.my.metro.tokyo.lg.jp/w/039-20261030-275387137",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-04",
    "detail": {
     "files": [],
@@ -9889,7 +10132,7 @@
    "url": "https://www.zaimu.metro.tokyo.lg.jp/zaisei/zaisei/zigyou_teian",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-05"
   },
   "https://www.fukushi.metro.tokyo.lg.jp/information/press/2026/10/102101": {
@@ -9899,7 +10142,7 @@
    "url": "https://www.fukushi.metro.tokyo.lg.jp/information/press/2026/10/102101",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-22",
    "list": true
   },
@@ -9910,7 +10153,7 @@
    "url": "https://www.fukushi.metro.tokyo.lg.jp/information/press/2026/10/101615",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-17",
    "list": true
   },
@@ -9921,7 +10164,7 @@
    "url": "https://www.fukushi.metro.tokyo.lg.jp/information/press/2026/9/090701",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-15",
    "list": true
   },
@@ -9932,7 +10175,7 @@
    "url": "https://www.hokeniryo.metro.tokyo.lg.jp/information/press/2026/09/2026090702",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20",
    "list": true
   },
@@ -9943,7 +10186,7 @@
    "url": "https://www.kensetsu.metro.tokyo.lg.jp/information/press/r8/06/2026062602",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-21",
    "list": true
   },
@@ -9954,7 +10197,7 @@
    "url": "https://www.soumu.metro.tokyo.lg.jp/01soumu-johokokaika/jyuyokohyo/2",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-07",
    "list": true
   },
@@ -9965,7 +10208,7 @@
    "url": "https://www.my.metro.tokyo.lg.jp/search/?tag=187671",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-07",
    "list": true
   },
@@ -10026,7 +10269,7 @@
    "url": "https://www.my.metro.tokyo.lg.jp/business/search/?category=188532&utm_source=search&utm_medium=internal&utm_id=sidebar",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -10177,7 +10420,7 @@
    "url": "https://www.hokeniryo.metro.tokyo.lg.jp/basic",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20"
   },
   "https://www.hokeniryo.metro.tokyo.lg.jp/kansen/info": {
@@ -10187,7 +10430,7 @@
    "url": "https://www.hokeniryo.metro.tokyo.lg.jp/kansen/info",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20"
   },
   "https://www.hokeniryo.metro.tokyo.lg.jp/kansen/taisaku": {
@@ -10197,7 +10440,7 @@
    "url": "https://www.hokeniryo.metro.tokyo.lg.jp/kansen/taisaku",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20"
   },
   "https://www.hokeniryo.metro.tokyo.lg.jp/kankyo/kankyo-eisei": {
@@ -10207,7 +10450,7 @@
    "url": "https://www.hokeniryo.metro.tokyo.lg.jp/kankyo/kankyo-eisei",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20"
   },
   "https://www.hokeniryo.metro.tokyo.lg.jp/kankyo/kaso": {
@@ -10217,7 +10460,7 @@
    "url": "https://www.hokeniryo.metro.tokyo.lg.jp/kankyo/kaso",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20"
   },
   "https://www.metro.tokyo.lg.jp/information/press/2026/09/2026090707": {
@@ -10242,7 +10485,7 @@
    "url": "https://www.hokeniryo.metro.tokyo.lg.jp/policy/kojin_hogo",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20"
   },
   "https://www.kensetsu.metro.tokyo.lg.jp/basic": {
@@ -10322,7 +10565,7 @@
    "url": "https://www.metro.tokyo.lg.jp/information/press/2026/03/2026030207",
    "start": "2026-10-30",
    "deadline": "2026-10-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-24"
   },
   "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026112620": {
@@ -10347,7 +10590,7 @@
    "url": "https://www.metro.tokyo.lg.jp/information/press/2026/10/2026103016",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-23",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-02",
    "detail": {
     "files": [],
@@ -10432,7 +10675,7 @@
    "url": "https://www.my.metro.tokyo.lg.jp/w/111-20260327-249544437",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-15"
   },
   "https://www.my.metro.tokyo.lg.jp/w/017-20260326-249319100": {
@@ -10442,7 +10685,7 @@
    "url": "https://www.my.metro.tokyo.lg.jp/w/017-20260326-249319100",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-15"
   },
   "https://www.my.metro.tokyo.lg.jp/w/000-20240829-54095684": {
@@ -10507,7 +10750,7 @@
    "url": "https://www.fukushi.metro.tokyo.lg.jp/information/press/2026/10/101905",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-20",
    "list": true
   },
@@ -10518,7 +10761,7 @@
    "url": "https://www.my.metro.tokyo.lg.jp/w/000-20261119-280007226",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20"
   },
   "https://www.my.metro.tokyo.lg.jp/w/000-20261116-279177392": {
@@ -10528,7 +10771,7 @@
    "url": "https://www.my.metro.tokyo.lg.jp/w/000-20261116-279177392",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-17"
   },
   "https://www.my.metro.tokyo.lg.jp/w/000-20261106-276803685": {
@@ -10724,7 +10967,7 @@
    "url": "https://www.pref.kanagawa.jp/docs/v2x/pub/c2036390.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-27",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-30",
    "detail": {
     "files": [
@@ -10826,7 +11069,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/bousai/jyorei.html",
    "start": "2026-11-04",
    "deadline": "2026-11-20",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-05"
   },
   "https://www.pref.ishikawa.lg.jp/kenju/shisaku/taishin/taishinr8.html#47a1b038b3": {
@@ -10836,7 +11079,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/kenju/shisaku/taishin/taishinr8.html",
    "start": "2026-10-20",
    "deadline": "2026-11-10",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-20"
   },
   "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/bousaikeikaku/public_comment/20261013.html#f3d2ed259b": {
@@ -10846,7 +11089,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/bousaikeikaku/public_comment/20261013.html",
    "start": "2026-10-09",
    "deadline": "2026-11-09",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-10"
   },
   "https://www.pref.ishikawa.lg.jp/johosei/digital/vision_pubkomments.html#477a8d4a81": {
@@ -10856,7 +11099,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/vision_pubkomments.html",
    "start": "2026-09-07",
    "deadline": "2026-10-09",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.ishikawa.lg.jp/syoko/syokubunka/publiccomment2026.html#682bfe54b0": {
@@ -10866,7 +11109,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/syokubunka/publiccomment2026.html",
    "start": "2026-09-04",
    "deadline": "2026-09-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.ishikawa.lg.jp/bousai/jyorei.html": {
@@ -11004,7 +11247,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/syokubunka/publiccomment2026.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28",
    "list": true
   },
@@ -11025,7 +11268,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/fund/seichoufund.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11036,7 +11279,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/minato/puropo.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11047,7 +11290,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_syoukibo_r8_proposal.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11058,7 +11301,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/minato/puropo2.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11069,7 +11312,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/kakuben/kakuben.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11090,7 +11333,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/startup/koukyoutyoutatu-sekkei.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11101,7 +11344,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/kagaryori_forum.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11112,7 +11355,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/startup/noto-su-koubo.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11123,7 +11366,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/kurasuta/cluster_propo.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11154,7 +11397,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/startup/notokyoryokutai-recruit.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11175,7 +11418,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/syoene/syoene_puropo.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11186,7 +11429,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/startup/notokigyo-kyoryokutaiprp.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11197,7 +11440,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/brand_design_camp2025_seminar.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11208,7 +11451,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/brand_design_camp2025_program.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11229,7 +11472,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/kagaryori.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11250,7 +11493,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_design_camp2024_ci.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11261,7 +11504,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_design_camp2024_dd.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11272,7 +11515,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/startup/kyoten.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11283,7 +11526,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/aeon/ishikawafair.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11294,7 +11537,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_dojo_gaikan_torikumi.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11305,7 +11548,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi20231201.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11316,7 +11559,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/sangyoshinkoshishinpubcome.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11327,7 +11570,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/zero/documents/syunnran.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11348,7 +11591,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi20230808.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11359,7 +11602,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/gx2.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11370,7 +11613,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/sangyoukakushinsemina.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11381,7 +11624,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi20230711.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11392,7 +11635,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_dojo_zyuyou.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11403,7 +11646,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi2.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11414,7 +11657,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11425,7 +11668,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_dojo_zyuyou_torikumi.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11436,7 +11679,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/syouene.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11457,7 +11700,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/zero/zero.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-10",
    "list": true
   },
@@ -11468,8 +11711,19 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/koubo/suisochousa.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/healthcare/kyogikai/20211018.html": {
+   "id": "3ea3023952",
+   "pref": "石川県",
+   "title": "「石川県における水素導入・利活用等アクションプラン策定業務」業務委託プロポーザルの実施について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/healthcare/kyogikai/20211018.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29",
    "list": true
   },
   "https://www.pref.ishikawa.lg.jp/syoko/shouhinkikaku/bosyu.html": {
@@ -11479,7 +11733,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/shouhinkikaku/bosyu.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.ishikawa.lg.jp/syoko/corona/setsubi/2020.html": {
@@ -11489,7 +11743,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/corona/setsubi/2020.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
   },
   "https://www.pref.ishikawa.lg.jp/syoko/corona/shinseihin/2020.html": {
@@ -11499,8 +11753,52 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/corona/shinseihin/2020.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-23"
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/kenkoukeiei.html": {
+   "id": "47104fe057",
+   "pref": "石川県",
+   "title": "「コロナ時代だからこそ取り組む健康経営」講演会について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/kenkoukeiei.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/keieijizokusienkin/puropozaru.html": {
+   "id": "377f3bd200",
+   "pref": "石川県",
+   "title": "「石川県経営持続支援金及び石川県版家賃支援給付金管理運営事業」業務委託先の公募について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/keieijizokusienkin/puropozaru.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkei_shisatsu.html": {
+   "id": "819d1c786e",
+   "pref": "石川県",
+   "title": "岐阜県IoT活用先進企業視察ツアーの参加者募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkei_shisatsu.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkeiseminer.html": {
+   "id": "7f927c1d3d",
+   "pref": "石川県",
+   "title": "AI・IoT導入セミナー・交流会(岐阜県・石川県企業交流会)参加企業の募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkeiseminer.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-29",
+   "first_seen": "2026-11-29",
+   "list": true
   },
   "https://www.pref.fukui.lg.jp/doc/kouho/pabukome/publicjissi2.html": {
    "id": "68b09f22a6",
@@ -11569,7 +11867,7 @@
    "url": "https://www.pref.yamanashi.jp/hataraku/event/0806/internship_onlinetour.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-24"
   },
   "https://www.pref.yamanashi.jp/shinrin-ss/event/genbakengaku2026.html": {
@@ -11589,7 +11887,7 @@
    "url": "https://www.pref.yamanashi.jp/chouju/houmonnkaigoservice/houmonnkaigoservice.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28",
    "list": true
   },
@@ -11751,7 +12049,7 @@
    "url": "https://www.pref.nagano.lg.jp/koho/kensei/koho/public/r08pabukome6.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-10",
    "list": true
   },
@@ -11777,7 +12075,7 @@
    "url": "https://www.pref.nagano.lg.jp/koho/kensei/koho/public/r08pabukome11.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20",
    "list": true
   },
@@ -11788,7 +12086,7 @@
    "url": "https://www.pref.nagano.lg.jp/koho/kensei/koho/public/r08pabukome13.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-27",
    "list": true
   },
@@ -11799,7 +12097,7 @@
    "url": "https://www.pref.nagano.lg.jp/koho/kensei/koho/public/r08pabukome12.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-26",
    "list": true
   },
@@ -11810,7 +12108,7 @@
    "url": "https://www.pref.nagano.lg.jp/koho/kensei/koho/public/r08pabukome8.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-11",
    "list": true
   },
@@ -11971,7 +12269,7 @@
    "url": "https://www.pref.nagano.lg.jp/kigyo/kensei/nyusatsu/kokyokoji/propo-sugadaira-replace.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-11"
   },
   "https://www.pref.nagano.lg.jp/kigyo/kensei/propo/261015proposal.html": {
@@ -12031,7 +12329,7 @@
    "url": "https://www.pref.gifu.lg.jp/page/458461.html",
    "start": "2027-01-16",
    "deadline": "2027-02-16",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.gifu.lg.jp/page/518897.html": {
@@ -12041,7 +12339,7 @@
    "url": "https://www.pref.gifu.lg.jp/page/518897.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-11"
   },
   "https://www.pref.gifu.lg.jp/page/522423.html": {
@@ -12425,7 +12723,7 @@
    "url": "https://www.pref.shizuoka.jp/kensei/gyoseikaikaku/johokokai/1002310/1067293/1067295/1086284.html",
    "start": "2026-10-29",
    "deadline": "2026-11-30",
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-29",
    "detail": {
     "files": [
@@ -12453,7 +12751,7 @@
    "url": "https://www.pref.shizuoka.jp/kensei/gyoseikaikaku/johokokai/1002310/1067293/1067295/1086205.html",
    "start": "2026-11-02",
    "deadline": "2026-11-30",
-   "checked": "2026-11-23",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-02",
    "detail": {
     "files": [
@@ -12641,7 +12939,7 @@
    "url": "https://www.pref.aichi.jp/press-release/assessment/tatekae2026.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-27",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-30",
    "detail": {
     "files": [
@@ -13055,7 +13353,7 @@
    "url": "https://www.pref.shiga.lg.jp/bj00/10105.html",
    "start": "2026-10-23",
    "deadline": "2026-11-22",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-24"
   },
   "https://www.pref.shiga.lg.jp/bj00/10105.html#c802e43bea": {
@@ -13065,7 +13363,7 @@
    "url": "https://www.pref.shiga.lg.jp/bj00/10105.html",
    "start": "2026-08-06",
    "deadline": "2026-09-07",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.shiga.lg.jp/menu/14923.html": {
@@ -13137,7 +13435,7 @@
    "url": "https://www.pref.kyoto.jp/comment/list.html",
    "start": "2026-10-01",
    "deadline": "2026-10-21",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-24"
   },
   "https://www.pref.kyoto.jp/comment/list.html#270d46d004": {
@@ -13147,7 +13445,7 @@
    "url": "https://www.pref.kyoto.jp/comment/list.html",
    "start": "2026-10-06",
    "deadline": "2026-10-26",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-28"
   },
   "https://www.pref.kyoto.jp/comment/list.html#2e17b8144e": {
@@ -13157,7 +13455,7 @@
    "url": "https://www.pref.kyoto.jp/comment/list.html",
    "start": "2026-10-06",
    "deadline": "2026-10-26",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-28"
   },
   "https://www.pref.kyoto.jp/kotsuanzen/news/12jikeikaku.html": {
@@ -13177,7 +13475,7 @@
    "url": "https://www.pref.osaka.lg.jp/o130160/jumachi/mansionplan/index.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-31",
    "detail": {
     "files": [
@@ -13291,7 +13589,7 @@
    "url": "https://www.pref.osaka.lg.jp/o070050/fumin/public/seido.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-16",
    "list": true
   },
@@ -13312,7 +13610,7 @@
    "url": "https://www.pref.osaka.lg.jp/fuseiunei/kouchou/publiccomment/dokushokankyouseibi/index.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-16",
    "list": true
   },
@@ -13453,7 +13751,7 @@
    "url": "https://web.pref.hyogo.lg.jp/sr13/tabunka_pc.html",
    "start": "2026-11-10",
    "deadline": "2026-11-30",
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-11",
    "detail": {
     "files": [
@@ -13561,7 +13859,7 @@
    "url": "https://web.pref.hyogo.lg.jp/nk16/r8kukakugyojyokeikakuhenkousakutei.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-11"
   },
   "https://web.pref.hyogo.lg.jp/sr06/12th-pubcomme.html": {
@@ -13621,7 +13919,7 @@
    "url": "https://www.pref.wakayama.lg.jp/prefg/080900/d00222877.html",
    "start": "2026-09-11",
    "deadline": "2026-10-13",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.wakayama.lg.jp/prefg/021400/d00223246.html#1f9e1af0d6": {
@@ -13631,7 +13929,7 @@
    "url": "https://www.pref.wakayama.lg.jp/prefg/021400/d00223246.html",
    "start": "2026-09-18",
    "deadline": "2026-10-17",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-06"
   },
   "https://www.pref.tottori.lg.jp/330872.htm": {
@@ -13691,7 +13989,7 @@
    "url": "http://www.pref.okayama.lg.jp/page/1063942.html",
    "start": "2026-11-24",
    "deadline": "2026-12-25",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-25"
   },
   "https://www.pref.okayama.lg.jp/page/1065238.html#151f03924b": {
@@ -13701,7 +13999,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1065238.html",
    "start": "2026-11-25",
    "deadline": "2026-12-24",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-26"
   },
   "https://www.pref.okayama.lg.jp/page/1065269.html#4f667f531e": {
@@ -13711,7 +14009,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1065269.html",
    "start": "2026-11-25",
    "deadline": "2026-12-24",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-26"
   },
   "https://www.pref.okayama.lg.jp/page/1015327.html#7a64824030": {
@@ -13721,7 +14019,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1015327.html",
    "start": "2026-11-19",
    "deadline": "2026-12-23",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20"
   },
   "https://www.pref.okayama.lg.jp/page/1065581.html#3e99c7d9dc": {
@@ -13731,7 +14029,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1065581.html",
    "start": "2026-11-18",
    "deadline": "2026-12-21",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.okayama.lg.jp/page/1064541.html#8e85ffb3d5": {
@@ -13741,7 +14039,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1064541.html",
    "start": "2026-11-19",
    "deadline": "2026-12-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20"
   },
   "https://www.pref.okayama.lg.jp/page/1064506.html#7f3356c1b2": {
@@ -13751,7 +14049,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1064506.html",
    "start": "2026-11-18",
    "deadline": "2026-12-17",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.okayama.lg.jp/page/886475.html#e82884141c": {
@@ -13761,7 +14059,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/886475.html",
    "start": "2026-11-18",
    "deadline": "2026-12-17",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.okayama.lg.jp/page/1064784.html#5835579913": {
@@ -13771,7 +14069,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1064784.html",
    "start": "2026-11-18",
    "deadline": "2026-12-17",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.okayama.lg.jp/page/1062418.html#cfae34dfa5": {
@@ -13781,7 +14079,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1062418.html",
    "start": "2026-11-04",
    "deadline": "2026-12-03",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-26"
   },
   "https://www.pref.okayama.lg.jp/page/1060117.html#d5a73813d9": {
@@ -13791,7 +14089,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1060117.html",
    "start": "2026-08-17",
    "deadline": "2026-09-16",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.okayama.lg.jp/page/detail-27123.html": {
@@ -13801,7 +14099,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/detail-27123.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-11"
   },
   "http://www.pref.okayama.lg.jp/page/1063942.html": {
@@ -14265,7 +14563,7 @@
    "url": "https://www.pref.hiroshima.lg.jp/soshiki/230/visionkaitei-publiccommentskekka.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-03"
   },
   "https://www.pref.hiroshima.lg.jp/site/chuusankanchiikishinkoujourei/": {
@@ -14831,7 +15129,7 @@
    "url": "https://www.pref.ehime.jp/page/159882.html",
    "start": "2026-09-29",
    "deadline": "2026-10-28",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-21"
   },
   "https://www.pref.ehime.jp/page/155694.html": {
@@ -15082,34 +15380,6 @@
     "contact": ""
    }
   },
-  "https://www.pref.kochi.lg.jp/doc/2026083100053/": {
-   "id": "2fd782d37c",
-   "pref": "高知県",
-   "title": "林地開発の許可基準の一部改正について(意見公募期間:令和8年8月1日から8月30日まで 提出意見数 0件)",
-   "url": "https://www.pref.kochi.lg.jp/doc/2026083100053/",
-   "start": "2026-08-01",
-   "deadline": "2026-08-30",
-   "checked": "2026-10-01",
-   "first_seen": "2026-10-01",
-   "detail": {
-    "files": [
-     {
-      "name": "林地開発の許可基準[PDF：536KB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026083100053/file_contents/file_kyokakijun_1.pdf"
-     },
-     {
-      "name": "新旧対照表[PDF：274KB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026083100053/file_contents/file_shinkyu_1.pdf"
-     },
-     {
-      "name": "「林地開発の許可基準」の一部改正の概要について[PDF：46.8KB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026083100053/file_contents/file_gaiyo_1.pdf"
-     }
-    ],
-    "howto": "",
-    "contact": ""
-   }
-  },
   "https://www.pref.kochi.lg.jp/doc/2026081800160/": {
    "id": "e5549ad6ba",
    "pref": "高知県",
@@ -15137,16 +15407,6 @@
     "howto": "次のいずれかの方法で提出してください。\n電子メール:010201@ken.pref.kochi.lg.jp\n郵送:〒780-8570 高知市丸ノ内1-2-20 高知県危機管理部南海トラフ地震対策課\nFAX:088-823-9253",
     "contact": ""
    }
-  },
-  "https://www.pref.kochi.lg.jp/doc/2026073100056/": {
-   "id": "1a8409473c",
-   "pref": "高知県",
-   "title": "林地開発の許可基準の一部改正について(意見公募期間:令和8年8月1日から8月30日まで)",
-   "url": "https://www.pref.kochi.lg.jp/doc/2026073100056/",
-   "start": "2026-08-01",
-   "deadline": "2026-08-30",
-   "checked": "2026-09-28",
-   "first_seen": "2026-09-28"
   },
   "https://www.pref.kochi.lg.jp/doc/2026070600139/": {
    "id": "fe655c88d1",
@@ -15868,7 +16128,7 @@
    "url": "https://www.pref.kumamoto.jp/soshiki/54/87654.html",
    "start": "2027-05-01",
    "deadline": "2027-05-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-29"
   },
   "https://www.pref.kumamoto.jp/soshiki/54/94639.html#3c2133d2d7": {
@@ -15878,7 +16138,7 @@
    "url": "https://www.pref.kumamoto.jp/soshiki/54/94639.html",
    "start": "2027-04-30",
    "deadline": "2027-05-29",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-29"
   },
   "https://www.pref.kumamoto.jp/soshiki/85/270939.html": {
@@ -16034,7 +16294,7 @@
    "url": "https://www.pref.kagoshima.jp/site.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-11-26",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20"
   },
   "https://www.pref.kagoshima.jp/af04/12thpubliccomment.html#da3871fff7": {
@@ -16044,7 +16304,7 @@
    "url": "https://www.pref.kagoshima.jp/af04/12thpubliccomment.html",
    "start": "2026-10-09",
    "deadline": "2026-11-09",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20"
   },
   "https://www.pref.kagoshima.jp//ag06/chagyoshinkou/koshian2026.html#d770440eb5": {
@@ -16054,7 +16314,7 @@
    "url": "https://www.pref.kagoshima.jp//ag06/chagyoshinkou/koshian2026.html",
    "start": "2026-10-09",
    "deadline": "2026-11-10",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-20"
   },
   "https://www.pref.kagoshima.jp/ah07/kasen/ryuuikisuigaitaisaku.html#2bf1fb14fc": {
@@ -16064,7 +16324,7 @@
    "url": "https://www.pref.kagoshima.jp/ah07/kasen/ryuuikisuigaitaisaku.html",
    "start": "2026-11-09",
    "deadline": "2026-12-09",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-07"
   },
   "https://www.pref.kagoshima.jp/ah07/kasen/ryuuikisuigaitaisaku.html": {
@@ -16170,7 +16430,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041966.html",
    "start": "2026-11-16",
    "deadline": "2026-12-15",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-16"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041941.html#a9974aa8a1": {
@@ -16180,7 +16440,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041941.html",
    "start": "2026-11-19",
    "deadline": "2026-12-18",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042165.html#e388cb10ab": {
@@ -16190,7 +16450,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042165.html",
    "start": "2026-11-26",
    "deadline": "2026-12-25",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-11-26"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1040827.html#8bceb8212b": {
@@ -16200,7 +16460,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1040827.html",
    "start": "2026-08-25",
    "deadline": "2026-09-25",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041365.html#f534df1a14": {
@@ -16210,7 +16470,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041365.html",
    "start": "2026-09-10",
    "deadline": "2026-09-30",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041564.html#21ffa7eecd": {
@@ -16220,7 +16480,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041564.html",
    "start": "2026-09-30",
    "deadline": "2026-10-23",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-10-01"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041219.html#3ab514b6e0": {
@@ -16230,7 +16490,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041219.html",
    "start": "2026-09-07",
    "deadline": "2026-10-07",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041153.html#3c75aa536f": {
@@ -16240,7 +16500,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041153.html",
    "start": "2026-09-04",
    "deadline": "2026-10-09",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1040871.html#1e65296491": {
@@ -16250,7 +16510,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1040871.html",
    "start": "2026-08-14",
    "deadline": "2026-09-14",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041966.html": {
