@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:10+09:00",
+ "updated": "2026-11-30T12:10+09:00",
  "status": {
   "北海道": {
    "url": "https://www.pref.hokkaido.lg.jp/public.html",
@@ -46,7 +46,7 @@
   "茨城県": {
    "url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/category/public-comment.html",
    "error": null,
-   "open": 8,
+   "open": 10,
    "checked": "2026-11-30"
   },
   "栃木県": {
@@ -111,14 +111,14 @@
   },
   "山梨県": {
    "url": "https://www.pref.yamanashi.jp/gyoukaku/public/index.html",
-   "error": "<urlopen error [Errno 104] Connection reset by peer>",
+   "error": "<urlopen error timed out>",
    "open": 1,
    "checked": "2026-11-30"
   },
   "長野県": {
    "url": "https://www.pref.nagano.lg.jp/koho/kensei/koho/public/index.html",
    "error": null,
-   "open": 2,
+   "open": 3,
    "checked": "2026-11-30"
   },
   "岐阜県": {
@@ -171,7 +171,7 @@
   },
   "奈良県": {
    "url": "https://www.pref.nara.lg.jp/kenseijouhou/kouhou/kenminnokoe/publiccomment/index.html",
-   "error": "HTTP Error 408: Request Timeout",
+   "error": null,
    "open": 0,
    "checked": "2026-11-30"
   },
@@ -213,7 +213,7 @@
   },
   "徳島県": {
    "url": "https://www.pref.tokushima.lg.jp/public_comment/",
-   "error": "<urlopen error [Errno 104] Connection reset by peer>",
+   "error": null,
    "open": 5,
    "checked": "2026-11-30"
   },
@@ -274,7 +274,7 @@
   "鹿児島県": {
    "url": "https://www.pref.kagoshima.jp/kohokocho/public/index.html",
    "error": null,
-   "open": 2,
+   "open": 3,
    "checked": "2026-11-30"
   },
   "沖縄県": {
@@ -385,7 +385,7 @@
    "url": "https://www.pref.osaka.lg.jp/o130160/jumachi/mansionplan/index.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-29",
+   "checked": "2026-11-30",
    "first_seen": "2026-10-31",
    "detail": {
     "files": [
@@ -3639,6 +3639,39 @@
    "tags": []
   },
   {
+   "id": "33d11aafcb",
+   "pref": "長野県",
+   "title": "長野県出資等外郭団体「改革基本方針」の改訂(案)について",
+   "url": "https://www.pref.nagano.lg.jp/gyokaku/kensei/soshiki/soshiki/gaikaku/hoshin/r8hoshin-pub.html",
+   "start": "2026-11-27",
+   "deadline": "2026-12-26",
+   "checked": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "detail": {
+    "files": [
+     {
+      "name": "（公社）長野県林業公社の改革基本方針改訂（案）",
+      "url": "https://www.pref.nagano.lg.jp/gyokaku/kensei/soshiki/soshiki/gaikaku/hoshin/documents/261127_kaiteian.pdf"
+     },
+     {
+      "name": "新旧対照表",
+      "url": "https://www.pref.nagano.lg.jp/gyokaku/kensei/soshiki/soshiki/gaikaku/hoshin/documents/261127_shinkyu.pdf"
+     },
+     {
+      "name": "提出様式（ワード：25KB）",
+      "url": "https://www.pref.nagano.lg.jp/gyokaku/kensei/soshiki/soshiki/gaikaku/hoshin/documents/261127_youshiki.docx"
+     },
+     {
+      "name": "提出様式",
+      "url": "https://www.pref.nagano.lg.jp/gyokaku/kensei/soshiki/soshiki/gaikaku/hoshin/documents/261127_youshiki_pdf.pdf"
+     }
+    ],
+    "howto": "",
+    "contact": "All Rights Reserved."
+   },
+   "tags": []
+  },
+  {
    "id": "412198eeeb",
    "pref": "北海道",
    "title": "「道有林基本計画(素案)」に対する道民意見の募集(パブリックコメント)について",
@@ -4017,6 +4050,31 @@
     ],
     "howto": "ご意見については、郵送、電子メール、電子申請により受付けます。\n「意見等提出用紙」に必要事項を記入の上、送信(送付)ください。\nご意見の受付は、募集期間最終日の令和9年1月4日(月曜日)17時到着分までとさせていただきます。\n郵送の場合\n〒902-8501 沖縄県那覇市寄宮1-2-16\n沖縄県教育庁働き方改革推進課あて\n電子メールの場合\n件名「次期沖縄県公立学校における働き方改革推進計画(新プラン・素案)に対する意見について」とし、「意見等提出用紙」を添付の上、次のアドレスに送信ください。\n電子メール:aa318800@pref.okinawa.lg.jp\n電子申請の場合\n沖縄県電子申請システム(外部リンク)(外部リンク)\n意見を提出する際の留意点",
     "contact": "沖縄県 沖縄県教育庁 働き方改革推進課\n〒902-8501 沖縄県那覇市寄宮1丁目2番16号(旧県立図書館)\n電話:098-894-7883 ファクス:098-866-2724\nお問い合わせは専用フォームをご利用ください。"
+   }
+  },
+  {
+   "id": "8c685b3b40",
+   "pref": "茨城県",
+   "title": "「茨城県地域防災計画(原子力災害対策計画編)」の改定(案)等に関する意見募集",
+   "url": "https://www.pref.ibaraki.jp/seikatsukankyo/gentai/kikaku/nuclear/bosai/01/ikenbosyuu.html",
+   "start": "2026-11-30",
+   "deadline": "2027-01-08",
+   "checked": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "（１）「茨城県地域防災計画（原子力災害対策計画編）」の改定（案）の概要",
+      "url": "https://www.pref.ibaraki.jp/seikatsukankyo/gentai/kikaku/nuclear/bosai/01/documents/01_kaiteigaiyou_r8gensiryokuhen.pdf"
+     },
+     {
+      "name": "（２）「茨城県地域防災計画（原子力災害対策計画編）」の改定（案）の新旧対照表",
+      "url": "https://www.pref.ibaraki.jp/seikatsukankyo/gentai/kikaku/nuclear/bosai/01/documents/01-2_shinkyuu_r8gensiryokuhen.pdf"
+     }
+    ],
+    "howto": "記載様式は、自由とします。\n次の事項を記載の上、(2)の提出先あて郵送、FAX、電子メール、いばらき電子申請・届出サービス\nのいずれかの方法により提出願います。\n・氏名(法人・団体等にあっては、その名称、担当部署、担当者氏名)\n・住所(法人・団体等にあっては、法人等の担当部署の所在地)\n・連絡方法(電話番号、FAX番号又はメールアドレス)\n・意見の内容(簡潔に記載してください。また、意見に係る該当頁・該当する項目等を記載すると\nともに、意見の根拠となる資料等がある場合は、出典等の明示をお願いします。)",
+    "contact": "防災・危機管理部原子力安全対策課企画・防災\n〒310-8555 茨城県水戸市笠原町978番6\n電話番号:029-301-2922\nFAX番号:029-301-2929\nお問い合わせフォーム"
    }
   },
   {
@@ -7091,6 +7149,16 @@
    "checked": "2026-11-30",
    "first_seen": "2026-11-25"
   },
+  "https://www.pref.ibaraki.jp/seikatsukankyo/gentai/kikaku/nuclear/bosai/01/ikenbosyuu.html#fe42da3c41": {
+   "id": "8c685b3b40",
+   "pref": "茨城県",
+   "title": "「茨城県地域防災計画(原子力災害対策計画編)」の改定(案)等に関する意見募集",
+   "url": "https://www.pref.ibaraki.jp/seikatsukankyo/gentai/kikaku/nuclear/bosai/01/ikenbosyuu.html",
+   "start": "2026-11-30",
+   "deadline": "2027-01-08",
+   "checked": "2026-11-30",
+   "first_seen": "2026-11-30"
+  },
   "https://www.pref.ibaraki.jp/shiru/kensei-sanka-iken/index.html": {
    "id": "2e4451df43",
    "pref": "茨城県",
@@ -7203,6 +7271,30 @@
     ],
     "howto": "郵送、FAX、電子メールのいずれかの方法で提出してください。\n(3)ご意見の送付先\n郵送による場合(※令和8年12月24日消印有効)\n〒310-8555 水戸市笠原町978-6 茨城県土木部都市局住宅課 企画調整担当あて\nFAXによる場合(※令和8年12月24日必着)\nFAX:029-301-4779 茨城県土木部都市局住宅課 企画調整担当あて\n電子メールによる場合(※令和8年12月24日必着)\nE-mail:jutaku-kikaku@pref.ibaraki.lg.jp 茨城県土木部都市局住宅課あて\n※件名に 「茨城県住生活基本計画(案)への意見」と記載してください。",
     "contact": "土木部住宅課企画調整\n〒310-8555 茨城県水戸市笠原町978番6\n電話番号:029-301-4754\nFAX番号:029-301-4779\nお問い合わせフォーム"
+   }
+  },
+  "https://www.pref.ibaraki.jp/seikatsukankyo/gentai/kikaku/nuclear/bosai/01/ikenbosyuu.html": {
+   "id": "9a8f9e049e",
+   "pref": "茨城県",
+   "title": "「茨城県地域防災計画(原子力災害対策計画編)」の改定(案)等に関する意見募集",
+   "url": "https://www.pref.ibaraki.jp/seikatsukankyo/gentai/kikaku/nuclear/bosai/01/ikenbosyuu.html",
+   "start": "2026-11-30",
+   "deadline": "2027-01-08",
+   "checked": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "detail": {
+    "files": [
+     {
+      "name": "（１）「茨城県地域防災計画（原子力災害対策計画編）」の改定（案）の概要",
+      "url": "https://www.pref.ibaraki.jp/seikatsukankyo/gentai/kikaku/nuclear/bosai/01/documents/01_kaiteigaiyou_r8gensiryokuhen.pdf"
+     },
+     {
+      "name": "（２）「茨城県地域防災計画（原子力災害対策計画編）」の改定（案）の新旧対照表",
+      "url": "https://www.pref.ibaraki.jp/seikatsukankyo/gentai/kikaku/nuclear/bosai/01/documents/01-2_shinkyuu_r8gensiryokuhen.pdf"
+     }
+    ],
+    "howto": "記載様式は、自由とします。\n次の事項を記載の上、(2)の提出先あて郵送、FAX、電子メール、いばらき電子申請・届出サービス\nのいずれかの方法により提出願います。\n・氏名(法人・団体等にあっては、その名称、担当部署、担当者氏名)\n・住所(法人・団体等にあっては、法人等の担当部署の所在地)\n・連絡方法(電話番号、FAX番号又はメールアドレス)\n・意見の内容(簡潔に記載してください。また、意見に係る該当頁・該当する項目等を記載すると\nともに、意見の根拠となる資料等がある場合は、出典等の明示をお願いします。)",
+    "contact": "防災・危機管理部原子力安全対策課企画・防災\n〒310-8555 茨城県水戸市笠原町978番6\n電話番号:029-301-2922\nFAX番号:029-301-2929\nお問い合わせフォーム"
    }
   },
   "https://www.pref.ibaraki.jp/bugai/koho/kocho/data/sodan/kensei.html": {
@@ -11111,26 +11203,6 @@
    "checked": "2026-11-30",
    "first_seen": "2026-10-20"
   },
-  "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/bousaikeikaku/public_comment/20261013.html#f3d2ed259b": {
-   "id": "346bcaaf04",
-   "pref": "石川県",
-   "title": "石川県避難計画要綱(案)",
-   "url": "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/bousaikeikaku/public_comment/20261013.html",
-   "start": "2026-10-09",
-   "deadline": "2026-11-09",
-   "checked": "2026-11-30",
-   "first_seen": "2026-10-10"
-  },
-  "https://www.pref.ishikawa.lg.jp/johosei/digital/vision_pubkomments.html#477a8d4a81": {
-   "id": "75e2d90a79",
-   "pref": "石川県",
-   "title": "石川県DXビジョン(素案)",
-   "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/vision_pubkomments.html",
-   "start": "2026-09-07",
-   "deadline": "2026-10-09",
-   "checked": "2026-11-30",
-   "first_seen": "2026-09-28"
-  },
   "https://www.pref.ishikawa.lg.jp/syoko/syokubunka/publiccomment2026.html#682bfe54b0": {
    "id": "08d8ed3815",
    "pref": "石川県",
@@ -11201,6 +11273,49 @@
     "contact": "所属課:土木部建築住宅課\n石川県金沢市鞍月1丁目1番地\n電話番号:076-225-1778\nファクス番号:076-225-1779\n2:ふつう"
    }
   },
+  "https://www.pref.ishikawa.lg.jp/syoko/syokubunka/publiccomment2026.html": {
+   "id": "c911515945",
+   "pref": "石川県",
+   "title": "いしかわ食文化振興行動宣言(案)",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/syokubunka/publiccomment2026.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-30",
+   "first_seen": "2026-09-28",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/johosei/digital/vision_pubkomments.html": {
+   "id": "c1d4e7ca08",
+   "pref": "石川県",
+   "title": "石川県DXビジョン(素案)",
+   "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/vision_pubkomments.html",
+   "start": "2026-09-07",
+   "deadline": "2026-10-09",
+   "checked": "2026-09-28",
+   "first_seen": "2026-09-28",
+   "detail": {
+    "files": [
+     {
+      "name": "（概要版）石川県DXビジョン",
+      "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/documents/overview_dx-vision.pdf"
+     },
+     {
+      "name": "石川県DXビジョン（素案）",
+      "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/documents/draft_dx-vision.pdf"
+     },
+     {
+      "name": "Word版（ワード：21KB）",
+      "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/documents/ikenyoushi.docx"
+     },
+     {
+      "name": "PDF版",
+      "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/documents/ikenyoushi.pdf"
+     }
+    ],
+    "howto": "",
+    "contact": "所属課:総務部デジタル推進監室\n石川県金沢市鞍月1丁目1番地\n電話番号:076-225-1320\n2:ふつう"
+   }
+  },
   "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/bousaikeikaku/public_comment/20261013.html": {
    "id": "c84f4e2a55",
    "pref": "石川県",
@@ -11236,49 +11351,6 @@
     "howto": "",
     "contact": "所属課:危機管理部防災対策課\n石川県金沢市鞍月1丁目1番地\n電話番号:076-225-1483\nファクス番号:076-225-1484\n2:ふつう"
    }
-  },
-  "https://www.pref.ishikawa.lg.jp/johosei/digital/vision_pubkomments.html": {
-   "id": "c1d4e7ca08",
-   "pref": "石川県",
-   "title": "石川県DXビジョン(素案)",
-   "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/vision_pubkomments.html",
-   "start": "2026-09-07",
-   "deadline": "2026-10-09",
-   "checked": "2026-09-28",
-   "first_seen": "2026-09-28",
-   "detail": {
-    "files": [
-     {
-      "name": "（概要版）石川県DXビジョン",
-      "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/documents/overview_dx-vision.pdf"
-     },
-     {
-      "name": "石川県DXビジョン（素案）",
-      "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/documents/draft_dx-vision.pdf"
-     },
-     {
-      "name": "Word版（ワード：21KB）",
-      "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/documents/ikenyoushi.docx"
-     },
-     {
-      "name": "PDF版",
-      "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/documents/ikenyoushi.pdf"
-     }
-    ],
-    "howto": "",
-    "contact": "所属課:総務部デジタル推進監室\n石川県金沢市鞍月1丁目1番地\n電話番号:076-225-1320\n2:ふつう"
-   }
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/syokubunka/publiccomment2026.html": {
-   "id": "c911515945",
-   "pref": "石川県",
-   "title": "いしかわ食文化振興行動宣言(案)",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/syokubunka/publiccomment2026.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-11-30",
-   "first_seen": "2026-09-28",
-   "list": true
   },
   "https://www.pref.ishikawa.lg.jp/kouhou/index.html": {
    "id": "62287d15c8",
@@ -11876,50 +11948,6 @@
     "contact": ""
    }
   },
-  "https://www.pref.nagano.lg.jp/kenchiku/juseikatsu/publiccomment2026.html": {
-   "id": "84f6a92f4e",
-   "pref": "長野県",
-   "title": "長野県住生活基本計画(案)について",
-   "url": "https://www.pref.nagano.lg.jp/kenchiku/juseikatsu/publiccomment2026.html",
-   "start": "2026-10-29",
-   "deadline": "2026-11-27",
-   "checked": "2026-11-27",
-   "first_seen": "2026-10-30",
-   "detail": {
-    "files": [
-     {
-      "name": "長野県住生活基本計画（案）の概要",
-      "url": "https://www.pref.nagano.lg.jp/kenchiku/juseikatsu/documents/angaiyou.pdf"
-     },
-     {
-      "name": "長野県住生活基本計画（案）",
-      "url": "https://www.pref.nagano.lg.jp/kenchiku/juseikatsu/documents/an.pdf"
-     },
-     {
-      "name": "長野県住生活基本計画の変更について",
-      "url": "https://www.pref.nagano.lg.jp/kenchiku/juseikatsu/documents/keikakuhenko.pdf"
-     },
-     {
-      "name": "住生活基本計画全国計画",
-      "url": "https://www.pref.nagano.lg.jp/kenchiku/juseikatsu/documents/zenkokukeikaku_r8-17.pdf"
-     },
-     {
-      "name": "令和7年度「住まいに関する県民インターネットアンケート」調査報告書",
-      "url": "https://www.pref.nagano.lg.jp/kenchiku/juseikatsu/documents/chosahokoku_r7.pdf"
-     },
-     {
-      "name": "ワード形式（ワード：50KB）",
-      "url": "https://www.pref.nagano.lg.jp/kenchiku/juseikatsu/documents/iken_yousiki.doc"
-     },
-     {
-      "name": "PDF形式",
-      "url": "https://www.pref.nagano.lg.jp/kenchiku/juseikatsu/documents/iken_yousiki.pdf"
-     }
-    ],
-    "howto": "ながの電子申請サービス(別ウィンドウで外部サイトが開きます)で提出してください。\nながの電子申請サービスにより提出ができない場合は、次の様式を、次のいずれかの方法により建設部建築住宅課まで提出してください。(任意の様式でも結構です。件名に「長野県住生活基本計画への意見」とご記載ください。)\nご意見を正確に把握するため、電話及び口頭でのご意見は受け付けられませんので、ご了承ください。\n提出様式(※1)\nワード形式(ワード:50KB)\n郵送\n〒380-8570(県庁専用郵便番号のため住所記載不要)\n長野県建設部建築住宅課あて\nファクシミリ\n026-235-7479\n※1 お名前、住所、連絡先(電話番号、メールアドレス)は差し支えのない範囲で、ご記入ください。",
-    "contact": "All Rights Reserved."
-   }
-  },
   "https://www.pref.nagano.lg.jp/zaikatsu/ver2fm/202611public.html": {
    "id": "608a508c55",
    "pref": "長野県",
@@ -11946,6 +11974,38 @@
      {
       "name": "PDF形式",
       "url": "https://www.pref.nagano.lg.jp/zaikatsu/ver2fm/documents/submissionform1124.pdf"
+     }
+    ],
+    "howto": "",
+    "contact": "All Rights Reserved."
+   }
+  },
+  "https://www.pref.nagano.lg.jp/gyokaku/kensei/soshiki/soshiki/gaikaku/hoshin/r8hoshin-pub.html": {
+   "id": "33d11aafcb",
+   "pref": "長野県",
+   "title": "長野県出資等外郭団体「改革基本方針」の改訂(案)について",
+   "url": "https://www.pref.nagano.lg.jp/gyokaku/kensei/soshiki/soshiki/gaikaku/hoshin/r8hoshin-pub.html",
+   "start": "2026-11-27",
+   "deadline": "2026-12-26",
+   "checked": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "detail": {
+    "files": [
+     {
+      "name": "（公社）長野県林業公社の改革基本方針改訂（案）",
+      "url": "https://www.pref.nagano.lg.jp/gyokaku/kensei/soshiki/soshiki/gaikaku/hoshin/documents/261127_kaiteian.pdf"
+     },
+     {
+      "name": "新旧対照表",
+      "url": "https://www.pref.nagano.lg.jp/gyokaku/kensei/soshiki/soshiki/gaikaku/hoshin/documents/261127_shinkyu.pdf"
+     },
+     {
+      "name": "提出様式（ワード：25KB）",
+      "url": "https://www.pref.nagano.lg.jp/gyokaku/kensei/soshiki/soshiki/gaikaku/hoshin/documents/261127_youshiki.docx"
+     },
+     {
+      "name": "提出様式",
+      "url": "https://www.pref.nagano.lg.jp/gyokaku/kensei/soshiki/soshiki/gaikaku/hoshin/documents/261127_youshiki_pdf.pdf"
      }
     ],
     "howto": "",
@@ -12011,17 +12071,6 @@
    "first_seen": "2026-11-26",
    "list": true
   },
-  "https://www.pref.nagano.lg.jp/koho/kensei/koho/public/r08pabukome8.html": {
-   "id": "ad939f49d5",
-   "pref": "長野県",
-   "title": "長野県出資等外郭団体「改革基本方針」の改訂(案)について",
-   "url": "https://www.pref.nagano.lg.jp/koho/kensei/koho/public/r08pabukome8.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-11-30",
-   "first_seen": "2026-11-11",
-   "list": true
-  },
   "https://www.pref.nagano.lg.jp/koho/kensei/koho/kaikenjoannai/riyo.html": {
    "id": "58129a59fe",
    "pref": "長野県",
@@ -12071,6 +12120,50 @@
    "deadline": "2026-09-04",
    "checked": "2026-09-28",
    "first_seen": "2026-09-28"
+  },
+  "https://www.pref.nagano.lg.jp/kenchiku/juseikatsu/publiccomment2026.html": {
+   "id": "84f6a92f4e",
+   "pref": "長野県",
+   "title": "長野県住生活基本計画(案)について",
+   "url": "https://www.pref.nagano.lg.jp/kenchiku/juseikatsu/publiccomment2026.html",
+   "start": "2026-10-29",
+   "deadline": "2026-11-27",
+   "checked": "2026-11-27",
+   "first_seen": "2026-10-30",
+   "detail": {
+    "files": [
+     {
+      "name": "長野県住生活基本計画（案）の概要",
+      "url": "https://www.pref.nagano.lg.jp/kenchiku/juseikatsu/documents/angaiyou.pdf"
+     },
+     {
+      "name": "長野県住生活基本計画（案）",
+      "url": "https://www.pref.nagano.lg.jp/kenchiku/juseikatsu/documents/an.pdf"
+     },
+     {
+      "name": "長野県住生活基本計画の変更について",
+      "url": "https://www.pref.nagano.lg.jp/kenchiku/juseikatsu/documents/keikakuhenko.pdf"
+     },
+     {
+      "name": "住生活基本計画全国計画",
+      "url": "https://www.pref.nagano.lg.jp/kenchiku/juseikatsu/documents/zenkokukeikaku_r8-17.pdf"
+     },
+     {
+      "name": "令和7年度「住まいに関する県民インターネットアンケート」調査報告書",
+      "url": "https://www.pref.nagano.lg.jp/kenchiku/juseikatsu/documents/chosahokoku_r7.pdf"
+     },
+     {
+      "name": "ワード形式（ワード：50KB）",
+      "url": "https://www.pref.nagano.lg.jp/kenchiku/juseikatsu/documents/iken_yousiki.doc"
+     },
+     {
+      "name": "PDF形式",
+      "url": "https://www.pref.nagano.lg.jp/kenchiku/juseikatsu/documents/iken_yousiki.pdf"
+     }
+    ],
+    "howto": "ながの電子申請サービス(別ウィンドウで外部サイトが開きます)で提出してください。\nながの電子申請サービスにより提出ができない場合は、次の様式を、次のいずれかの方法により建設部建築住宅課まで提出してください。(任意の様式でも結構です。件名に「長野県住生活基本計画への意見」とご記載ください。)\nご意見を正確に把握するため、電話及び口頭でのご意見は受け付けられませんので、ご了承ください。\n提出様式(※1)\nワード形式(ワード:50KB)\n郵送\n〒380-8570(県庁専用郵便番号のため住所記載不要)\n長野県建設部建築住宅課あて\nファクシミリ\n026-235-7479\n※1 お名前、住所、連絡先(電話番号、メールアドレス)は差し支えのない範囲で、ご記入ください。",
+    "contact": "All Rights Reserved."
+   }
   },
   "https://www.pref.nagano.lg.jp/kyoiku/kyoiku/saiyo-nyuushi/index.html": {
    "id": "02d4b61052",
@@ -13385,7 +13478,7 @@
    "url": "https://www.pref.osaka.lg.jp/o130160/jumachi/mansionplan/index.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-11-29",
+   "checked": "2026-11-30",
    "first_seen": "2026-10-31",
    "detail": {
     "files": [
@@ -13492,6 +13585,38 @@
    "checked": "2026-11-28",
    "first_seen": "2026-11-16"
   },
+  "https://www.pref.osaka.lg.jp/o070050/fumin/public/seido.html": {
+   "id": "5a4e510b0c",
+   "pref": "大阪府",
+   "title": "あなたの意見でより良い暮らしに!パブリックコメント制度を活用しよう!",
+   "url": "https://www.pref.osaka.lg.jp/o070050/fumin/public/seido.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "list": true
+  },
+  "https://www.pref.osaka.lg.jp/fuseiunei/kouchou/publiccomment/shikyuuninteijimu/index.html": {
+   "id": "8781b66ced",
+   "pref": "大阪府",
+   "title": "自立支援医療費(精神通院)支給認定事務に関する個人情報保護評価書",
+   "url": "https://www.pref.osaka.lg.jp/fuseiunei/kouchou/publiccomment/shikyuuninteijimu/index.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-30",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.pref.osaka.lg.jp/fuseiunei/kouchou/publiccomment/dokushokankyouseibi/index.html": {
+   "id": "d53e4f6919",
+   "pref": "大阪府",
+   "title": "大阪府視覚障がい者等の読書環境の整備の推進に関する計画(案)に対する府民意見等の募集",
+   "url": "https://www.pref.osaka.lg.jp/fuseiunei/kouchou/publiccomment/dokushokankyouseibi/index.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "list": true
+  },
   "https://www.pref.osaka.lg.jp/o170030/gikai_giji/kaikaku/followup.html": {
    "id": "24104bd58d",
    "pref": "大阪府",
@@ -13541,6 +13666,36 @@
    "deadline": null,
    "checked": "2026-11-28",
    "first_seen": "2026-11-16"
+  },
+  "https://www.pref.osaka.lg.jp/o130210/ju_keikan/huminikenkekka2026.html": {
+   "id": "b530b8dd01",
+   "pref": "大阪府",
+   "title": "「大阪府営住宅ストック総合活用計画(案)」",
+   "url": "https://www.pref.osaka.lg.jp/o130210/ju_keikan/huminikenkekka2026.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-30",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.pref.osaka.lg.jp/o130160/kyojyuanteikakuhokeikaku.html": {
+   "id": "0d60eabd23",
+   "pref": "大阪府",
+   "title": "「大阪府居住安定確保計画(「大阪府賃貸住宅供給促進計画」及び「大阪府高齢者居住安定確保計画」)(案)」",
+   "url": "https://www.pref.osaka.lg.jp/o130160/kyojyuanteikakuhokeikaku.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-30",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.pref.osaka.lg.jp/o130160/kenso/sumauvision/visionr8kekka.html": {
+   "id": "4afe730ecb",
+   "pref": "大阪府",
+   "title": "「住まうビジョン・大阪(「大阪府住生活基本計画」)(案)」",
+   "url": "https://www.pref.osaka.lg.jp/o130160/kenso/sumauvision/visionr8kekka.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-30",
+   "first_seen": "2026-11-30"
   },
   "https://www.pref.osaka.lg.jp/o020090/kikikanri/kokuminnhogo/pabulic_comment_result.html": {
    "id": "967f057fc4",
@@ -13739,6 +13894,26 @@
    "deadline": null,
    "checked": "2026-11-28",
    "first_seen": "2026-09-28"
+  },
+  "https://www.pref.nara.lg.jp/guide/shuwa.html": {
+   "id": "3747a17fdb",
+   "pref": "奈良県",
+   "title": "手話リンクのご案内",
+   "url": "https://www.pref.nara.lg.jp/guide/shuwa.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-30",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.pref.nara.lg.jp/privacy.html": {
+   "id": "dacb389c28",
+   "pref": "奈良県",
+   "title": "個人情報の取り扱いについて",
+   "url": "https://www.pref.nara.lg.jp/privacy.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-30",
+   "first_seen": "2026-11-30"
   },
   "https://www.pref.wakayama.lg.jp/prefg/080900/d00222877.html#a25043f6a0": {
    "id": "103ecccdb6",
@@ -14888,6 +15063,16 @@
     "contact": "■内容について\n徳島県 生活環境部 環境管理課 土砂・環境影響担当\n電話:088-621-2294 FAX:088-621-2847\nメールアドレス:kankyoukanrika@pref.tokushima.lg.jp\n■提出方法について\n徳島県 生活環境部 県民ふれあい課 広聴担当\n電話:088-621-2095 FAX:088-621-2862\nメールアドレス:kenminfureaika@pref.tokushima.lg.jp"
    }
   },
+  "https://www.pref.tokushima.lg.jp/opinion/": {
+   "id": "6f47e05955",
+   "pref": "徳島県",
+   "title": "県民目安箱の募集",
+   "url": "https://www.pref.tokushima.lg.jp/opinion/",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-30",
+   "first_seen": "2026-11-30"
+  },
   "https://www.pref.kagawa.lg.jp/kenkyoui/kokokyoiku/koko/kaikaku/pubcom.html": {
    "id": "674b4f3a75",
    "pref": "香川県",
@@ -15088,6 +15273,42 @@
    "checked": "2026-11-30",
    "first_seen": "2026-11-24"
   },
+  "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/": {
+   "id": "ab714a0ba4",
+   "pref": "高知県",
+   "title": "てながえび類の採捕の禁止に係る内水面漁場管理委員会指示について(意見公募期間:令和8年10月26日から令和8年11月26日まで)",
+   "url": "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/",
+   "start": "2026-10-26",
+   "deadline": "2026-11-26",
+   "checked": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "detail": {
+    "files": [
+     {
+      "name": "【素案】てながえび類の採捕の禁止についての内水面漁場管理委員会指示[PDF]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/file_contents/file_202610191104940_1.pdf"
+     },
+     {
+      "name": "委員会指示の新旧対照表[PDF]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/file_contents/file_20261019110503_1.pdf"
+     },
+     {
+      "name": "令和7年度 テナガエビ生息状況調査等委託業務 報告書（概要版）[PDF]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/file_contents/file_20261019110520_1.pdf"
+     },
+     {
+      "name": "令和7年度 テナガエビ生息状況調査等委託業務 報告書[PDF：2.95MB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/file_contents/file_202610191105217_1.pdf"
+     },
+     {
+      "name": "意見書様式[DOCX：9.12KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/file_contents/file_202610191111132_1.docx"
+     }
+    ],
+    "howto": "次のいずれかの方法で提出してください。\n・電子メール:040301@ken.pref.kochi.lg.jp\n・郵送:〒780-0850 高知市丸ノ内1-7-52 高知県内水面漁場管理委員会事務局\n・FAX:088-821-4527",
+    "contact": ""
+   }
+  },
   "https://www.pref.kochi.lg.jp/doc/2026112500069/": {
    "id": "adb467d314",
    "pref": "高知県",
@@ -15198,6 +15419,26 @@
     "contact": ""
    }
   },
+  "https://www.pref.kochi.lg.jp/doc/2026070600139/": {
+   "id": "fe655c88d1",
+   "pref": "高知県",
+   "title": "「高知県産業廃棄物処理指導要綱」の一部改正(案)について(意見公募期間:令和8年7月7日から令和8年8月5日まで)",
+   "url": "https://www.pref.kochi.lg.jp/doc/2026070600139/",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-28",
+   "first_seen": "2026-10-13"
+  },
+  "https://www.pref.kochi.lg.jp/doc/r7-gakkakaihen-ikenkoubo-end/": {
+   "id": "6b9aaa2917",
+   "pref": "高知県",
+   "title": "高知県立高等学校の分校並びに課程、学科及び科の設置に関する規則の一部を改正する規則について(意見公募期間:令和8年2月16日から3月17日まで)",
+   "url": "https://www.pref.kochi.lg.jp/doc/r7-gakkakaihen-ikenkoubo-end/",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-28",
+   "first_seen": "2026-09-28"
+  },
   "https://www.pref.kochi.lg.jp/doc/2026081800160/": {
    "id": "e5549ad6ba",
    "pref": "高知県",
@@ -15225,36 +15466,6 @@
     "howto": "次のいずれかの方法で提出してください。\n電子メール:010201@ken.pref.kochi.lg.jp\n郵送:〒780-8570 高知市丸ノ内1-2-20 高知県危機管理部南海トラフ地震対策課\nFAX:088-823-9253",
     "contact": ""
    }
-  },
-  "https://www.pref.kochi.lg.jp/doc/2026070600139/": {
-   "id": "fe655c88d1",
-   "pref": "高知県",
-   "title": "「高知県産業廃棄物処理指導要綱」の一部改正(案)について(意見公募期間:令和8年7月7日から令和8年8月5日まで)",
-   "url": "https://www.pref.kochi.lg.jp/doc/2026070600139/",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-11-28",
-   "first_seen": "2026-10-13"
-  },
-  "https://www.pref.kochi.lg.jp/doc/r7-gakkakaihen-ikenkoubo-end/": {
-   "id": "6b9aaa2917",
-   "pref": "高知県",
-   "title": "高知県立高等学校の分校並びに課程、学科及び科の設置に関する規則の一部を改正する規則について(意見公募期間:令和8年2月16日から3月17日まで)",
-   "url": "https://www.pref.kochi.lg.jp/doc/r7-gakkakaihen-ikenkoubo-end/",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-11-28",
-   "first_seen": "2026-09-28"
-  },
-  "https://www.pref.kochi.lg.jp/doc/2025121500046/": {
-   "id": "5721a57454",
-   "pref": "高知県",
-   "title": "高知県単位価格表示基準の廃止について(意見公募期間:令和7年12月23日から令和8年1月21日まで)",
-   "url": "https://www.pref.kochi.lg.jp/doc/2025121500046/",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-11-28",
-   "first_seen": "2026-09-28"
   },
   "https://www.pref.fukuoka.lg.jp/contents/hogo-kaigo.html": {
    "id": "5a39a3b3c2",
@@ -16115,25 +16326,25 @@
    "checked": "2026-11-29",
    "first_seen": "2026-11-20"
   },
-  "https://www.pref.kagoshima.jp/af04/12thpubliccomment.html#da3871fff7": {
-   "id": "6e84c791b2",
+  "https://www.pref.kagoshima.jp/ab02/kohokocho/public/boshu.html#da3871fff7": {
+   "id": "c9d3d6eb18",
    "pref": "鹿児島県",
    "title": "第12次鹿児島県職業能力開発計画骨子(案)",
-   "url": "https://www.pref.kagoshima.jp/af04/12thpubliccomment.html",
+   "url": "https://www.pref.kagoshima.jp/ab02/kohokocho/public/boshu.html",
    "start": "2026-10-09",
    "deadline": "2026-11-09",
    "checked": "2026-11-30",
-   "first_seen": "2026-11-20"
+   "first_seen": "2026-11-30"
   },
-  "https://www.pref.kagoshima.jp//ag06/chagyoshinkou/koshian2026.html#d770440eb5": {
-   "id": "a60998a946",
+  "https://www.pref.kagoshima.jp/ab02/kohokocho/public/boshu.html#d770440eb5": {
+   "id": "7a86552b16",
    "pref": "鹿児島県",
    "title": "「『かごしま茶』振興ビジョン(仮称)」骨子案",
-   "url": "https://www.pref.kagoshima.jp//ag06/chagyoshinkou/koshian2026.html",
+   "url": "https://www.pref.kagoshima.jp/ab02/kohokocho/public/boshu.html",
    "start": "2026-10-09",
    "deadline": "2026-11-10",
    "checked": "2026-11-30",
-   "first_seen": "2026-11-20"
+   "first_seen": "2026-11-30"
   },
   "https://www.pref.kagoshima.jp/ah07/kasen/ryuuikisuigaitaisaku.html#2bf1fb14fc": {
    "id": "c804409344",
@@ -16144,6 +16355,16 @@
    "deadline": "2026-12-09",
    "checked": "2026-11-30",
    "first_seen": "2026-11-07"
+  },
+  "https://www.pref.kagoshima.jp/ab16/lgbt.html#1b67c0aaa4": {
+   "id": "24e7df3703",
+   "pref": "鹿児島県",
+   "title": "鹿児島県パートナーシップ制度骨子(案)",
+   "url": "https://www.pref.kagoshima.jp/ab16/lgbt.html",
+   "start": "2026-12-01",
+   "deadline": "2027-01-04",
+   "checked": "2026-11-30",
+   "first_seen": "2026-11-30"
   },
   "https://www.pref.kagoshima.jp/ah07/kasen/ryuuikisuigaitaisaku.html": {
    "id": "06836c6aa5",
@@ -16240,6 +16461,16 @@
     "howto": "(1)郵送又はFAX、(2)電子メール、(3)電子申請システムのいずれかの方法により提出してください。\n※御意見の内容を確認させていただく場合がありますので、氏名、住所及び連絡先(電話番号またはメールアドレス)を必ず明記してください。\n※御意見の内容を正確に把握するため、電話、窓口での口頭による御意見はお受けしておりませんので、あらかじめ御了承ください。\n意見提出用紙(WORD:19KB)\n意見提出用紙(PDF:161KB)\n(1)郵送又はFAX\n「意見提出用紙」を県ホームページよりダウンロードの上、必要事項を御記入いただき、以下に記載のあて先に郵送またはFAXしてください。\n〒890-8755\n鹿児島県鹿児島市鴨池新町10番1号鹿児島県土木部治水係\nFAX:099-286-5625\n(2)電子メール\n「意見提出用紙」を県ホームページよりダウンロードの上、必要事項を御入力いただき、以下に記載のアドレスに送信してください。また、電子メールの題名は「甲突川水害対策計画意見書」としてください。",
     "contact": "土木部河川課\n電話番号:099-286-3596\n2:ふつう"
    }
+  },
+  "https://www.pref.kagoshima.jp/ab16/lgbt.html": {
+   "id": "57d9ad39f0",
+   "pref": "鹿児島県",
+   "title": "鹿児島県パートナーシップ制度骨子(案)",
+   "url": "https://www.pref.kagoshima.jp/ab16/lgbt.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-11-30",
+   "first_seen": "2026-11-30"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041966.html#d65a88df22": {
    "id": "2846d27f52",
