@@ -1,40 +1,7 @@
 {
- "updated": "2026-12-03T02:15+09:00",
+ "updated": "2026-12-04T06:20+09:00",
  "source": "list",
  "items": [
-  {
-   "id": "495260135",
-   "title": "国立研究開発法人医薬基盤・健康・栄養研究所法施行令等の一部を改正する政令案に関する御意見の募集について",
-   "category": "厚生",
-   "ministry": "厚生労働省",
-   "published": "2026-08-06T23:59:00+09:00",
-   "deadline": "2026-09-04T12:00:00+09:00",
-   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260135&Mode=0",
-   "first_seen": "2026-09-28",
-   "tags": []
-  },
-  {
-   "id": "185001503",
-   "title": "スポーツ振興投票の実施等に関する法律施行規則（平成十年文部省令第三十九号）の一部を改正する省令案及びスポーツ振興投票の実施等に関する法律（平成十年法律第六十三号）第５条の２の組織を指定する告示の一部を改正する告示案に関するパブリックコメント（意見公募手続）の実施について",
-   "category": "教育",
-   "ministry": "文部科学省",
-   "published": "2026-08-06T23:59:00+09:00",
-   "deadline": "2026-09-04T23:59:00+09:00",
-   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001503&Mode=0",
-   "first_seen": "2026-09-28",
-   "tags": []
-  },
-  {
-   "id": "145210762",
-   "title": "地方財政法施行令の一部を改正する政令（案）等に対する意見募集",
-   "category": "地方財政、地方税",
-   "ministry": "総務省",
-   "published": "2026-08-01T23:59:00+09:00",
-   "deadline": "2026-09-04T23:59:00+09:00",
-   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210762&Mode=0",
-   "first_seen": "2026-09-28",
-   "tags": []
-  },
   {
    "id": "120260022",
    "title": "「警備業法施行規則の一部を改正する内閣府令案」等に対する意見の募集について",
@@ -10763,12 +10730,44 @@
    }
   },
   {
+   "id": "495260233",
+   "title": "社会福祉法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令案に関する御意見の募集について",
+   "category": "社会福祉",
+   "ministry": "厚生労働省",
+   "published": "2026-11-04T23:59:00+09:00",
+   "deadline": "2026-12-04T21:00:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260233&Mode=0",
+   "first_seen": "2026-11-05",
+   "tags": [
+    "社会保障"
+   ],
+   "detail": {
+    "rule_name": "社会福祉法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令",
+    "law": "・改正後の老人福祉法（昭和38年法律第133号）第29条の６第２項、第29条の15第２項、第29条の16第１項、第29条の19第１項第３号、第４号、第７号、第11号及び第15号、第29条の23第２項並びに第29条の35第１項第７号及び第11号\n・社会福祉法等の一部を改正する法律（令和８年法律第51号）附則第24条第１項及び第25条",
+    "guide_files": [
+     {
+      "name": "意見公募要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000323652"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "概要",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000323653"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "厚生労働省老健局高齢者支援課"
+   }
+  },
+  {
    "id": "170000251",
    "title": "自衛隊法施行規則の一部を改正する省令案及び若年定年制自衛官等であった者の就職の援助について（案）に関する意見の募集について",
    "category": "防衛",
    "ministry": "防衛省",
    "published": "2026-11-05T23:59:00+09:00",
-   "deadline": "2026-12-04T00:00:00+09:00",
+   "deadline": "2026-12-04T23:59:00+09:00",
    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=170000251&Mode=0",
    "first_seen": "2026-11-05",
    "tags": [],
@@ -10807,38 +10806,6 @@
     ],
     "note": "",
     "contact": "防衛省人事教育局人材育成課\n（TEL03-3268-3111 内線23634）"
-   }
-  },
-  {
-   "id": "495260233",
-   "title": "社会福祉法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令案に関する御意見の募集について",
-   "category": "社会福祉",
-   "ministry": "厚生労働省",
-   "published": "2026-11-04T23:59:00+09:00",
-   "deadline": "2026-12-04T21:00:00+09:00",
-   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260233&Mode=0",
-   "first_seen": "2026-11-05",
-   "tags": [
-    "社会保障"
-   ],
-   "detail": {
-    "rule_name": "社会福祉法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令",
-    "law": "・改正後の老人福祉法（昭和38年法律第133号）第29条の６第２項、第29条の15第２項、第29条の16第１項、第29条の19第１項第３号、第４号、第７号、第11号及び第15号、第29条の23第２項並びに第29条の35第１項第７号及び第11号\n・社会福祉法等の一部を改正する法律（令和８年法律第51号）附則第24条第１項及び第25条",
-    "guide_files": [
-     {
-      "name": "意見公募要領",
-      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000323652"
-     }
-    ],
-    "draft_files": [
-     {
-      "name": "概要",
-      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000323653"
-     }
-    ],
-    "other_files": [],
-    "note": "",
-    "contact": "厚生労働省老健局高齢者支援課"
    }
   },
   {
@@ -11513,36 +11480,6 @@
    }
   },
   {
-   "id": "495260256",
-   "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行令第八十条第二項第七号ヘの規定に基づき厚生労働大臣の指定する医薬品（案）に関する御意見の募集について",
-   "category": "厚生",
-   "ministry": "厚生労働省",
-   "published": "2026-11-10T23:59:00+09:00",
-   "deadline": "2026-12-09T23:59:00+09:00",
-   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260256&Mode=0",
-   "first_seen": "2026-11-11",
-   "tags": [],
-   "detail": {
-    "rule_name": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行令第八十条第二項第七号ヘの規定に基づき厚生労働大臣の指定する医薬品",
-    "law": "薬機法施行令第80条第２項第７号ヘ",
-    "guide_files": [
-     {
-      "name": "r49526025601",
-      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000323882"
-     }
-    ],
-    "draft_files": [
-     {
-      "name": "s49526025601",
-      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000323883"
-     }
-    ],
-    "other_files": [],
-    "note": "",
-    "contact": "厚生労働省 医薬局 監視指導・麻薬対策課"
-   }
-  },
-  {
    "id": "495260250",
    "title": "医療法施行規則の一部を改正する省令案に関する御意見の募集について",
    "category": "厚生",
@@ -11600,6 +11537,36 @@
     "other_files": [],
     "note": "",
     "contact": "国土交通省水管理・国土保全局上下水道企画課意見募集担当"
+   }
+  },
+  {
+   "id": "495260256",
+   "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行令第八十条第二項第七号ヘの規定に基づき厚生労働大臣の指定する医薬品（案）に関する御意見の募集について",
+   "category": "厚生",
+   "ministry": "厚生労働省",
+   "published": "2026-11-10T23:59:00+09:00",
+   "deadline": "2026-12-10T23:59:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260256&Mode=0",
+   "first_seen": "2026-11-11",
+   "tags": [],
+   "detail": {
+    "rule_name": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行令第八十条第二項第七号ヘの規定に基づき厚生労働大臣の指定する医薬品",
+    "law": "薬機法施行令第80条第２項第７号ヘ",
+    "guide_files": [
+     {
+      "name": "r49526025601",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000323882"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "s49526025601",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000323883"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "厚生労働省 医薬局 監視指導・麻薬対策課"
    }
   },
   {
@@ -12582,6 +12549,39 @@
     "other_files": [],
     "note": "",
     "contact": "防災庁統括官（総合政策担当）付参事官（被災者生活再建担当）付"
+   }
+  },
+  {
+   "id": "141000249",
+   "title": "児童扶養手当システムに関して内閣総理大臣が定める機能要件の標準の細目並びに実装区分及び適合基準日並びに帳票要件の標準の実装区分及び適合基準日並びに様式及び細目の一部を改正する件（案）に関する御意見の募集について",
+   "category": "社会福祉",
+   "ministry": "こども家庭庁",
+   "published": "2026-12-03T23:59:00+09:00",
+   "deadline": "2026-12-16T23:59:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000249&Mode=0",
+   "first_seen": "2026-12-04",
+   "tags": [
+    "子育て",
+    "社会保障"
+   ],
+   "detail": {
+    "rule_name": "児童扶養手当システムに関して内閣総理大臣が定める機能要件の標準の細目並びに実装区分及び適合基準日並びに帳票要件の標準の実装区分及び適合基準日並びに様式及び細目の一部を改正する件",
+    "law": "地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第十条に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める内閣府令第４条及び第５条",
+    "guide_files": [
+     {
+      "name": "意見募集要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000324993"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "概要",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000324994"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "こども家庭庁支援局家庭福祉課企画係"
    }
   },
   {
@@ -14100,6 +14100,107 @@
    }
   },
   {
+   "id": "495260283",
+   "title": "「確定拠出年金制度について」及び「確定給付企業年金制度について」の一部改正案及び「確定拠出年金の企業型年金に係る規約の承認基準等について」及び「確定給付企業年金の規約の承認及び認可の基準等について」の一部改正案に関する御意見募集（パブリックコメント）について",
+   "category": "社会保険",
+   "ministry": "厚生労働省",
+   "published": "2026-12-03T23:59:00+09:00",
+   "deadline": "2027-01-01T23:59:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260283&Mode=0",
+   "first_seen": "2026-12-04",
+   "tags": [
+    "社会保障"
+   ],
+   "detail": {
+    "rule_name": "「確定拠出年金制度について」及び「確定給付企業年金制度について」の一部改正案及び「確定拠出年金の企業型年金に係る規約の承認基準等について」及び「確定給付企業年金の規約の承認及び認可の基準等について」の一部改正案",
+    "law": "確定給付企業年金法（平成１３年法律第５０号）及び確定拠出年金法（平成１３年法律第８８号）",
+    "guide_files": [
+     {
+      "name": "意見募集要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325054"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "別紙１",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325055"
+     },
+     {
+      "name": "別添２",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325056"
+     }
+    ],
+    "other_files": [],
+    "note": "通知日：令和９年１月中（予定）適用日：令和９年４月１日",
+    "contact": "厚生労働年金局企業年金・個人年金課\n電話：03－5253－1111（内線：3330）"
+   }
+  },
+  {
+   "id": "240000135",
+   "title": "「個人情報の保護に関する法律に係る英国域内から英国十分性認定により移転を受けた個人データの取扱いに関する補完的ルール（案）」に関する意見募集について",
+   "category": "国民生活の安全・安心の確保",
+   "ministry": "個人情報保護委員会",
+   "published": "2026-12-03T23:59:00+09:00",
+   "deadline": "2027-01-03T23:59:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=240000135&Mode=0",
+   "first_seen": "2026-12-04",
+   "tags": [],
+   "detail": {
+    "rule_name": "個人情報の保護に関する法律に係る英国域内から英国十分性認定により移転を受けた個人データの取扱いに関する補完的ルール",
+    "law": "個人情報の保護に関する法律（平成15年法律第57号）第４条、第６条、第９条、第28条、第71条、第131条及び第172条並びに個人情報の保護に関する法律施行規則（平成28年個人情報保護委員会規則第３号）第15条及び第45条の２",
+    "guide_files": [
+     {
+      "name": "英国十分性認定により移転を受けた個人データの取扱いに関する補完的ルール（案）に関する意見募集について",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325057"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "英国十分性認定により移転を受けた個人データの取扱いに関する補完的ルール（案）",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325058"
+     }
+    ],
+    "other_files": [
+     {
+      "name": "英国十分性認定により移転を受けた個人データの取扱いに関する補完的ルール（案）改正概要",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325059"
+     }
+    ],
+    "note": "",
+    "contact": "個人情報保護委員会事務局（国際室）\n03-6457-9680（代表）"
+   }
+  },
+  {
+   "id": "495260281",
+   "title": "「特定個人情報保護評価書（全項目評価書）（案）」に関する御意見の募集について",
+   "category": "厚生",
+   "ministry": "厚生労働省",
+   "published": "2026-12-04T23:59:00+09:00",
+   "deadline": "2027-01-04T00:00:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260281&Mode=0",
+   "first_seen": "2026-12-04",
+   "tags": [],
+   "detail": {
+    "rule_name": "特定個人情報保護評価書（全項目評価書）（案）",
+    "law": "ー",
+    "guide_files": [
+     {
+      "name": "意見募集要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000324981"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "特定個人情報保護評価書（全項目評価書）（案）",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000324982"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "厚生労働省健康・生活衛生局生活衛生課指導係"
+   }
+  },
+  {
    "id": "300080360",
    "title": "「民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律の施行に伴う関係政令の整備に関する政令案」に関する意見募集",
    "category": "民事",
@@ -14136,6 +14237,75 @@
     ],
     "note": "",
     "contact": "法務省民事局参事官室\nＴＥＬ：０３－３５８０－４１１１（内線５９６７）"
+   }
+  },
+  {
+   "id": "195260085",
+   "title": "国及び独立行政法人等における温室効果ガス等の排出の削減に配慮した契約の推進に関する基本方針の改定案に対する意見募集（パブリック・コメント）について",
+   "category": "環境保全",
+   "ministry": "環境省",
+   "published": "2026-12-04T23:59:00+09:00",
+   "deadline": "2027-01-05T00:00:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260085&Mode=0",
+   "first_seen": "2026-12-04",
+   "tags": [],
+   "detail": {
+    "rule_name": "国及び独立行政法人等における温室効果ガス等の排出の削減に配慮した契約の推進に関する基本方針",
+    "law": "国等における温室効果ガス等の排出の削減に配慮した契約の推進に関する法律第５条",
+    "guide_files": [
+     {
+      "name": "意見募集概要",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000324912"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "国及び独立行政法人等における温室効果ガス等の排出の削減に配慮した契約の推進に関する基本方針の改定案",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000324913"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "環境省大臣官房環境経済課（製品対策・グリーン契約推進係）\n電話：03-5521-8229"
+   }
+  },
+  {
+   "id": "170000252",
+   "title": "元自衛官の再任用に関する訓令の一部を改正する訓令案に関する意見の募集について",
+   "category": "防衛",
+   "ministry": "防衛省",
+   "published": "2026-12-04T23:59:00+09:00",
+   "deadline": "2027-01-05T23:59:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=170000252&Mode=0",
+   "first_seen": "2026-12-04",
+   "tags": [],
+   "detail": {
+    "rule_name": "元自衛官の再任用に関する訓令の一部を改正する訓令",
+    "law": "自衛隊法（昭和２９年法律第１６５号）第３１条第５項\n自衛隊法施行規則（昭和２９年総理府令第４０号）第２３条及び第３６条",
+    "guide_files": [
+     {
+      "name": "意見公募要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325018"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "概要",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325019"
+     },
+     {
+      "name": "新旧対照表",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325020"
+     }
+    ],
+    "other_files": [
+     {
+      "name": "根拠法令条項",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325021"
+     }
+    ],
+    "note": "",
+    "contact": "防衛省人事教育局人事計画・補任課 （TEL03-3268-3111 内線23551）"
    }
   },
   {
