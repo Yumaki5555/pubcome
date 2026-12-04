@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:25+09:00",
+ "updated": "2026-12-04T19:59+09:00",
  "status": {
   "札幌市": {
    "url": "https://www.city.sapporo.jp/somu/pub-comment/index.html",
@@ -28,7 +28,7 @@
   "横浜市": {
    "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/kocho/public/index.html",
    "error": null,
-   "open": 3,
+   "open": 5,
    "checked": "2026-12-04"
   },
   "川崎市": {
@@ -172,7 +172,7 @@
   "郡山市": {
    "url": "https://www.city.koriyama.lg.jp/life/6/36/249/",
    "error": null,
-   "open": 0,
+   "open": 2,
    "checked": "2026-12-04"
   },
   "いわき市": {
@@ -340,13 +340,13 @@
   "枚方市": {
    "url": "https://www.city.hirakata.osaka.jp/category/6-4-5-0-0.html",
    "error": null,
-   "open": 18,
+   "open": 22,
    "checked": "2026-12-04"
   },
   "八尾市": {
    "url": "https://www.city.yao.osaka.jp/shisei/kouchou/1010466/index.html",
    "error": null,
-   "open": 2,
+   "open": 3,
    "checked": "2026-12-04"
   },
   "寝屋川市": {
@@ -406,7 +406,7 @@
   "松江市": {
    "url": "https://www.city.matsue.lg.jp/gyoseijoho/koho_kocho/public_comment/index.html",
    "error": null,
-   "open": 1,
+   "open": 2,
    "checked": "2026-12-04"
   },
   "倉敷市": {
@@ -538,7 +538,7 @@
   "江東区": {
    "url": "https://www.city.koto.lg.jp/kuse/kocho/paburikku/index.html",
    "error": null,
-   "open": 1,
+   "open": 2,
    "checked": "2026-12-04"
   },
   "品川区": {
@@ -556,7 +556,7 @@
   "大田区": {
    "url": "https://www.city.ota.tokyo.jp/kuseijoho/publiccomment/index.html",
    "error": null,
-   "open": 6,
+   "open": 7,
    "checked": "2026-12-04"
   },
   "世田谷区": {
@@ -706,7 +706,7 @@
   "調布市": {
    "url": "https://www.city.chofu.lg.jp/shiseijouhou/shiminsanka/publiccomment/index.html",
    "error": null,
-   "open": 10,
+   "open": 12,
    "checked": "2026-12-04"
   },
   "町田市": {
@@ -724,7 +724,7 @@
   "平塚市": {
    "url": "https://www.city.hiratsuka.kanagawa.jp/kocho/page-c_02324.html",
    "error": null,
-   "open": 0,
+   "open": 4,
    "checked": "2026-12-04"
   },
   "藤沢市": {
@@ -4464,6 +4464,19 @@
    "tags": []
   },
   {
+   "id": "ebfdb474c8",
+   "pref": "枚方市",
+   "title": "「枚方市都市計画マスタープラン・立地適正化計画(改定案)」について(別ウインドウで開く)",
+   "url": "https://www.city.hirakata.osaka.jp/0000050822.html",
+   "start": "2026-12-04",
+   "deadline": "2026-12-23",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "tags": [
+    "モスク・宗教施設"
+   ]
+  },
+  {
    "id": "267764213e",
    "pref": "枚方市",
    "title": "「枚方市公共施設マネジメント推進計画等(案)」について(別ウインドウで開く)",
@@ -4505,30 +4518,35 @@
    }
   },
   {
-   "id": "55c48e8459",
+   "id": "e590644906",
    "pref": "枚方市",
-   "title": "「枚方市都市計画マスタープラン・立地適正化計画(改定案)」について",
-   "url": "https://www.city.hirakata.osaka.jp/0000032072.html",
+   "title": "「第5次枚方市子ども読書活動推進計画(素案)」について(別ウインドウで開く)",
+   "url": "https://www.city.hirakata.osaka.jp/0000054421.html",
    "start": "2026-12-04",
    "deadline": "2026-12-23",
-   "checked": "2026-12-03",
-   "first_seen": "2026-12-01",
-   "tags": [
-    "モスク・宗教施設"
-   ]
-  },
-  {
-   "id": "65b38c20c4",
-   "pref": "枚方市",
-   "title": "「第5次枚方市子ども読書活動推進計画(素案)」について",
-   "url": "https://www.city.hirakata.osaka.jp/0000032072.html",
-   "start": "2026-12-04",
-   "deadline": "2026-12-23",
-   "checked": "2026-12-03",
-   "first_seen": "2026-12-01",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
    "tags": [
     "子育て"
-   ]
+   ],
+   "detail": {
+    "files": [
+     {
+      "name": "第5次枚方市子ども読書活動推進計画（素案）",
+      "url": "https://www.city.hirakata.osaka.jp/cmsfiles/contents/0000054/54421/dokusyo.pdf"
+     },
+     {
+      "name": "意見提出用紙 (ワード形式、20.50KB)",
+      "url": "https://www.city.hirakata.osaka.jp/cmsfiles/contents/0000054/54421/1.doc"
+     },
+     {
+      "name": "意見提出用紙",
+      "url": "https://www.city.hirakata.osaka.jp/cmsfiles/contents/0000054/54421/1.pdf"
+     }
+    ],
+    "howto": "(1)このページから提出する場合\n専用フォーム(別ウインドウで開く)\n※枚方市電子申請サービス(外部サイト)へリンクします。\n(2)公共施設に設置している意見箱で提出する場合\n意見提出用紙に必要事項をご記入の上、公共施設に設置している「意見回収箱」に投函してください。\n意見提出用紙\n意見提出用紙 (ワード形式、20.50KB)\n意見提出用紙 (PDF形式、80.47KB)\n(3)郵送・FAX・電子メールで提出する場合\n意見提出用紙に必要事項をご記入の上、下の宛先まで送付してください。\n意見提出用紙の送付先",
+    "contact": "枚方市役所 教育機関 中央図書館\n電話: 050-7105-8121 ファクス: 072-851-0962"
+   }
   },
   {
    "id": "eb3964c92f",
@@ -8402,6 +8420,31 @@
    ]
   },
   {
+   "id": "638260f507",
+   "pref": "川越市",
+   "title": "「川越市一般廃棄物処理基本計画「ごみ処理基本計画」編(原案)に対する意見募集」",
+   "url": "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023369.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-11-17",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "意見提出用紙",
+      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/023/369/ikenyousiki2.docx"
+     },
+     {
+      "name": "意見提出用紙",
+      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/023/369/ikenyousiki2.pdf"
+     }
+    ],
+    "howto": "直接持参\n川越市大字鯨井782番地3\n環境プラザ(つばさ館)内資源循環推進課\n祝日、年末年始を除く午前8時30分から午後5時まで\n郵送\n〒350−0815\n川越市大字鯨井782番地3 資源循環推進課\n令和9年1月4日(月曜日)必着\nファクス\n049-239-5054\n令和9年1月4日(月曜日)まで\nホームページからの提出",
+    "contact": "環境部 資源循環推進課 計画担当\n〒350-0815 川越市大字鯨井782番地3\n電話番号:049-239-6267 ファクス番号:049-239-5054\n環境部 資源循環推進課 計画担当 へのお問い合わせは専用フォームをご利用ください。"
+   }
+  },
+  {
    "id": "8472a1d654",
    "pref": "川越市",
    "title": "「川越市地域防災計画」(原案)に対する意見募集",
@@ -8435,28 +8478,99 @@
    }
   },
   {
-   "id": "638260f507",
-   "pref": "川越市",
-   "title": "「川越市一般廃棄物処理基本計画「ごみ処理基本計画」編(原案)に対する意見募集」",
-   "url": "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023369.html",
+   "id": "3cc58823bb",
+   "pref": "平塚市",
+   "title": "平塚市地域防災計画(改訂素案)",
+   "url": "https://www.city.hiratsuka.kanagawa.jp/bosai/page05_00073.html",
    "start": "2026-12-04",
    "deadline": "2027-01-04",
    "checked": "2026-12-04",
-   "first_seen": "2026-11-17",
+   "first_seen": "2026-12-04",
    "tags": [],
    "detail": {
     "files": [
      {
-      "name": "意見提出用紙",
-      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/023/369/ikenyousiki2.docx"
+      "name": "平塚市地域防災計画－地震災害対策計画－（改訂素案）",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200212363.pdf"
      },
      {
-      "name": "意見提出用紙",
-      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/023/369/ikenyousiki2.pdf"
+      "name": "平塚市地域防災計画－風水害等対策計画－（改訂素案）",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200212397.pdf"
+     },
+     {
+      "name": "【資料】平塚市地域防災計画の改訂について",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200212399.pdf"
+     },
+     {
+      "name": "Word形式",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200212408.docx"
+     },
+     {
+      "name": "PDF形式",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200212407.pdf"
      }
     ],
-    "howto": "直接持参\n川越市大字鯨井782番地3\n環境プラザ(つばさ館)内資源循環推進課\n祝日、年末年始を除く午前8時30分から午後5時まで\n郵送\n〒350−0815\n川越市大字鯨井782番地3 資源循環推進課\n令和9年1月4日(月曜日)必着\nファクス\n049-239-5054\n令和9年1月4日(月曜日)まで\nホームページからの提出",
-    "contact": "環境部 資源循環推進課 計画担当\n〒350-0815 川越市大字鯨井782番地3\n電話番号:049-239-6267 ファクス番号:049-239-5054\n環境部 資源循環推進課 計画担当 へのお問い合わせは専用フォームをご利用ください。"
+    "howto": "氏名、住所、連絡先を明記の上、次のいずれかの方法で災害対策課までお寄せください。\n書面での書式は問いませんが、よろしければ「意見カード」(Word形式68KB、PDF形式339KB)を\nご利用ください。\n電子申請システム\n電子申請システム(e-kanagawa)の投稿フォームに直接入力\n電子申請システム(利用者登録は不要です)\n電子メール\nsaigai@city.hiratsuka.kanagawa.jp\n直接持参\n平塚市役所本館3階 災害対策課(平日8時30分~17時)\n郵送\n〒254-8686 平塚市浅間町9-1 平塚市役所災害対策課宛",
+    "contact": ""
+   }
+  },
+  {
+   "id": "6bba4c956c",
+   "pref": "平塚市",
+   "title": "平塚市高齢者福祉計画・第10期介護保険事業計画・認知症施策推進計画(素案)",
+   "url": "https://www.city.hiratsuka.kanagawa.jp/fukushi/page-c_01122.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "tags": [
+    "社会保障"
+   ],
+   "detail": {
+    "files": [
+     {
+      "name": "表紙・目次",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200211646.pdf"
+     },
+     {
+      "name": "第1章 計画について",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200211647.pdf"
+     },
+     {
+      "name": "第2章 高齢者をとりまく状況",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200211648.pdf"
+     },
+     {
+      "name": "第3章 基本理念と基本目標",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200211649.pdf"
+     },
+     {
+      "name": "第4章 施策の展開",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200211650.pdf"
+     },
+     {
+      "name": "第5章 計画期間における介護サービス量等の見込み",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200211651.pdf"
+     },
+     {
+      "name": "資料",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200211652.pdf"
+     },
+     {
+      "name": "素案（概要版）",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200211653.pdf"
+     },
+     {
+      "name": "Word：19KB",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200211656.docx"
+     },
+     {
+      "name": "PDF：249KB",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200211657.pdf"
+     }
+    ],
+    "howto": "住所、氏名(団体の場合、団体名、代表者名および担当者名)、連絡先を明記の上、次のいずれかの方法で地域包括ケア推進課までお寄せください。いずれの方法の場合も「平塚市高齢者福祉計画・第10期介護保険事業計画・認知症施策推進計画(素案)への意見」と明記し、本文に必要事項をご記載ください。書面での書式は問いませんが、よろしければ「意見カード」(Word:19KB、PDF:249KB)をご利用ください。\n電子申請システム\n電子申請システム(e-kanagawa)の投稿フォームに直接入力し、意見を提出することができます。\n電子申請システムでの意見提出はこちら\n(注釈)利用者登録は不要です。\n電子メール\nkeasui@city.hiratsuka.kanagawa.jp\n(注釈)メールタイトルに「平塚市高齢者福祉計画・第10期介護保険事業計画・認知症施策推進計画(素案)への意見」と明記してください。\n郵送\n〒254-8686 平塚市浅間町9番1号 平塚市役所 地域包括ケア推進課宛",
+    "contact": ""
    }
   },
   {
@@ -8769,6 +8883,45 @@
    "tags": []
   },
   {
+   "id": "d56911a92b",
+   "pref": "松江市",
+   "title": "松江市高齢者福祉計画・第10期介護保険事業計画(案)に対するパブリックコメントの実施について",
+   "url": "https://www.city.matsue.lg.jp/gyoseijoho/koho_kocho/public_comment/public_comment_boshu/26896.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "意見募集実施要項",
+      "url": "https://www.city.matsue.lg.jp/material/files/group/46/pabukome_youkou.pdf"
+     },
+     {
+      "name": "「松江市高齢者福祉計画・第10期介護保険事業計画」（案）の概要版",
+      "url": "https://www.city.matsue.lg.jp/material/files/group/46/pabukome_gaiyou2.pdf"
+     },
+     {
+      "name": "「松江市高齢者福祉計画・第10期介護保険事業計画」（案）の全体版",
+      "url": "https://www.city.matsue.lg.jp/material/files/group/46/pabukome_zentaiban.pdf"
+     },
+     {
+      "name": "パブリックコメント提出用紙",
+      "url": "https://www.city.matsue.lg.jp/material/files/group/46/pabukome_word.docx"
+     },
+     {
+      "name": "パブリックコメント提出用紙",
+      "url": "https://www.city.matsue.lg.jp/material/files/group/46/pabukome_pdf.pdf"
+     }
+    ],
+    "howto": "",
+    "contact": ""
+   },
+   "tags": [
+    "社会保障"
+   ]
+  },
+  {
    "id": "2578636a58",
    "pref": "柏市",
    "title": "第10期柏市高齢者いきいきプラン21(老人福祉計画・介護保険事業計画)(案)への意見を募集します",
@@ -8794,6 +8947,43 @@
    "tags": [
     "社会保障"
    ]
+  },
+  {
+   "id": "a69b6f519d",
+   "pref": "横浜市",
+   "title": "道路占用許可基準の一部改正について",
+   "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/doro/kanri_senyo/senyo/kyokakijyun_iken.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "意見公募要領",
+      "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/doro/kanri_senyo/senyo/kyokakijyun_iken.files/0119_20261120.pdf"
+     },
+     {
+      "name": "意見投稿用紙（ワード：16KB）",
+      "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/doro/kanri_senyo/senyo/kyokakijyun_iken.files/0118_20261119.docx"
+     },
+     {
+      "name": "道路占用許可基準（改正案）",
+      "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/doro/kanri_senyo/senyo/kyokakijyun_iken.files/0115_20261119.pdf"
+     },
+     {
+      "name": "道路占用許可基準 新・旧対照表",
+      "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/doro/kanri_senyo/senyo/kyokakijyun_iken.files/0120_20261130.pdf"
+     },
+     {
+      "name": "横浜市道路占用規則（抜粋）",
+      "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/doro/kanri_senyo/senyo/kyokakijyun_iken.files/0112_20241205.pdf"
+     }
+    ],
+    "howto": "意見公募要領(PDF:92KB)\n意見投稿用紙(ワード:16KB)\n案及び関連資料\n道路占用許可基準(改正案)(PDF:890KB)\n道路占用許可基準 新・旧対照表(PDF:125KB)\n横浜市道路占用規則(抜粋)(PDF:83KB)\n所管課名等(問合せ先)\n道路・交通政策局管理課\n電話:045-671-3525\n※ご意見を正確に把握する必要があるため、電話によるご意見はお受けできません。\n備考\n_",
+    "contact": ""
+   }
   },
   {
    "id": "63084f8984",
@@ -8877,6 +9067,55 @@
    "tags": []
   },
   {
+   "id": "1f5f301d68",
+   "pref": "江東区",
+   "title": "「江東区無電柱化推進計画(改定素案)」に関するパブリックコメント(意見募集)",
+   "url": "https://www.city.koto.lg.jp/470200/publiccomment_mudenntyuuka.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "表紙、目次（PDF：322KB）（別ウィンドウで開きます）",
+      "url": "https://www.city.koto.lg.jp/470200/documents/20261201210501.pdf"
+     },
+     {
+      "name": "第1章 計画改定の背景と概要（PDF：8,399KB）（別ウィンドウで開きます）",
+      "url": "https://www.city.koto.lg.jp/470200/documents/20261201210531.pdf"
+     },
+     {
+      "name": "第2章 本区の無電柱化状況と整備における課題（PDF：4,936KB）（別ウィンドウで開きます）",
+      "url": "https://www.city.koto.lg.jp/470200/documents/20261201210558.pdf"
+     },
+     {
+      "name": "第3章 無電柱化の方針及び整備（PDF：9,332KB）（別ウィンドウで開きます）",
+      "url": "https://www.city.koto.lg.jp/470200/documents/20261202184922.pdf"
+     },
+     {
+      "name": "第4章 無電柱化の手法（PDF：6,396KB）（別ウィンドウで開きます）",
+      "url": "https://www.city.koto.lg.jp/470200/documents/20261201210741.pdf"
+     },
+     {
+      "name": "第5章 無電柱化推進のための施策（PDF：8,888KB）（別ウィンドウで開きます）",
+      "url": "https://www.city.koto.lg.jp/470200/documents/20261201210801.pdf"
+     },
+     {
+      "name": "第6章 無電柱化推進計画の実現に向けて（PDF：4,635KB）（別ウィンドウで開きます）",
+      "url": "https://www.city.koto.lg.jp/470200/documents/20261201210825.pdf"
+     },
+     {
+      "name": "江東区無電柱化推進計画（改定素案）【概要版】（PDF：9,864KB）（別ウィンドウで開きます）",
+      "url": "https://www.city.koto.lg.jp/470200/documents/20261203172231.pdf"
+     }
+    ],
+    "howto": "下記の(1)~(5)((4)は該当者のみ)をご記入の上、意見募集フォーム、道路課窓口【区役所隣防災センター3階5番】、メール、Fax、郵送にてご提出ください。\n(1)氏名\n(2)住所\n(3)年齢\n(4)勤務先名・学校名・所在地(区外在住で区内在勤・在学の方)\n(5)ご意見",
+    "contact": "土木部 道路課 計画担当 窓口:防災センター3階5番\n郵便番号135-8383 東京都江東区東陽4丁目11番28号\n電話番号:03-3647-9346\nFax:03-3647-2126\n2:ふつう"
+   },
+   "tags": []
+  },
+  {
    "id": "7c51352d0f",
    "pref": "神戸市",
    "title": "神戸市公有財産規則の特例に関する規則の一部改正について",
@@ -8954,6 +9193,41 @@
    "tags": [
     "社会保障"
    ]
+  },
+  {
+   "id": "7e4883ea9b",
+   "pref": "郡山市",
+   "title": "第7期障がい者福祉プラン(案)",
+   "url": "https://www.city.koriyama.lg.jp/soshiki/65/195219.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "tags": [
+    "社会保障"
+   ],
+   "detail": {
+    "files": [
+     {
+      "name": "概要 [PDFファイル／69KB]",
+      "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133880.pdf"
+     },
+     {
+      "name": "素案 [PDFファイル／2.75MB]",
+      "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133881.pdf"
+     },
+     {
+      "name": "意見提出様式 [PDFファイル／40KB]",
+      "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133845.pdf"
+     },
+     {
+      "name": "意見提出様式 [Wordファイル／36KB]",
+      "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133846.doc"
+     }
+    ],
+    "howto": "",
+    "contact": ""
+   }
   },
   {
    "id": "02d731b2f8",
@@ -12085,6 +12359,16 @@
    "checked": "2026-12-04",
    "first_seen": "2026-10-07"
   },
+  "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/doro/kanri_senyo/senyo/kyokakijyun_iken.html#e6d8e529f8": {
+   "id": "a69b6f519d",
+   "pref": "横浜市",
+   "title": "道路占用許可基準の一部改正について",
+   "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/doro/kanri_senyo/senyo/kyokakijyun_iken.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
   "https://www.city.yokohama.lg.jp//kurashi/sumai-kurashi/gomi-recycle/seiketsu/gouinimotodukusitei.html#bef8948b08": {
    "id": "35e207bf86",
    "pref": "横浜市",
@@ -12234,6 +12518,42 @@
    "deadline": null,
    "checked": "2026-12-04",
    "first_seen": "2026-10-16"
+  },
+  "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/doro/kanri_senyo/senyo/kyokakijyun_iken.html": {
+   "id": "f533676540",
+   "pref": "横浜市",
+   "title": "道路占用許可基準の一部改正について",
+   "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/doro/kanri_senyo/senyo/kyokakijyun_iken.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "意見公募要領",
+      "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/doro/kanri_senyo/senyo/kyokakijyun_iken.files/0119_20261120.pdf"
+     },
+     {
+      "name": "意見投稿用紙（ワード：16KB）",
+      "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/doro/kanri_senyo/senyo/kyokakijyun_iken.files/0118_20261119.docx"
+     },
+     {
+      "name": "道路占用許可基準（改正案）",
+      "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/doro/kanri_senyo/senyo/kyokakijyun_iken.files/0115_20261119.pdf"
+     },
+     {
+      "name": "道路占用許可基準 新・旧対照表",
+      "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/doro/kanri_senyo/senyo/kyokakijyun_iken.files/0120_20261130.pdf"
+     },
+     {
+      "name": "横浜市道路占用規則（抜粋）",
+      "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/doro/kanri_senyo/senyo/kyokakijyun_iken.files/0112_20241205.pdf"
+     }
+    ],
+    "howto": "意見公募要領(PDF:92KB)\n意見投稿用紙(ワード:16KB)\n案及び関連資料\n道路占用許可基準(改正案)(PDF:890KB)\n道路占用許可基準 新・旧対照表(PDF:125KB)\n横浜市道路占用規則(抜粋)(PDF:83KB)\n所管課名等(問合せ先)\n道路・交通政策局管理課\n電話:045-671-3525\n※ご意見を正確に把握する必要があるため、電話によるご意見はお受けできません。\n備考\n_",
+    "contact": ""
+   }
   },
   "https://www.city.yokohama.lg.jp//kurashi/sumai-kurashi/gomi-recycle/seiketsu/gouinimotodukusitei.html": {
    "id": "f44706d98e",
@@ -16084,6 +16404,16 @@
    "checked": "2026-12-04",
    "first_seen": "2026-09-29"
   },
+  "https://www.city.hiroshima.lg.jp/shisei/kouchou/1021836/1027503/1027504/1055252.html": {
+   "id": "98e9d64e6e",
+   "pref": "広島市",
+   "title": "特別史跡原爆ドーム(旧広島県産業奨励館)保存活用計画(案)に対する市民意見を募集します",
+   "url": "https://www.city.hiroshima.lg.jp/shisei/kouchou/1021836/1027503/1027504/1055252.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
   "https://www.city.kitakyushu.lg.jp/contents/924_01294.html#a997f4b07c": {
    "id": "9f13326d55",
    "pref": "北九州市",
@@ -17553,6 +17883,16 @@
    "checked": "2026-12-03",
    "first_seen": "2026-10-15"
   },
+  "https://www.city.hakodate.hokkaido.jp/docs/2014031900312/": {
+   "id": "2c1a6a5334",
+   "pref": "函館市",
+   "title": "函館圏都市計画図(現況図)出力規格一覧",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2014031900312/",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
   "https://www.city.hakodate.hokkaido.jp/docs/2014011700741/": {
    "id": "fcf86fcae2",
    "pref": "函館市",
@@ -17622,6 +17962,16 @@
    "deadline": null,
    "checked": "2026-12-03",
    "first_seen": "2026-10-15"
+  },
+  "https://www.city.hakodate.hokkaido.jp/docs/2019032500035/": {
+   "id": "0c227cea9e",
+   "pref": "函館市",
+   "title": "都市計画の決定および変更一覧",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2019032500035/",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
   },
   "https://www.city.hakodate.hokkaido.jp/docs/2017101300012/": {
    "id": "ba80ab86b2",
@@ -19432,6 +19782,16 @@
    "checked": "2026-12-04",
    "first_seen": "2026-09-29"
   },
+  "https://www.city.koriyama.lg.jp/soshiki/65/195219.html#cdd9e5f8c9": {
+   "id": "7e4883ea9b",
+   "pref": "郡山市",
+   "title": "第7期障がい者福祉プラン(案)",
+   "url": "https://www.city.koriyama.lg.jp/soshiki/65/195219.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
   "https://www.city.koriyama.lg.jp/soshiki/25/185504.html#dfb96cc84b": {
    "id": "2e581d7e43",
    "pref": "郡山市",
@@ -19441,6 +19801,38 @@
    "deadline": "2026-10-30",
    "checked": "2026-12-04",
    "first_seen": "2026-09-29"
+  },
+  "https://www.city.koriyama.lg.jp/soshiki/65/195219.html": {
+   "id": "727331a091",
+   "pref": "郡山市",
+   "title": "第7期障がい者福祉プラン(案)",
+   "url": "https://www.city.koriyama.lg.jp/soshiki/65/195219.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "概要 [PDFファイル／69KB]",
+      "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133880.pdf"
+     },
+     {
+      "name": "素案 [PDFファイル／2.75MB]",
+      "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133881.pdf"
+     },
+     {
+      "name": "意見提出様式 [PDFファイル／40KB]",
+      "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133845.pdf"
+     },
+     {
+      "name": "意見提出様式 [Wordファイル／36KB]",
+      "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133846.doc"
+     }
+    ],
+    "howto": "",
+    "contact": ""
+   }
   },
   "https://www.city.koriyama.lg.jp/soshiki/5/181091.html": {
    "id": "254c4bf540",
@@ -19866,16 +20258,6 @@
    "checked": "2026-12-04",
    "first_seen": "2026-11-20"
   },
-  "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023495.html#8f682710b7": {
-   "id": "8472a1d654",
-   "pref": "川越市",
-   "title": "「川越市地域防災計画」(原案)に対する意見募集",
-   "url": "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023495.html",
-   "start": "2026-12-03",
-   "deadline": "2027-01-04",
-   "checked": "2026-12-04",
-   "first_seen": "2026-11-19"
-  },
   "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023369.html#d8c46b0092": {
    "id": "638260f507",
    "pref": "川越市",
@@ -19886,13 +20268,23 @@
    "checked": "2026-12-04",
    "first_seen": "2026-11-17"
   },
-  "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023124.html#09bd983dde": {
-   "id": "84f149709a",
+  "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023495.html#8f682710b7": {
+   "id": "8472a1d654",
    "pref": "川越市",
-   "title": "次期「川越市障害者支援計画」(原案)に対する意見募集",
-   "url": "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023124.html",
-   "start": "2026-11-20",
-   "deadline": "2026-12-19",
+   "title": "「川越市地域防災計画」(原案)に対する意見募集",
+   "url": "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023495.html",
+   "start": "2026-12-03",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-11-19"
+  },
+  "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1022952.html#64da427da5": {
+   "id": "45046b0aef",
+   "pref": "川越市",
+   "title": "川越市中心三駅周辺地区(第二期)都市再生整備計画の事後評価(原案)に対する意見募集",
+   "url": "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1022952.html",
+   "start": "2026-12-03",
+   "deadline": "2026-12-16",
    "checked": "2026-12-04",
    "first_seen": "2026-11-20"
   },
@@ -19906,13 +20298,13 @@
    "checked": "2026-12-04",
    "first_seen": "2026-11-24"
   },
-  "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1022952.html#64da427da5": {
-   "id": "45046b0aef",
+  "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023124.html#09bd983dde": {
+   "id": "84f149709a",
    "pref": "川越市",
-   "title": "川越市中心三駅周辺地区(第二期)都市再生整備計画の事後評価(原案)に対する意見募集",
-   "url": "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1022952.html",
-   "start": "2026-12-03",
-   "deadline": "2026-12-16",
+   "title": "次期「川越市障害者支援計画」(原案)に対する意見募集",
+   "url": "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023124.html",
+   "start": "2026-11-20",
+   "deadline": "2026-12-19",
    "checked": "2026-12-04",
    "first_seen": "2026-11-20"
   },
@@ -19925,6 +20317,26 @@
    "deadline": "2026-12-10",
    "checked": "2026-12-04",
    "first_seen": "2026-10-23"
+  },
+  "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023262.html#ed1c1abb25": {
+   "id": "6184eae84c",
+   "pref": "川越市",
+   "title": "「川越市あき地の環境保全に関する条例(全部改正)(案)の概要について」に対する意見募集",
+   "url": "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023262.html",
+   "start": "2026-11-04",
+   "deadline": "2026-12-03",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1022176.html#ddd058bce1": {
+   "id": "2842739a70",
+   "pref": "川越市",
+   "title": "「川越市みよしの支援センター条例の一部を改正する等の条例」(案)に対する意見募集",
+   "url": "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1022176.html",
+   "start": "2026-11-02",
+   "deadline": "2026-12-01",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
   },
   "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023092.html#9f864a732f": {
    "id": "78f46a1810",
@@ -19999,6 +20411,30 @@
     "contact": "福祉部 地域包括ケア推進課 計画担当\n〒350-8601 川越市元町1丁目3番地1\n電話番号:049-224-6087 ファクス番号:049-229-4382\n福祉部 地域包括ケア推進課 計画担当 へのお問い合わせは専用フォームをご利用ください。"
    }
   },
+  "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023369.html": {
+   "id": "c093819d54",
+   "pref": "川越市",
+   "title": "「川越市一般廃棄物処理基本計画「ごみ処理基本計画」編(原案)に対する意見募集」",
+   "url": "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023369.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-01",
+   "first_seen": "2026-11-17",
+   "detail": {
+    "files": [
+     {
+      "name": "意見提出用紙",
+      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/023/369/ikenyousiki2.docx"
+     },
+     {
+      "name": "意見提出用紙",
+      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/023/369/ikenyousiki2.pdf"
+     }
+    ],
+    "howto": "直接持参\n川越市大字鯨井782番地3\n環境プラザ(つばさ館)内資源循環推進課\n祝日、年末年始を除く午前8時30分から午後5時まで\n郵送\n〒350−0815\n川越市大字鯨井782番地3 資源循環推進課\n令和9年1月4日(月曜日)必着\nファクス\n049-239-5054\n令和9年1月4日(月曜日)まで\nホームページからの提出",
+    "contact": "環境部 資源循環推進課 計画担当\n〒350-0815 川越市大字鯨井782番地3\n電話番号:049-239-6267 ファクス番号:049-239-5054\n環境部 資源循環推進課 計画担当 へのお問い合わせは専用フォームをご利用ください。"
+   }
+  },
   "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023495.html": {
    "id": "06ac570e98",
    "pref": "川越市",
@@ -20031,28 +20467,56 @@
     "contact": "防災危機管理室 防災担当\n〒350-8601 川越市元町1丁目3番地1\n電話番号:049-224-5554 ファクス番号:049-225-2895\n防災危機管理室 防災担当 へのお問い合わせは専用フォームをご利用ください。"
    }
   },
-  "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023369.html": {
-   "id": "c093819d54",
+  "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1022952.html": {
+   "id": "ff499be587",
    "pref": "川越市",
-   "title": "「川越市一般廃棄物処理基本計画「ごみ処理基本計画」編(原案)に対する意見募集」",
-   "url": "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023369.html",
-   "start": "2026-12-04",
-   "deadline": "2027-01-04",
-   "checked": "2026-12-01",
-   "first_seen": "2026-11-17",
+   "title": "川越市中心三駅周辺地区(第二期)都市再生整備計画の事後評価(原案)に対する意見募集",
+   "url": "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1022952.html",
+   "start": "2026-12-03",
+   "deadline": "2026-12-16",
+   "checked": "2026-12-04",
+   "first_seen": "2026-11-20",
    "detail": {
     "files": [
      {
-      "name": "意見提出用紙",
-      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/023/369/ikenyousiki2.docx"
+      "name": "都市再生整備計画 事後評価シート 川越市中心三駅周辺地区（第二期）（原案）",
+      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/022/952/jigohyouka_tyuushinsaneki_genan.pdf"
      },
      {
       "name": "意見提出用紙",
-      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/023/369/ikenyousiki2.pdf"
+      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/022/952/ikenyoushi.docx"
+     },
+     {
+      "name": "意見提出用紙",
+      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/022/952/ikenyoushi.pdf"
      }
     ],
-    "howto": "直接持参\n川越市大字鯨井782番地3\n環境プラザ(つばさ館)内資源循環推進課\n祝日、年末年始を除く午前8時30分から午後5時まで\n郵送\n〒350−0815\n川越市大字鯨井782番地3 資源循環推進課\n令和9年1月4日(月曜日)必着\nファクス\n049-239-5054\n令和9年1月4日(月曜日)まで\nホームページからの提出",
-    "contact": "環境部 資源循環推進課 計画担当\n〒350-0815 川越市大字鯨井782番地3\n電話番号:049-239-6267 ファクス番号:049-239-5054\n環境部 資源循環推進課 計画担当 へのお問い合わせは専用フォームをご利用ください。"
+    "howto": "直接持参\n川越駅西口まちづくり推進室(川越市新宿町1丁目12番地8)\n土曜日・日曜日・祝日を除く、午前8時30分から午後5時15分まで\n都市計画課(本庁舎5階)\n土曜日・日曜日・祝日を除く、午前8時45分から午後4時30分まで\n郵送\n〒350-1124\n川越市新宿町1丁目12番地8\n川越市役所川越駅西口まちづくり推進室\n令和8年12月16日(水曜日)必着\nファクス\n049-245-6116",
+    "contact": "都市計画部 川越駅西口まちづくり推進室 総合整備推進担当\n〒350-1124 川越市新宿町1丁目12番地8\n電話番号:049-245-6011 ファクス番号:049-245-6116\n都市計画部 川越駅西口まちづくり推進室 総合整備推進担当 へのお問い合わせは専用フォームをご利用ください。"
+   }
+  },
+  "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023170.html": {
+   "id": "c8c91958a7",
+   "pref": "川越市",
+   "title": "川越市総合交通計画(原案)に対する意見公募",
+   "url": "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023170.html",
+   "start": "2026-11-25",
+   "deadline": "2026-12-24",
+   "checked": "2026-12-01",
+   "first_seen": "2026-11-24",
+   "detail": {
+    "files": [
+     {
+      "name": "川越市総合交通計画（原案）",
+      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/023/170/keikakugennann.pdf"
+     },
+     {
+      "name": "意見提出用紙",
+      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/023/170/ikennteisyutuyoushi.pdf"
+     }
+    ],
+    "howto": "直接持参\n川越市役所 交通政策課(本庁舎5階)\n土曜日・日曜日・祝日を除く、午前8時45分から午後4時30分まで\n郵送\n〒350-8601\n川越市元町1丁目3番地1 川越市役所 交通政策課あて\n令和8年12月24日(木曜日)必着\nファクス\n049-225-9800\nホームページからの提出\n電子申請(下記リンクから意見を提出できます)\nLoGoフォーム(外部リンク)",
+    "contact": "都市計画部 交通政策課 交通政策担当\n〒350-8601 川越市元町1丁目3番地1\n電話番号:049-224-5519 ファクス番号:049-225-9800\n都市計画部 交通政策課 交通政策担当 へのお問い合わせは専用フォームをご利用ください。"
    }
   },
   "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023124.html": {
@@ -20081,58 +20545,6 @@
     ],
     "howto": "直接持参\n川越市役所 福祉部 障害者福祉課(市役所本庁舎1階)\n郵送\n〒350-8601\n川越市元町1丁目3番地1 川越市役所 障害者福祉課 計画担当\nファクス\n049-225-3033\nホームページからの提出\n川越市ホームページからの意見提出は、以下のリンクから電子申請によりお申し込みください。\n次期「川越市障害者支援計画」(原案)に対する意見募集(外部リンク)\n提出書式\n意見等は件名、住所、氏名(法人又は団体の場合は、名称、代表者氏名、主たる事業所の所在地)、連絡先(電話番号、ファクス、メールアドレス)、在勤・在学の方は勤務先・学校名及び利害関係のある方はその内容を必ず明記し、日本語で記述してください。",
     "contact": "福祉部 障害者福祉課 計画担当\n〒350-8601 川越市元町1丁目3番地1\n電話番号:049-224-6307 ファクス番号:049-225-3033\n福祉部 障害者福祉課 計画担当 へのお問い合わせは専用フォームをご利用ください。"
-   }
-  },
-  "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023170.html": {
-   "id": "c8c91958a7",
-   "pref": "川越市",
-   "title": "川越市総合交通計画(原案)に対する意見公募",
-   "url": "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023170.html",
-   "start": "2026-11-25",
-   "deadline": "2026-12-24",
-   "checked": "2026-12-01",
-   "first_seen": "2026-11-24",
-   "detail": {
-    "files": [
-     {
-      "name": "川越市総合交通計画（原案）",
-      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/023/170/keikakugennann.pdf"
-     },
-     {
-      "name": "意見提出用紙",
-      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/023/170/ikennteisyutuyoushi.pdf"
-     }
-    ],
-    "howto": "直接持参\n川越市役所 交通政策課(本庁舎5階)\n土曜日・日曜日・祝日を除く、午前8時45分から午後4時30分まで\n郵送\n〒350-8601\n川越市元町1丁目3番地1 川越市役所 交通政策課あて\n令和8年12月24日(木曜日)必着\nファクス\n049-225-9800\nホームページからの提出\n電子申請(下記リンクから意見を提出できます)\nLoGoフォーム(外部リンク)",
-    "contact": "都市計画部 交通政策課 交通政策担当\n〒350-8601 川越市元町1丁目3番地1\n電話番号:049-224-5519 ファクス番号:049-225-9800\n都市計画部 交通政策課 交通政策担当 へのお問い合わせは専用フォームをご利用ください。"
-   }
-  },
-  "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1022952.html": {
-   "id": "ff499be587",
-   "pref": "川越市",
-   "title": "川越市中心三駅周辺地区(第二期)都市再生整備計画の事後評価(原案)に対する意見募集",
-   "url": "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1022952.html",
-   "start": "2026-12-03",
-   "deadline": "2026-12-16",
-   "checked": "2026-12-04",
-   "first_seen": "2026-11-20",
-   "detail": {
-    "files": [
-     {
-      "name": "都市再生整備計画 事後評価シート 川越市中心三駅周辺地区（第二期）（原案）",
-      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/022/952/jigohyouka_tyuushinsaneki_genan.pdf"
-     },
-     {
-      "name": "意見提出用紙",
-      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/022/952/ikenyoushi.docx"
-     },
-     {
-      "name": "意見提出用紙",
-      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/022/952/ikenyoushi.pdf"
-     }
-    ],
-    "howto": "直接持参\n川越駅西口まちづくり推進室(川越市新宿町1丁目12番地8)\n土曜日・日曜日・祝日を除く、午前8時30分から午後5時15分まで\n都市計画課(本庁舎5階)\n土曜日・日曜日・祝日を除く、午前8時45分から午後4時30分まで\n郵送\n〒350-1124\n川越市新宿町1丁目12番地8\n川越市役所川越駅西口まちづくり推進室\n令和8年12月16日(水曜日)必着\nファクス\n049-245-6116",
-    "contact": "都市計画部 川越駅西口まちづくり推進室 総合整備推進担当\n〒350-1124 川越市新宿町1丁目12番地8\n電話番号:049-245-6011 ファクス番号:049-245-6116\n都市計画部 川越駅西口まちづくり推進室 総合整備推進担当 へのお問い合わせは専用フォームをご利用ください。"
    }
   },
   "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1022621.html": {
@@ -20169,6 +20581,70 @@
     ],
     "howto": "直接持参\n川越市役所 都市計画課(本庁舎5階)\n土曜日・日曜日・祝日を除く、午前8時45分から午後4時30分まで\n郵送\n〒350-8601 川越市元町1丁目3番地1 川越市役所 都市計画課\n令和8年12月10日(木曜日)必着\nファクス\n049-225-9800\nホームページからの提出\n電子申請(下記リンクから意見提出できます)\nLogoフォーム(外部リンク)\n提出書式",
     "contact": "都市計画部 都市計画課 地域地区担当\n〒350-8601\n川越市元町1丁目3番地1\n電話番号:049-224-5945 ファクス番号:049-225-9800\n都市計画部 都市計画課 地域地区担当 へのお問い合わせは専用フォームをご利用ください。"
+   }
+  },
+  "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023262.html": {
+   "id": "5cf45f1e8b",
+   "pref": "川越市",
+   "title": "「川越市あき地の環境保全に関する条例(全部改正)(案)の概要について」に対する意見募集",
+   "url": "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023262.html",
+   "start": "2026-11-04",
+   "deadline": "2026-12-03",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "川越市あき地の環境保全に関する条例（全部改正）（案）の概要について",
+      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/023/262/01.pdf"
+     },
+     {
+      "name": "川越市あき地の環境保全に関する条例（現行）",
+      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/023/262/02.pdf"
+     },
+     {
+      "name": "意見提出用紙",
+      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/023/262/03.doc"
+     },
+     {
+      "name": "意見提出用紙",
+      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/023/262/04.pdf"
+     }
+    ],
+    "howto": "直接持参\n川越市元町1丁目3番地1\n川越市役所5階 環境対策課\n土曜日曜・祝日を除く、午前8時45分から午後4時30分まで\n郵送\n〒350-8601\n川越市元町1丁目3番地1 川越市役所 環境対策課\n令和8年12月3日(木曜)必着\nファクス\n049-225-9800\n令和8年12月3日(木曜)まで\nホームページからの提出",
+    "contact": "環境部 環境対策課 管理・浄化槽担当\n〒350-8601 川越市元町1丁目3番地1\n電話番号:049-224-5894 ファクス番号:049-225-9800\n環境部 環境対策課 管理・浄化槽担当 へのお問い合わせは専用フォームをご利用ください。"
+   }
+  },
+  "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1022176.html": {
+   "id": "7bdf4ad1de",
+   "pref": "川越市",
+   "title": "「川越市みよしの支援センター条例の一部を改正する等の条例」(案)に対する意見募集",
+   "url": "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1022176.html",
+   "start": "2026-11-02",
+   "deadline": "2026-12-01",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "「川越市みよしの支援センター条例の一部を改正する等の条例」（案）の概要",
+      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/022/176/gaiyou-p.pdf"
+     },
+     {
+      "name": "川越市みよしの支援センター条例の一部を改正する等の条例新旧対照表",
+      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/022/176/shinkyu.pdf"
+     },
+     {
+      "name": "意見提出用紙（Word)",
+      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/022/176/iken-w.doc"
+     },
+     {
+      "name": "意見提出用紙（PDF)",
+      "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/022/176/iken-p.pdf"
+     }
+    ],
+    "howto": "",
+    "contact": "福祉部 障害者福祉課 管理担当\n〒350-8601 川越市元町1丁目3番地1\n電話番号:049-224-5785 ファクス番号:049-225-3033\n福祉部 障害者福祉課 管理担当 へのお問い合わせは専用フォームをご利用ください。"
    }
   },
   "https://www.city.kawagoe.saitama.jp/shisei/koho/1009774/1009008/1009016/1021111/1023092.html": {
@@ -22526,6 +23002,796 @@
    "pref": "横須賀市",
    "title": "花火大会の中止について",
    "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9322.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9325.html": {
+   "id": "8005cdfe5e",
+   "pref": "横須賀市",
+   "title": "浦賀ドック入口の案内板について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9325.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9328.html": {
+   "id": "ac465f82fb",
+   "pref": "横須賀市",
+   "title": "受動喫煙防止について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9328.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9332.html": {
+   "id": "4cd613daa1",
+   "pref": "横須賀市",
+   "title": "不入斗公園の駐車場について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9332.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9334.html": {
+   "id": "02c4668cae",
+   "pref": "横須賀市",
+   "title": "浦賀再開発の事業者選定について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9334.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9324.html": {
+   "id": "8c19e1cd3f",
+   "pref": "横須賀市",
+   "title": "学びの多様化学校の設置について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9324.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9327.html": {
+   "id": "8e4475f5b9",
+   "pref": "横須賀市",
+   "title": "横須賀市自然・人文博物館リニューアル基本計画(案)等について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9327.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9336.html": {
+   "id": "54371c646b",
+   "pref": "横須賀市",
+   "title": "孤独な育児の解消に必要な学びの場の開設について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9336.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9337.html": {
+   "id": "d15f28e27e",
+   "pref": "横須賀市",
+   "title": "モバイルバッテリーの廃棄について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9337.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9340.html": {
+   "id": "9e09ca3b58",
+   "pref": "横須賀市",
+   "title": "ごみのポイ捨てについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9340.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9343.html": {
+   "id": "ee5af633e6",
+   "pref": "横須賀市",
+   "title": "浦賀再開発について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9343.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9346.html": {
+   "id": "c8c245c53d",
+   "pref": "横須賀市",
+   "title": "屋内児童遊具施設について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9346.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9338.html": {
+   "id": "9010e94a4a",
+   "pref": "横須賀市",
+   "title": "トビの被害について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9338.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9341.html": {
+   "id": "231d05f52c",
+   "pref": "横須賀市",
+   "title": "子育て支援について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9341.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9344.html": {
+   "id": "9687ab7ab8",
+   "pref": "横須賀市",
+   "title": "不用品交換スポットの設置について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9344.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9339.html": {
+   "id": "7809575c32",
+   "pref": "横須賀市",
+   "title": "横須賀インター出口付近での駐停車に対する注意喚起について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9339.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9342.html": {
+   "id": "58882fa0d2",
+   "pref": "横須賀市",
+   "title": "陶芸教室で使用している窯の更新について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9342.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9345.html": {
+   "id": "534e770d46",
+   "pref": "横須賀市",
+   "title": "富浦公園の管理などについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9345.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9349.html": {
+   "id": "a69297e3c3",
+   "pref": "横須賀市",
+   "title": "浦賀再開発について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9349.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9352.html": {
+   "id": "637203c117",
+   "pref": "横須賀市",
+   "title": "自転車の歩道走行について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9352.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9347.html": {
+   "id": "bac95432cf",
+   "pref": "横須賀市",
+   "title": "中学校付近での喫煙について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9347.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9350.html": {
+   "id": "c27d0efa9e",
+   "pref": "横須賀市",
+   "title": "田浦地域のソーラーパネルについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9350.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9348.html": {
+   "id": "7905593803",
+   "pref": "横須賀市",
+   "title": "市内街路樹の根本の処置について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9348.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9351.html": {
+   "id": "af804c8175",
+   "pref": "横須賀市",
+   "title": "海岸のごみ拾い後のごみの処分について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9351.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9354.html": {
+   "id": "3024f054cf",
+   "pref": "横須賀市",
+   "title": "マイナンバーカードの個人番号の取扱いについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9354.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9357.html": {
+   "id": "1d711f59d9",
+   "pref": "横須賀市",
+   "title": "廃棄物処理手数料の払込方法について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9357.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9360.html": {
+   "id": "7753310b5f",
+   "pref": "横須賀市",
+   "title": "コミュニティバスについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9360.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9363.html": {
+   "id": "4053ae682c",
+   "pref": "横須賀市",
+   "title": "広報紙のマンション内配布について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9363.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9367.html": {
+   "id": "7ead4bd904",
+   "pref": "横須賀市",
+   "title": "道路反射鏡の撤去について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9367.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9353.html": {
+   "id": "4b07867ce0",
+   "pref": "横須賀市",
+   "title": "船越・田浦地区の活性化と再開発の促進について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9353.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9355.html": {
+   "id": "f5bd4eb9cc",
+   "pref": "横須賀市",
+   "title": "民法等の一部改正に伴うひとり親家庭への支援について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9355.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9358.html": {
+   "id": "74088bc834",
+   "pref": "横須賀市",
+   "title": "マイナンバーカードの利用について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9358.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9361.html": {
+   "id": "d0a38946af",
+   "pref": "横須賀市",
+   "title": "一般住宅外装塗装工事の補助について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9361.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9364.html": {
+   "id": "5594953d47",
+   "pref": "横須賀市",
+   "title": "道路や公園等の改善について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9364.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9368.html": {
+   "id": "3e924e6cfb",
+   "pref": "横須賀市",
+   "title": "スケートボードによる迷惑行為について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9368.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9369.html": {
+   "id": "d83d59bde6",
+   "pref": "横須賀市",
+   "title": "旧横須賀税務署の跡地利用について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9369.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9365.html": {
+   "id": "8884cd76e4",
+   "pref": "横須賀市",
+   "title": "障害者の賃金が低すぎることと納税の督促などについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9365.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9356.html": {
+   "id": "cb63000395",
+   "pref": "横須賀市",
+   "title": "学校給食メニューの見直し・改善について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9356.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9359.html": {
+   "id": "fc702ecaef",
+   "pref": "横須賀市",
+   "title": "普及のための感震ブレーカー設置に関する施策について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9359.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9362.html": {
+   "id": "a0d952136f",
+   "pref": "横須賀市",
+   "title": "県・市広報紙発行形態などの見直しについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9362.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9366.html": {
+   "id": "2113fb0770",
+   "pref": "横須賀市",
+   "title": "新たに計画されている公園施設としての「大屋根」について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9366.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9372.html": {
+   "id": "f4d18c8105",
+   "pref": "横須賀市",
+   "title": "電気自動車購入の補助制度について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9372.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9375.html": {
+   "id": "b6779a4696",
+   "pref": "横須賀市",
+   "title": "保育費の補助について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9375.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9377.html": {
+   "id": "b03e91e3dd",
+   "pref": "横須賀市",
+   "title": "学校用務員の年齢制限について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9377.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9380.html": {
+   "id": "8adc5ce0ff",
+   "pref": "横須賀市",
+   "title": "住民票の写しに関する住民票コードの記載について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9380.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9371.html": {
+   "id": "e2e04e579a",
+   "pref": "横須賀市",
+   "title": "道路反射鏡の改善について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9371.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9374.html": {
+   "id": "202143191b",
+   "pref": "横須賀市",
+   "title": "行政センターへのWi-Fi設置について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9374.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9370.html": {
+   "id": "52cd3119be",
+   "pref": "横須賀市",
+   "title": "「ハマちゃんバス」停留所の新設について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9370.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9376.html": {
+   "id": "37fa81534f",
+   "pref": "横須賀市",
+   "title": "保育士の処遇改善に関する施策について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9376.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9378.html": {
+   "id": "9522dac7b6",
+   "pref": "横須賀市",
+   "title": "市営住宅退去時の原状回復について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9378.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9379.html": {
+   "id": "83f0151c47",
+   "pref": "横須賀市",
+   "title": "陶芸設備利用について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9379.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9381.html": {
+   "id": "cfc01e5a39",
+   "pref": "横須賀市",
+   "title": "非常放送設備の早急な整備と避難訓練マニュアルの作成について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9381.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9383.html": {
+   "id": "ab5d15b99e",
+   "pref": "横須賀市",
+   "title": "日産自動車追浜工場の跡地活用について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9383.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9386.html": {
+   "id": "24b8e5acc7",
+   "pref": "横須賀市",
+   "title": "マイナンバーカード更新時の再発行手数料について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9386.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9388.html": {
+   "id": "e2c76e66d0",
+   "pref": "横須賀市",
+   "title": "南体育会館内の折りたたみイスについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9388.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9390.html": {
+   "id": "90d395c41d",
+   "pref": "横須賀市",
+   "title": "児童相談所の監督機能設置について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9390.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9387.html": {
+   "id": "b0bceb9d15",
+   "pref": "横須賀市",
+   "title": "不用品回収業者への対応について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9387.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9382.html": {
+   "id": "909a4b8efd",
+   "pref": "横須賀市",
+   "title": "郵便物持参時の窓口対応等について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9382.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9385.html": {
+   "id": "944b7debab",
+   "pref": "横須賀市",
+   "title": "駐輪場の利用配置区分ほかについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9385.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9391.html": {
+   "id": "461caf4783",
+   "pref": "横須賀市",
+   "title": "岩戸コミュニティセンターの体育室の床について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9391.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9384.html": {
+   "id": "0429038e1c",
+   "pref": "横須賀市",
+   "title": "ジェネリック医薬品の通知について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9384.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9389.html": {
+   "id": "d747eead51",
+   "pref": "横須賀市",
+   "title": "小学校のトイレについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9389.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9392.html": {
+   "id": "b675130f3b",
+   "pref": "横須賀市",
+   "title": "喫煙者に対する規制について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9392.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9394.html": {
+   "id": "794288f809",
+   "pref": "横須賀市",
+   "title": "デモ活動に伴う市民生活への影響について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9394.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9393.html": {
+   "id": "c3b5a36fad",
+   "pref": "横須賀市",
+   "title": "エコミルの粗大ごみの計量について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9393.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9396.html": {
+   "id": "731ca2f066",
+   "pref": "横須賀市",
+   "title": "ハイランド4丁目公園の柵について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9396.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9399.html": {
+   "id": "dfeb90e765",
+   "pref": "横須賀市",
+   "title": "市内の治安について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9399.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9404.html": {
+   "id": "0fc636fd0e",
+   "pref": "横須賀市",
+   "title": "市公式HPへの「見守り・通報窓口」の明記について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9404.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9398.html": {
+   "id": "e3bedaea99",
+   "pref": "横須賀市",
+   "title": "「公務員経験者採用制度」の新設について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9398.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9400.html": {
+   "id": "995e0a0aed",
+   "pref": "横須賀市",
+   "title": "愛らんどについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9400.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9403.html": {
+   "id": "f314da8257",
+   "pref": "横須賀市",
+   "title": "街なかピアノについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9403.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9395.html": {
+   "id": "a55a69b6c4",
+   "pref": "横須賀市",
+   "title": "横須賀市文化会館の駐車場料金について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9395.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9397.html": {
+   "id": "23ea1186c3",
+   "pref": "横須賀市",
+   "title": "学校行事および情報共有について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9397.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9401.html": {
+   "id": "4c57c5993f",
+   "pref": "横須賀市",
+   "title": "カラス対策について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9401.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9402.html": {
+   "id": "36ea238f9a",
+   "pref": "横須賀市",
+   "title": "追浜駅前のタバコやごみのポイ捨てについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9402.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9405.html": {
+   "id": "2268a87622",
+   "pref": "横須賀市",
+   "title": "燈明堂緑地駐車場の料金設定について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9405.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9406.html": {
+   "id": "38081f63cb",
+   "pref": "横須賀市",
+   "title": "健康増進センター「すこやかん」の回数券の取扱いについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9406.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9409.html": {
+   "id": "17dab0715c",
+   "pref": "横須賀市",
+   "title": "路上喫煙対策の強化について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9409.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9412.html": {
+   "id": "22af32daac",
+   "pref": "横須賀市",
+   "title": "落書き防止や防犯対策について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9412.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9415.html": {
+   "id": "b128ebd944",
+   "pref": "横須賀市",
+   "title": "メインアリーナトレーニング室の利用料金について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9415.html",
    "start": null,
    "deadline": null,
    "checked": "2026-12-04",
@@ -26098,21 +27364,21 @@
    "checked": "2026-12-04",
    "first_seen": "2026-12-01"
   },
-  "https://www.city.hirakata.osaka.jp/0000032072.html#1a8cd30c75": {
-   "id": "d623a392ca",
+  "https://www.city.hirakata.osaka.jp/0000054462.html#e842c8eb1e": {
+   "id": "e8493943b7",
    "pref": "枚方市",
-   "title": "「枚方市住宅・建築物耐震改修促進計画(第3期)(案)」について",
-   "url": "https://www.city.hirakata.osaka.jp/0000032072.html",
+   "title": "「枚方市住宅・建築物耐震改修促進計画(第3期)(案)」について(別ウインドウで開く)",
+   "url": "https://www.city.hirakata.osaka.jp/0000054462.html",
    "start": "2026-12-04",
    "deadline": "2026-12-23",
    "checked": "2026-12-04",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-04"
   },
-  "https://www.city.hirakata.osaka.jp/www.city.hirakata.osaka.jp/0000054407.html#af7c0ac8d5": {
-   "id": "e07aeecdad",
+  "https://www.city.hirakata.osaka.jp/0000050822.html#af7c0ac8d5": {
+   "id": "ebfdb474c8",
    "pref": "枚方市",
    "title": "「枚方市都市計画マスタープラン・立地適正化計画(改定案)」について(別ウインドウで開く)",
-   "url": "https://www.city.hirakata.osaka.jp/www.city.hirakata.osaka.jp/0000054407.html",
+   "url": "https://www.city.hirakata.osaka.jp/0000050822.html",
    "start": "2026-12-04",
    "deadline": "2026-12-23",
    "checked": "2026-12-04",
@@ -26123,6 +27389,16 @@
    "pref": "枚方市",
    "title": "「枚方市公共施設マネジメント推進計画等(案)」について(別ウインドウで開く)",
    "url": "https://www.city.hirakata.osaka.jp/0000054407.html",
+   "start": "2026-12-04",
+   "deadline": "2026-12-23",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.hirakata.osaka.jp/0000054421.html#431995a712": {
+   "id": "e590644906",
+   "pref": "枚方市",
+   "title": "「第5次枚方市子ども読書活動推進計画(素案)」について(別ウインドウで開く)",
+   "url": "https://www.city.hirakata.osaka.jp/0000054421.html",
    "start": "2026-12-04",
    "deadline": "2026-12-23",
    "checked": "2026-12-04",
@@ -26266,6 +27542,16 @@
     "contact": "枚方市役所 観光にぎわい部 農業振興課\n電話: 072-841-1348\nファックス: 072-841-1278\n電話番号のかけ間違いにご注意ください!\nお問い合わせフォーム"
    }
   },
+  "https://www.city.hirakata.osaka.jp/0000050822.html": {
+   "id": "ff29d0820c",
+   "pref": "枚方市",
+   "title": "「枚方市都市計画マスタープラン・立地適正化計画(改定案)」について(別ウインドウで開く)",
+   "url": "https://www.city.hirakata.osaka.jp/0000050822.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
   "https://www.city.hirakata.osaka.jp/0000054407.html": {
    "id": "ef2a917dda",
    "pref": "枚方市",
@@ -26306,6 +27592,34 @@
     "contact": "枚方市役所 総合政策部 行革推進課 (直通)\n電話: 072-841-1228\nファックス: 072-841-3039\n電話番号のかけ間違いにご注意ください!\nお問い合わせフォーム"
    }
   },
+  "https://www.city.hirakata.osaka.jp/0000054421.html": {
+   "id": "61d4fc07e7",
+   "pref": "枚方市",
+   "title": "「第5次枚方市子ども読書活動推進計画(素案)」について(別ウインドウで開く)",
+   "url": "https://www.city.hirakata.osaka.jp/0000054421.html",
+   "start": "2026-12-04",
+   "deadline": "2026-12-23",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "第5次枚方市子ども読書活動推進計画（素案）",
+      "url": "https://www.city.hirakata.osaka.jp/cmsfiles/contents/0000054/54421/dokusyo.pdf"
+     },
+     {
+      "name": "意見提出用紙 (ワード形式、20.50KB)",
+      "url": "https://www.city.hirakata.osaka.jp/cmsfiles/contents/0000054/54421/1.doc"
+     },
+     {
+      "name": "意見提出用紙",
+      "url": "https://www.city.hirakata.osaka.jp/cmsfiles/contents/0000054/54421/1.pdf"
+     }
+    ],
+    "howto": "(1)このページから提出する場合\n専用フォーム(別ウインドウで開く)\n※枚方市電子申請サービス(外部サイト)へリンクします。\n(2)公共施設に設置している意見箱で提出する場合\n意見提出用紙に必要事項をご記入の上、公共施設に設置している「意見回収箱」に投函してください。\n意見提出用紙\n意見提出用紙 (ワード形式、20.50KB)\n意見提出用紙 (PDF形式、80.47KB)\n(3)郵送・FAX・電子メールで提出する場合\n意見提出用紙に必要事項をご記入の上、下の宛先まで送付してください。\n意見提出用紙の送付先",
+    "contact": "枚方市役所 教育機関 中央図書館\n電話: 050-7105-8121 ファクス: 072-851-0962"
+   }
+  },
   "https://www.city.hirakata.osaka.jp/0000054444.html": {
    "id": "afe1eda86a",
    "pref": "枚方市",
@@ -26315,6 +27629,26 @@
    "deadline": null,
    "checked": "2026-12-04",
    "first_seen": "2026-12-01"
+  },
+  "https://www.city.hirakata.osaka.jp/0000032072.html#1a8cd30c75": {
+   "id": "d623a392ca",
+   "pref": "枚方市",
+   "title": "「枚方市住宅・建築物耐震改修促進計画(第3期)(案)」について",
+   "url": "https://www.city.hirakata.osaka.jp/0000032072.html",
+   "start": "2026-12-04",
+   "deadline": "2026-12-23",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-01"
+  },
+  "https://www.city.hirakata.osaka.jp/www.city.hirakata.osaka.jp/0000054407.html#af7c0ac8d5": {
+   "id": "e07aeecdad",
+   "pref": "枚方市",
+   "title": "「枚方市都市計画マスタープラン・立地適正化計画(改定案)」について(別ウインドウで開く)",
+   "url": "https://www.city.hirakata.osaka.jp/www.city.hirakata.osaka.jp/0000054407.html",
+   "start": "2026-12-04",
+   "deadline": "2026-12-23",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
   },
   "https://www.city.hirakata.osaka.jp/0000032072.html#8ce2c529f0": {
    "id": "55c48e8459",
@@ -26359,6 +27693,30 @@
     "files": [],
     "howto": "",
     "contact": "「枚方市自転車活用推進計画(素案)」について\n令和8年12月1日~\n令和8年12月20日\n土木政策課\n050-7102-6506(直通)\n「枚方市自動車駐車場経営戦略(改訂原案)」について\n令和8年12月1日~\n令和8年12月20日"
+   }
+  },
+  "https://www.city.yao.osaka.jp/shisei/kouchou/1010466/1017604/1025891.html": {
+   "id": "8d05031ef1",
+   "pref": "八尾市",
+   "title": "【12月21日開始】第10期八尾市高齢者保健福祉計画及び介護保険事業計画(素案) に対する市民意見提出制度(パブリックコメント)の実施について",
+   "url": "https://www.city.yao.osaka.jp/shisei/kouchou/1010466/1017604/1025891.html",
+   "start": "2026-12-21",
+   "deadline": "2027-01-20",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "意見提出用紙",
+      "url": "https://www.city.yao.osaka.jp/_res/projects/default_project/_page_/001/025/891/ikenteisyutsu.docx"
+     },
+     {
+      "name": "市民意見提出制度実施要領",
+      "url": "https://www.city.yao.osaka.jp/_res/projects/default_project/_page_/001/025/891/ikenbosyuyoryo.pdf"
+     }
+    ],
+    "howto": "所定の意見提出用紙又は任意の用紙に、\n(1)タイトル「第10期八尾市高齢者保健福祉計画及び介護保険事業計画(素案)についての市民意見」\n(2)意見・提言\n(3)連絡先(氏名又は団体名、電話番号、ファクス番号、メールアドレス)※任意記入\nをご記入の上、ご提出ください。\n※提出された連絡先等の個人情報は、「個人情報保護法」に基づき適切に取り扱います。\n※意見の該当箇所や内容が不明確な場合に、確認のため連絡をさせていただく場合がありますが、それ以外の目的には使用しません。\n※所定の意見提出用紙を活用する場合は、タイトルの記入は不要です。\n意見提出用紙 (Word 31.2KB)",
+    "contact": "健康福祉部 高齢介護課\n〒581-0003大阪府八尾市本町1-1-1\n電話番号:072-924-9360 ファクス番号:072-924-1005\nお問い合わせは専用フォームをご利用ください。"
    }
   },
   "https://www.city.yao.osaka.jp/shisei/kouchou/1010466/1017604/1026052.html": {
@@ -27113,40 +28471,36 @@
    "checked": "2026-12-04",
    "first_seen": "2026-12-04"
   },
-  "https://www.city.matsue.lg.jp/gyoseijoho/koho_kocho/public_comment/public_comment_boshu/26602.html": {
-   "id": "063b76a46d",
+  "https://www.city.matsue.lg.jp/gyoseijoho/koho_kocho/public_comment/public_comment_boshu/26896.html": {
+   "id": "d56911a92b",
    "pref": "松江市",
-   "title": "「第12次松江市交通安全計画」(案)に対するパブリックコメントの実施について",
-   "url": "https://www.city.matsue.lg.jp/gyoseijoho/koho_kocho/public_comment/public_comment_boshu/26602.html",
-   "start": "2026-10-02",
-   "deadline": "2026-11-02",
-   "checked": "2026-11-05",
-   "first_seen": "2026-11-05",
+   "title": "松江市高齢者福祉計画・第10期介護保険事業計画(案)に対するパブリックコメントの実施について",
+   "url": "https://www.city.matsue.lg.jp/gyoseijoho/koho_kocho/public_comment/public_comment_boshu/26896.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
    "detail": {
     "files": [
      {
       "name": "意見募集実施要項",
-      "url": "https://www.city.matsue.lg.jp/material/files/group/7/12-koutuuannzenn_youkou.pdf"
+      "url": "https://www.city.matsue.lg.jp/material/files/group/46/pabukome_youkou.pdf"
      },
      {
-      "name": "「第12次松江市交通安全計画」（案）の概要",
-      "url": "https://www.city.matsue.lg.jp/material/files/group/7/12-koutuuannzenn_keikakugaiyou.pdf"
+      "name": "「松江市高齢者福祉計画・第10期介護保険事業計画」（案）の概要版",
+      "url": "https://www.city.matsue.lg.jp/material/files/group/46/pabukome_gaiyou2.pdf"
      },
      {
-      "name": "「第12次松江市交通安全計画」（案）計画本文（1/2）",
-      "url": "https://www.city.matsue.lg.jp/material/files/group/7/12-koutuuannzenn_keikakuhonbun_01.pdf"
+      "name": "「松江市高齢者福祉計画・第10期介護保険事業計画」（案）の全体版",
+      "url": "https://www.city.matsue.lg.jp/material/files/group/46/pabukome_zentaiban.pdf"
      },
      {
-      "name": "「第12次松江市交通安全計画」（案）計画本文（2/2）",
-      "url": "https://www.city.matsue.lg.jp/material/files/group/7/12-koutuuannzenn_keikakuhonbun_02.pdf"
+      "name": "パブリックコメント提出用紙",
+      "url": "https://www.city.matsue.lg.jp/material/files/group/46/pabukome_word.docx"
      },
      {
-      "name": "意見提出書",
-      "url": "https://www.city.matsue.lg.jp/material/files/group/7/12-koutuuannzenn_ikensyo.docx"
-     },
-     {
-      "name": "意見提出書",
-      "url": "https://www.city.matsue.lg.jp/material/files/group/7/12-koutuuannzenn_ikensyo.pdf"
+      "name": "パブリックコメント提出用紙",
+      "url": "https://www.city.matsue.lg.jp/material/files/group/46/pabukome_pdf.pdf"
      }
     ],
     "howto": "",
@@ -27195,6 +28549,46 @@
      {
       "name": "松江市地域防災計画（案）に対する意見提出書",
       "url": "https://www.city.matsue.lg.jp/material/files/group/19/tiikibousaikeikakuikennsyo.pdf"
+     }
+    ],
+    "howto": "",
+    "contact": ""
+   }
+  },
+  "https://www.city.matsue.lg.jp/gyoseijoho/koho_kocho/public_comment/public_comment_boshu/26602.html": {
+   "id": "063b76a46d",
+   "pref": "松江市",
+   "title": "「第12次松江市交通安全計画」(案)に対するパブリックコメントの実施について",
+   "url": "https://www.city.matsue.lg.jp/gyoseijoho/koho_kocho/public_comment/public_comment_boshu/26602.html",
+   "start": "2026-10-02",
+   "deadline": "2026-11-02",
+   "checked": "2026-11-05",
+   "first_seen": "2026-11-05",
+   "detail": {
+    "files": [
+     {
+      "name": "意見募集実施要項",
+      "url": "https://www.city.matsue.lg.jp/material/files/group/7/12-koutuuannzenn_youkou.pdf"
+     },
+     {
+      "name": "「第12次松江市交通安全計画」（案）の概要",
+      "url": "https://www.city.matsue.lg.jp/material/files/group/7/12-koutuuannzenn_keikakugaiyou.pdf"
+     },
+     {
+      "name": "「第12次松江市交通安全計画」（案）計画本文（1/2）",
+      "url": "https://www.city.matsue.lg.jp/material/files/group/7/12-koutuuannzenn_keikakuhonbun_01.pdf"
+     },
+     {
+      "name": "「第12次松江市交通安全計画」（案）計画本文（2/2）",
+      "url": "https://www.city.matsue.lg.jp/material/files/group/7/12-koutuuannzenn_keikakuhonbun_02.pdf"
+     },
+     {
+      "name": "意見提出書",
+      "url": "https://www.city.matsue.lg.jp/material/files/group/7/12-koutuuannzenn_ikensyo.docx"
+     },
+     {
+      "name": "意見提出書",
+      "url": "https://www.city.matsue.lg.jp/material/files/group/7/12-koutuuannzenn_ikensyo.pdf"
      }
     ],
     "howto": "",
@@ -28858,15 +30252,29 @@
    "checked": "2026-12-04",
    "first_seen": "2026-11-01"
   },
-  "https://www.city.kagoshima.lg.jp/kikakuzaisei/kikaku/seisaku-k/dairokujisougoukeikakukoukikihonnkeikakupabukome.html": {
-   "id": "389dcd2f82",
+  "https://www.city.kagoshima.lg.jp/kikakuzaisei/kikaku/seisaku-k/dairokujisougoukeikakukoukikihonnkeikakupabukome-kekka.html": {
+   "id": "8b567301a1",
    "pref": "鹿児島市",
    "title": "第六次鹿児島市総合計画",
-   "url": "https://www.city.kagoshima.lg.jp/kikakuzaisei/kikaku/seisaku-k/dairokujisougoukeikakukoukikihonnkeikakupabukome.html",
-   "start": null,
-   "deadline": null,
+   "url": "https://www.city.kagoshima.lg.jp/kikakuzaisei/kikaku/seisaku-k/dairokujisougoukeikakukoukikihonnkeikakupabukome-kekka.html",
+   "start": "2026-08-01",
+   "deadline": "2026-09-11",
    "checked": "2026-12-04",
-   "first_seen": "2026-11-01"
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "第六次鹿児島市総合計画後期基本計画（素案）に関する意見及び対応状況一覧",
+      "url": "https://www.city.kagoshima.lg.jp/kikakuzaisei/kikaku/seisaku-k/documents/koukikihonnkeikaku-ikentaiou.pdf"
+     },
+     {
+      "name": "第六次鹿児島市総合計画後期基本計画（案）",
+      "url": "https://www.city.kagoshima.lg.jp/kikakuzaisei/kikaku/seisaku-k/documents/koukikihonnkeikaku-an.pdf"
+     }
+    ],
+    "howto": "",
+    "contact": "企画財政局企画部政策企画課\n〒892-8677 鹿児島市山下町11-1\n電話番号:099-216-1106\nファクス:099-216-1108\n2:ふつう"
+   }
   },
   "https://www.city.kagoshima.lg.jp/recycle/r8ippaikeikaku.html": {
    "id": "cc7bc78b40",
@@ -30470,6 +31878,54 @@
    "checked": "2026-12-04",
    "first_seen": "2026-11-16"
   },
+  "https://www.city.koto.lg.jp/470200/publiccomment_mudenntyuuka.html": {
+   "id": "1f5f301d68",
+   "pref": "江東区",
+   "title": "「江東区無電柱化推進計画(改定素案)」に関するパブリックコメント(意見募集)",
+   "url": "https://www.city.koto.lg.jp/470200/publiccomment_mudenntyuuka.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "表紙、目次（PDF：322KB）（別ウィンドウで開きます）",
+      "url": "https://www.city.koto.lg.jp/470200/documents/20261201210501.pdf"
+     },
+     {
+      "name": "第1章 計画改定の背景と概要（PDF：8,399KB）（別ウィンドウで開きます）",
+      "url": "https://www.city.koto.lg.jp/470200/documents/20261201210531.pdf"
+     },
+     {
+      "name": "第2章 本区の無電柱化状況と整備における課題（PDF：4,936KB）（別ウィンドウで開きます）",
+      "url": "https://www.city.koto.lg.jp/470200/documents/20261201210558.pdf"
+     },
+     {
+      "name": "第3章 無電柱化の方針及び整備（PDF：9,332KB）（別ウィンドウで開きます）",
+      "url": "https://www.city.koto.lg.jp/470200/documents/20261202184922.pdf"
+     },
+     {
+      "name": "第4章 無電柱化の手法（PDF：6,396KB）（別ウィンドウで開きます）",
+      "url": "https://www.city.koto.lg.jp/470200/documents/20261201210741.pdf"
+     },
+     {
+      "name": "第5章 無電柱化推進のための施策（PDF：8,888KB）（別ウィンドウで開きます）",
+      "url": "https://www.city.koto.lg.jp/470200/documents/20261201210801.pdf"
+     },
+     {
+      "name": "第6章 無電柱化推進計画の実現に向けて（PDF：4,635KB）（別ウィンドウで開きます）",
+      "url": "https://www.city.koto.lg.jp/470200/documents/20261201210825.pdf"
+     },
+     {
+      "name": "江東区無電柱化推進計画（改定素案）【概要版】（PDF：9,864KB）（別ウィンドウで開きます）",
+      "url": "https://www.city.koto.lg.jp/470200/documents/20261203172231.pdf"
+     }
+    ],
+    "howto": "下記の(1)~(5)((4)は該当者のみ)をご記入の上、意見募集フォーム、道路課窓口【区役所隣防災センター3階5番】、メール、Fax、郵送にてご提出ください。\n(1)氏名\n(2)住所\n(3)年齢\n(4)勤務先名・学校名・所在地(区外在住で区内在勤・在学の方)\n(5)ご意見",
+    "contact": "土木部 道路課 計画担当 窓口:防災センター3階5番\n郵便番号135-8383 東京都江東区東陽4丁目11番28号\n電話番号:03-3647-9346\nFax:03-3647-2126\n2:ふつう"
+   }
+  },
   "https://www.city.koto.lg.jp/381104/ippaipabukome.html": {
    "id": "75210b7285",
    "pref": "江東区",
@@ -30719,6 +32175,21 @@
     "files": [],
     "howto": "以下の方法のいずれかでご提出ください。",
     "contact": "障害福祉課\n電話 03-5744-1700\nFAX 03-5744-1592"
+   }
+  },
+  "https://www.city.ota.tokyo.jp/kuseijoho/publiccomment/publiccomment_bosyu/taishinkaisyukeikaku.html": {
+   "id": "b3f825f5f6",
+   "pref": "大田区",
+   "title": "大田区耐震改修促進計画(改定素案)に関する区民意見公募手続(パブリックコメント)の実施について",
+   "url": "https://www.city.ota.tokyo.jp/kuseijoho/publiccomment/publiccomment_bosyu/taishinkaisyukeikaku.html",
+   "start": "2026-12-22",
+   "deadline": "2027-01-12",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [],
+    "howto": "",
+    "contact": "防災まちづくり課\n電話:03-5744-1349\nFAX :03-5744-1526"
    }
   },
   "https://www.city.setagaya.lg.jp/01045/32958.html#c51bfa019e": {
@@ -34478,16 +35949,6 @@
    "checked": "2026-12-03",
    "first_seen": "2026-11-08"
   },
-  "https://www.city.chofu.lg.jp/100010/sisetu/arikata/p054388.html#874c0aef25": {
-   "id": "9471f1c2cb",
-   "pref": "調布市",
-   "title": "「調布市立小・中学校プールのあり方に係る基本的な考え方(素案)」への御意見をお寄せください",
-   "url": "https://www.city.chofu.lg.jp/100010/sisetu/arikata/p054388.html",
-   "start": "2026-11-04",
-   "deadline": "2026-12-04",
-   "checked": "2026-12-04",
-   "first_seen": "2026-11-27"
-  },
   "https://www.city.chofu.lg.jp//100010/p054391.html#0457aa4bbd": {
    "id": "f277835e96",
    "pref": "調布市",
@@ -34527,6 +35988,26 @@
    "deadline": "2026-12-28",
    "checked": "2026-12-04",
    "first_seen": "2026-11-27"
+  },
+  "https://www.city.chofu.lg.jp/010010/p000477.html#a4c40a0819": {
+   "id": "27ed66180a",
+   "pref": "調布市",
+   "title": "「調布市基本計画2030(素案)」へのご意見をお寄せください",
+   "url": "https://www.city.chofu.lg.jp/010010/p000477.html",
+   "start": "2026-12-05",
+   "deadline": "2027-01-05",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.chofu.lg.jp/010010/p000479.html#4d023487fb": {
+   "id": "fbbea139b9",
+   "pref": "調布市",
+   "title": "「調布市教育大綱(第4期)(素案)」へのご意見をお寄せください",
+   "url": "https://www.city.chofu.lg.jp/010010/p000479.html",
+   "start": "2026-12-05",
+   "deadline": "2027-01-05",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
   },
   "https://www.city.chofu.lg.jp/060070/p037421.html#5b4a6dc6bc": {
    "id": "7435929506",
@@ -34677,6 +36158,16 @@
     "howto": "表題に「第5次調布市こども読書活動推進計画(素案)への意見」と明記し、住所、氏名、ご意見を明記したうえで、直接(休館日を除く平日のみ)または郵送・ファクス・Eメールにて期間内に意見の提出先に提出してください。\n様式は自由です。\n意見提出用紙(ワード:33KB)\n意見提出用紙(PDF:60KB)\nまた、意見提出用専用フォーム(外部リンク)からも提出できます。\n(注)住民以外の方は、追加で記載が必要な事項がある場合がありますので、「パブリック・コメント手続の概要」をご覧ください。",
     "contact": "調布市教育委員会教育部中央図書館\n電話番号:042-441-6181\nファクス番号:042-441-6183\n広告\nバナー広告について\n同じ分類から探す\n子ども読書活動推進計画\n「第5次調布市こども読書活動推進計画(素案)」へのご意見をお寄せください"
    }
+  },
+  "https://www.city.chofu.lg.jp/100010/sisetu/arikata/p054388.html#874c0aef25": {
+   "id": "9471f1c2cb",
+   "pref": "調布市",
+   "title": "「調布市立小・中学校プールのあり方に係る基本的な考え方(素案)」への御意見をお寄せください",
+   "url": "https://www.city.chofu.lg.jp/100010/sisetu/arikata/p054388.html",
+   "start": "2026-11-04",
+   "deadline": "2026-12-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-11-27"
   },
   "https://www.city.chofu.lg.jp/010040/p078152.html": {
    "id": "22a3fa32bd",
@@ -34930,11 +36421,11 @@
    "checked": "2026-12-04",
    "first_seen": "2026-11-16"
   },
-  "https://www.city.nishitokyo.lg.jp/faq/about/shisei/keiji_ban.html": {
-   "id": "ed7068448f",
+  "https://www.city.nishitokyo.lg.jp/faq/about/shisei/yobo_iken.html": {
+   "id": "2bd1438acf",
    "pref": "西東京市",
-   "title": "「広報掲示板」について",
-   "url": "https://www.city.nishitokyo.lg.jp/faq/about/shisei/keiji_ban.html",
+   "title": "市への意見・要望について",
+   "url": "https://www.city.nishitokyo.lg.jp/faq/about/shisei/yobo_iken.html",
    "start": null,
    "deadline": null,
    "checked": "2026-12-04",
@@ -35060,6 +36551,26 @@
    "checked": "2026-12-04",
    "first_seen": "2026-11-16"
   },
+  "https://www.city.hiratsuka.kanagawa.jp/bosai/page05_00073.html#01da4c07be": {
+   "id": "3cc58823bb",
+   "pref": "平塚市",
+   "title": "平塚市地域防災計画(改訂素案)",
+   "url": "https://www.city.hiratsuka.kanagawa.jp/bosai/page05_00073.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.hiratsuka.kanagawa.jp/fukushi/page-c_01122.html#594ec21ed0": {
+   "id": "6bba4c956c",
+   "pref": "平塚市",
+   "title": "平塚市高齢者福祉計画・第10期介護保険事業計画・認知症施策推進計画(素案)",
+   "url": "https://www.city.hiratsuka.kanagawa.jp/fukushi/page-c_01122.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
   "https://www.city.hiratsuka.kanagawa.jp/koho/page-c_00381.html": {
    "id": "59dbdd7dfe",
    "pref": "平塚市",
@@ -35069,6 +36580,98 @@
    "deadline": null,
    "checked": "2026-12-03",
    "first_seen": "2026-11-08"
+  },
+  "https://www.city.hiratsuka.kanagawa.jp/bosai/page05_00073.html": {
+   "id": "1c07b73509",
+   "pref": "平塚市",
+   "title": "平塚市地域防災計画(改訂素案)",
+   "url": "https://www.city.hiratsuka.kanagawa.jp/bosai/page05_00073.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "平塚市地域防災計画－地震災害対策計画－（改訂素案）",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200212363.pdf"
+     },
+     {
+      "name": "平塚市地域防災計画－風水害等対策計画－（改訂素案）",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200212397.pdf"
+     },
+     {
+      "name": "【資料】平塚市地域防災計画の改訂について",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200212399.pdf"
+     },
+     {
+      "name": "Word形式",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200212408.docx"
+     },
+     {
+      "name": "PDF形式",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200212407.pdf"
+     }
+    ],
+    "howto": "氏名、住所、連絡先を明記の上、次のいずれかの方法で災害対策課までお寄せください。\n書面での書式は問いませんが、よろしければ「意見カード」(Word形式68KB、PDF形式339KB)を\nご利用ください。\n電子申請システム\n電子申請システム(e-kanagawa)の投稿フォームに直接入力\n電子申請システム(利用者登録は不要です)\n電子メール\nsaigai@city.hiratsuka.kanagawa.jp\n直接持参\n平塚市役所本館3階 災害対策課(平日8時30分~17時)\n郵送\n〒254-8686 平塚市浅間町9-1 平塚市役所災害対策課宛",
+    "contact": ""
+   }
+  },
+  "https://www.city.hiratsuka.kanagawa.jp/fukushi/page-c_01122.html": {
+   "id": "d3d7880bd1",
+   "pref": "平塚市",
+   "title": "平塚市高齢者福祉計画・第10期介護保険事業計画・認知症施策推進計画(素案)",
+   "url": "https://www.city.hiratsuka.kanagawa.jp/fukushi/page-c_01122.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "表紙・目次",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200211646.pdf"
+     },
+     {
+      "name": "第1章 計画について",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200211647.pdf"
+     },
+     {
+      "name": "第2章 高齢者をとりまく状況",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200211648.pdf"
+     },
+     {
+      "name": "第3章 基本理念と基本目標",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200211649.pdf"
+     },
+     {
+      "name": "第4章 施策の展開",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200211650.pdf"
+     },
+     {
+      "name": "第5章 計画期間における介護サービス量等の見込み",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200211651.pdf"
+     },
+     {
+      "name": "資料",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200211652.pdf"
+     },
+     {
+      "name": "素案（概要版）",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200211653.pdf"
+     },
+     {
+      "name": "Word：19KB",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200211656.docx"
+     },
+     {
+      "name": "PDF：249KB",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/common/200211657.pdf"
+     }
+    ],
+    "howto": "住所、氏名(団体の場合、団体名、代表者名および担当者名)、連絡先を明記の上、次のいずれかの方法で地域包括ケア推進課までお寄せください。いずれの方法の場合も「平塚市高齢者福祉計画・第10期介護保険事業計画・認知症施策推進計画(素案)への意見」と明記し、本文に必要事項をご記載ください。書面での書式は問いませんが、よろしければ「意見カード」(Word:19KB、PDF:249KB)をご利用ください。\n電子申請システム\n電子申請システム(e-kanagawa)の投稿フォームに直接入力し、意見を提出することができます。\n電子申請システムでの意見提出はこちら\n(注釈)利用者登録は不要です。\n電子メール\nkeasui@city.hiratsuka.kanagawa.jp\n(注釈)メールタイトルに「平塚市高齢者福祉計画・第10期介護保険事業計画・認知症施策推進計画(素案)への意見」と明記してください。\n郵送\n〒254-8686 平塚市浅間町9番1号 平塚市役所 地域包括ケア推進課宛",
+    "contact": ""
+   }
   },
   "https://www.city.hiratsuka.kanagawa.jp/machizukuri/page56_00010.html": {
    "id": "71ea8ec170",
@@ -35275,6 +36878,17 @@
    "first_seen": "2026-11-26",
    "list": true
   },
+  "https://www.city.fujisawa.kanagawa.jp/shogaifu/jourei_pub.html": {
+   "id": "2a01ff5dda",
+   "pref": "藤沢市",
+   "title": "(仮称)藤沢市障がい児者とのコミュニケーションに関する条例(骨子案)",
+   "url": "https://www.city.fujisawa.kanagawa.jp/shogaifu/jourei_pub.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "list": true
+  },
   "https://www.city.fujisawa.kanagawa.jp/hukusi2/plan/keikaku-publiccomment.html": {
    "id": "3cb64903a6",
    "pref": "藤沢市",
@@ -35395,6 +37009,16 @@
     "contact": ""
    }
   },
+  "https://www.city.fujisawa.kanagawa.jp/kensetu/paburikkukomento2026-2.html": {
+   "id": "090e8d5f0d",
+   "pref": "藤沢市",
+   "title": "都市再生整備計画(村岡新駅周辺地区)事業等の事後評価シート(原案)",
+   "url": "https://www.city.fujisawa.kanagawa.jp/kensetu/paburikkukomento2026-2.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
   "https://www.city.fujisawa.kanagawa.jp/zeroc/public-comment/r8tikyuonadankataisakujikkoukeikaku_actionplan.html": {
    "id": "eaeb6d161e",
    "pref": "藤沢市",
@@ -35508,6 +37132,26 @@
    "deadline": null,
    "checked": "2026-12-03",
    "first_seen": "2026-11-26"
+  },
+  "https://www.city.fujisawa.kanagawa.jp/shogaifu/buppanpr.html": {
+   "id": "9541c38de3",
+   "pref": "藤沢市",
+   "title": "障がい者施設による物販について",
+   "url": "https://www.city.fujisawa.kanagawa.jp/shogaifu/buppanpr.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.city.fujisawa.kanagawa.jp/shogaifu/kenko/fukushi/shogai/shakaisanka/h26taxi.html": {
+   "id": "7fd5b1ac49",
+   "pref": "藤沢市",
+   "title": "令和8年度福祉タクシー利用券について",
+   "url": "https://www.city.fujisawa.kanagawa.jp/shogaifu/kenko/fukushi/shogai/shakaisanka/h26taxi.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
   },
   "https://www.city.chigasaki.kanagawa.jp/shisetsu.html": {
    "id": "7a5bb3f8a9",

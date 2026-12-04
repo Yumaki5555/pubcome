@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T06:22+09:00",
+ "updated": "2026-12-04T19:57+09:00",
  "status": {
   "北海道": {
    "url": "https://www.pref.hokkaido.lg.jp/public.html",
    "error": null,
-   "open": 10,
+   "open": 12,
    "checked": "2026-12-04"
   },
   "青森県": {
@@ -16,7 +16,7 @@
   "岩手県": {
    "url": "https://www.pref.iwate.jp/public_comment/index.html",
    "error": null,
-   "open": 26,
+   "open": 28,
    "checked": "2026-12-04"
   },
   "宮城県": {
@@ -40,7 +40,7 @@
   "福島県": {
    "url": "https://www.pref.fukushima.lg.jp/sec/01010e/koucho1-004.html",
    "error": null,
-   "open": 2,
+   "open": 4,
    "checked": "2026-12-04"
   },
   "茨城県": {
@@ -64,7 +64,7 @@
   "埼玉県": {
    "url": "https://www.pref.saitama.lg.jp/a0301/kenminc/bosyuu.html",
    "error": null,
-   "open": 8,
+   "open": 12,
    "checked": "2026-12-04"
   },
   "千葉県": {
@@ -94,7 +94,7 @@
   "富山県": {
    "url": "https://www.pref.toyama.jp/kensei/kenseisanka/kenseisanka/publiccomment/index.html",
    "error": null,
-   "open": 0,
+   "open": 2,
    "checked": "2026-12-04"
   },
   "石川県": {
@@ -214,13 +214,13 @@
   "徳島県": {
    "url": "https://www.pref.tokushima.lg.jp/public_comment/",
    "error": null,
-   "open": 6,
+   "open": 9,
    "checked": "2026-12-04"
   },
   "香川県": {
    "url": "https://www.pref.kagawa.lg.jp/cgi-bin/page/list.php?tpl_type=2&page_type=9",
    "error": null,
-   "open": 6,
+   "open": 7,
    "checked": "2026-12-04"
   },
   "愛媛県": {
@@ -238,7 +238,7 @@
   "福岡県": {
    "url": "https://www.pref.fukuoka.lg.jp/life/8/72/259/",
    "error": null,
-   "open": 4,
+   "open": 5,
    "checked": "2026-12-04"
   },
   "佐賀県": {
@@ -280,7 +280,7 @@
   "沖縄県": {
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/index.html",
    "error": null,
-   "open": 10,
+   "open": 12,
    "checked": "2026-12-04"
   }
  },
@@ -1215,6 +1215,31 @@
    }
   },
   {
+   "id": "0315788c98",
+   "pref": "富山県",
+   "title": "富山県地域交通戦略改訂案に対する意見募集について",
+   "url": "https://www.pref.toyama.jp/8000/kendodukuri/koukyou/koukyoukoutsuu/senryakukaigi/kj00081205.html",
+   "start": "2026-12-04",
+   "deadline": "2026-12-17",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "富山県地域交通戦略改訂案（PDF：269KB）（別ウィンドウで開きます）",
+      "url": "https://www.pref.toyama.jp/documents/58653/kaiteian.pdf"
+     },
+     {
+      "name": "富山県地域交通戦略（改訂後の全文）（PDF：6,854KB）（別ウィンドウで開きます）",
+      "url": "https://www.pref.toyama.jp/documents/58653/zenbun.pdf"
+     }
+    ],
+    "howto": "郵送 〒930-8501(住所記載不要)\n富山県交通政策局地域交通・新幹線政策室\n交通戦略企画課交通計画担当 あて\nファクシミリ 076-444-9656\n県ホームページのパブリックコメント専用フォーム\nhttps://www.pref.toyama.jp/1021/pubcomme-form.html\n意見提出時の留意事項\n提出様式は任意ですが、住所、氏名、電話番号を必ず記載してください。また、法人の場合は所在地、法人名、電話番号を必ず記載してください(記載された個人情報は、当意見募集に係る利用目的以外の目的には使用いたしません。)。別添の「ご意見の提出様式」をご活用ください。\n電話でのご意見の受付はできませんので、あらかじめご了承ください。\n意見の取り扱い\n皆様からいただいたご意見につきましては、交通戦略企画課でとりまとめ、戦略を改訂するうえでの参考とさせていただきます。\nご意見の概要及びこれらに関する考え方につきましては、後日、ホームページ等で公表いたします。",
+    "contact": "所属課室:交通政策局地域交通・新幹線政策室交通戦略企画課交通計画担当\n〒930-8501 富山市新総曲輪1-7 県庁本館3階\n電話番号:076-444-3124\nファックス番号:076-444-9656"
+   },
+   "tags": []
+  },
+  {
    "id": "b5ef9275cc",
    "pref": "岡山県",
    "title": "第9次岡山県保健医療計画中間見直し(素案)",
@@ -1859,6 +1884,35 @@
     "howto": "(1)意見書様式(Wordファイル)に、住所、氏名(団体・グループの場合は団体・グループ名)及び連絡先を記入してください。",
     "contact": "沖縄県 環境部 自然保護課\n〒900-8570 沖縄県那覇市泉崎1-2-2 行政棟4階(北側)\n電話:098-866-2243 ファクス:098-866-2855\nお問い合わせは専用フォームをご利用ください。"
    }
+  },
+  {
+   "id": "535659ba1a",
+   "pref": "福岡県",
+   "title": "「福岡県地球温暖化対策実行計画(第3次・案)」への県民意見を募集!~脱炭素社会の実現に向けた新たなロードマップ~",
+   "url": "https://www.pref.fukuoka.lg.jp/contents/ondanka3plan-pub.html",
+   "start": "2026-12-04",
+   "deadline": "2026-12-18",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "福岡県地球温暖化対策実行計画（第３次・案） [PDFファイル／7.78MB]",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/304794.pdf"
+     },
+     {
+      "name": "【参考資料】福岡県地球温暖化対策実行計画（第３次）専門委員会案の概要 [PDFファイル／935KB]",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/304481.pdf"
+     },
+     {
+      "name": "意見書様式 [Wordファイル／21KB]",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/304483.docx"
+     }
+    ],
+    "howto": "「意見提出様式」に必要事項を記入の上、募集期間終了までに、書面の持参、郵送、電子メール又はファクシミリにより提出してください。\n意見書様式 [Wordファイル/21KB]",
+    "contact": ""
+   },
+   "tags": []
   },
   {
    "id": "eea6789c2f",
@@ -3623,6 +3677,205 @@
    "tags": []
   },
   {
+   "id": "124937cd3f",
+   "pref": "北海道",
+   "title": "第14次北海道鳥獣保護管理事業計画の道民意見提出手続",
+   "url": "https://www.pref.hokkaido.lg.jp/ks/skn/275647.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "道民意見提出手続の意見募集要領",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/7/0/0/9/_/03_%E6%84%8F%E8%A6%8B%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%98(%E7%AC%AC14%E6%AC%A1%E5%8C%97%E6%B5%B7%E9%81%93%E9%B3%A5%E7%8D%A3%E4%BF%9D%E8%AD%B7%E7%AE%A1%E7%90%86%E4%BA%8B%E6%A5%AD%E8%A8%88%E7%94%BB)%E4%BF%AE.pdf"
+     },
+     {
+      "name": "第14次北海道鳥獣保護管理事業計画（素案）の概要",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/7/0/1/0/_/06-1_%E9%B3%A5%E7%8D%A3%E4%BF%9D%E8%AD%B7%E7%AE%A1%E7%90%86%E4%BA%8B%E6%A5%AD%E8%A8%88%E7%94%BB%E6%A6%82%E8%A6%81_%E3%83%91%E3%83%96%E3%82%B3%E3%83%A1%E7%94%A8.pdf"
+     },
+     {
+      "name": "第14次北海道鳥獣保護管理事業計画（素案）",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/7/1/7/0/_/06-2_%E7%AC%AC14%E6%AC%A1%E5%8C%97%E6%B5%B7%E9%81%93%E9%B3%A5%E7%8D%A3%E4%BF%9D%E8%AD%B7%E7%AE%A1%E7%90%86%E4%BA%8B%E6%A5%AD%E8%A8%88%E7%94%BB(%E7%B4%A0%E6%A1%88)%E3%83%91%E3%83%96%E3%82%B3%E3%83%A1%E7%94%A8.pdf"
+     },
+     {
+      "name": "第14次北海道鳥獣保護管理事業計画（素案）の概要（やさしい版）",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/7/6/6/4/_/03_%E5%8C%97%E6%B5%B7%E9%81%93%E9%B3%A5%E7%8D%A3%E4%BF%9D%E8%AD%B7%E7%AE%A1%E7%90%86%E4%BA%8B%E6%A5%AD%E8%A8%88%E7%94%BB%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E7%89%88_%E3%83%91%E3%83%96%E3%82%B3%E3%83%A1%E7%94%A8.pdf"
+     },
+     {
+      "name": "第13次北海道鳥獣保護管理事業計画",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/5/6/9/4/0/9/7/_/%E7%AC%AC13%E6%AC%A1%E8%A8%88%E7%94%BB(%E7%AD%96%E5%AE%9A%E7%89%88).pdf"
+     },
+     {
+      "name": "意見提出用紙（Word版） (DOCX 17.5KB)",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/7/0/1/3/_/04_%E6%84%8F%E8%A6%8B%E6%8F%90%E5%87%BA%E7%94%A8%E7%B4%99(%E7%AC%AC14%E6%AC%A1%E5%8C%97%E6%B5%B7%E9%81%93%E9%B3%A5%E7%8D%A3%E4%BF%9D%E8%AD%B7%E7%AE%A1%E7%90%86%E4%BA%8B%E6%A5%AD%E8%A8%88%E7%94%BB).docx"
+     },
+     {
+      "name": "意見提出用紙（PDF版）",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/7/0/1/5/_/04_%E6%84%8F%E8%A6%8B%E6%8F%90%E5%87%BA%E7%94%A8%E7%B4%99(%E7%AC%AC14%E6%AC%A1%E5%8C%97%E6%B5%B7%E9%81%93%E9%B3%A5%E7%8D%A3%E4%BF%9D%E8%AD%B7%E7%AE%A1%E7%90%86%E4%BA%8B%E6%A5%AD%E8%A8%88%E7%94%BB).pdf"
+     }
+    ],
+    "howto": "ご意見は、次のいずれかの方法で提出してください。\n・ 郵便 〒060-8588 札幌市中央区北3条西6丁目 北海道環境生活部自然環境局野生動物対策課(野生鳥獣係)\n・ ファクシミリ 011-232-6790(番号をお間違えのないようお願いいたします)\n・ 電子メール kansei.yasei@pref.hokkaido.lg.jp\n留意事項\n意見の提出に当っては、日本語でお願いします。\n意見の提出に当っては、住所・氏名(団体の名称)を必ず記載してください。なお、意見の要旨と併せて、意見を提出された方の住所(市町村名のみ)を公表することがあります。\n意見が長文の場合や大部の資料を添付する場合は、併せてその要旨を提出してください。\n電子メールによる意見の提出は、ファイル形式をテキスト形式とし、添付ファイルによる提出は御遠慮願います。\n意見受付後、約3日(土曜日・日曜日、休日を除く)以内に受け付けた旨を御連絡いたしますので、連絡がない場合は、電話・ファクシミリ・電子メール等でお問い合わせ願います。なお、連絡は、電子メールの送信・電話・ファクシミリ・郵送等により行います。",
+    "contact": "環境生活部自然環境局野生動物対策課野生鳥獣係\n〒060-8588札幌市中央区北3条西6丁目\n電話:\n011-204-5205\nFax:\n011-232-6790\nお問い合わせフォーム\n2026年12月4日"
+   },
+   "tags": []
+  },
+  {
+   "id": "f94d81aa16",
+   "pref": "北海道",
+   "title": "北海道アザラシ管理計画(第4期)の道民意見提出手続",
+   "url": "https://www.pref.hokkaido.lg.jp/ks/skn/yasei/azarashi/275880.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "道民意見提出手続の意見募集要領",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/7/4/8/5/_/01_%E6%84%8F%E8%A6%8B%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%98(%E5%8C%97%E6%B5%B7%E9%81%93%E3%82%A2%E3%82%B6%E3%83%A9%E3%82%B7%E7%AE%A1%E7%90%86%E8%A8%88%E7%94%BB(%E7%AC%AC4%E6%9C%9F)%E7%B4%A0%E6%A1%88.pdf"
+     },
+     {
+      "name": "北海道アザラシ管理計画（第４期）（概要版）（素案）",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/5/2/0/3/_/04_%E7%B4%A0%E6%A1%88(%E6%A6%82%E8%A6%81).pdf"
+     },
+     {
+      "name": "北海道アザラシ管理計画（第４期）（素案）",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/7/4/8/7/_/04_%E3%82%A2%E3%82%B6%E3%83%A9%E3%82%B7%E7%AE%A1%E7%90%86%E8%A8%88%E7%94%BB%E7%AC%AC4%E6%9C%9F%20(%E7%B4%A0%E6%A1%88).pdf"
+     },
+     {
+      "name": "参考資料（素案）",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/9/7/8/0/_/05_%E5%8F%82%E8%80%83%E8%B3%87%E6%96%99(%E7%B4%A0%E6%A1%88).pdf"
+     },
+     {
+      "name": "北海道アザラシ管理計画(第4期)素案の概要やさしい版",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/7/4/8/8/_/%E5%8C%97%E6%B5%B7%E9%81%93%E3%82%A2%E3%82%B6%E3%83%A9%E3%82%B7%E7%AE%A1%E7%90%86%E8%A8%88%E7%94%BB(%E7%AC%AC4%E6%9C%9F)%E7%B4%A0%E6%A1%88%E3%81%AE%E6%A6%82%E8%A6%81%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E7%89%88.pdf"
+     },
+     {
+      "name": "意見提出用紙（Word版） (DOCX 17.5KB)",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/5/2/2/7/_/02_%E6%84%8F%E8%A6%8B%E6%8F%90%E5%87%BA%E7%94%A8%E7%B4%99(%E5%8C%97%E6%B5%B7%E9%81%93%E3%82%A2%E3%82%B6%E3%83%A9%E3%82%B7%E7%AE%A1%E7%90%86%E8%A8%88%E7%94%BB(%E7%AC%AC4%E6%9C%9F)).docx"
+     }
+    ],
+    "howto": "(1) 郵便\n〒060-8588\n北海道札幌市中央区北3条⻄6丁目\n北海道環境生活部自然環境局野生動物対策課宛て\n※ 意見提出用紙をご活用願います。\n(2) FAX\n011-232-6790\n※意見提出用紙をご活用願います。\n(3) 電子メール\nkansei.yasei●pref.hokkaido.lg.jp\n迷惑メール対策のため、「@」を●に表記しています。メールを送信する際は半角@に置き換えてくだ\nさい。",
+    "contact": "環境生活部自然環境局\n〒060-8588札幌市中央区北3条西6丁目\n電話:\n011-204-5203\nFax:\n011-232-6790\nお問い合わせフォーム\n2026年12月4日"
+   },
+   "tags": []
+  },
+  {
+   "id": "dd3e6f4862",
+   "pref": "徳島県",
+   "title": "「第8次徳島県保健医療計画<中間見直し版>」(素案)について県民の皆さんのご意見を募集します。",
+   "url": "https://www.pref.tokushima.lg.jp/public_comment/7308704/7308705/7318016/",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "パブリックコメント募集要領（「第8次徳島県保健医療計画＜中間見直し版＞」（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095006.pdf"
+     },
+     {
+      "name": "機密性1｜意見提出用紙（「第8次徳島県保健医療計画＜中間見直し版＞」（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095426.docx"
+     },
+     {
+      "name": "機密性1｜意見提出用紙（「第8次徳島県保健医療計画＜中間見直し版＞」（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095427.pdf"
+     },
+     {
+      "name": "概要（「第8次徳島県保健医療計画＜中間見直し版＞」（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1094984.pdf"
+     },
+     {
+      "name": "「第8次徳島県保健医療計画＜中間見直し版＞」（素案）",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1094985.pdf"
+     }
+    ],
+    "howto": "ご意見を提出される方は、氏名及び住所を明記の上、次のいずれかの方法により、提出してください。\nホームページから投稿の場合はご意見提出フォームにより、その他の場合は別紙により提出してください。\n電話によるご意見の受付はいたしませんので、あらかじめご了承ください。\nお預かりした個人情報は、パブリックコメントへの投稿に対する内容確認または回答が必要な場合のご連絡にのみ利用させていただきます。",
+    "contact": "■内容について\n徳島県 保健福祉部 医療政策課 地域医療・医師確保担当\n電話:088-621-2738 FAX:088-621-2898\nメールアドレス:iryouseisakuka@pref.tokushima.lg.jp\n■提出方法について\n徳島県 生活環境部 県民ふれあい課 広聴担当\n電話:088-621-2095 FAX:088-621-2862\nメールアドレス:kenminfureaika@pref.tokushima.lg.jp"
+   },
+   "tags": []
+  },
+  {
+   "id": "b73f083253",
+   "pref": "徳島県",
+   "title": "「とくしま高齢者いきいきプラン(2027~2029)<第10期徳島県高齢者保健福祉計画・介護保険事業支援計画>(素案)」について県民の皆さんのご意見を募集します。",
+   "url": "https://www.pref.tokushima.lg.jp/public_comment/7308704/7308705/7318035/",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "パブリックコメント募集要領（とくしま高齢者いきいきプラン（2027～2029）＜第10期徳島県高齢者保健福祉計画・介護保険事業支援計画＞（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095604.pdf"
+     },
+     {
+      "name": "意見提出用紙（とくしま高齢者いきいきプラン（2027～2029）＜第10期徳島県高齢者保健福祉計画・介護保険事業支援計画＞（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095601.docx"
+     },
+     {
+      "name": "意見提出用紙（とくしま高齢者いきいきプラン（2027～2029）＜第10期徳島県高齢者保健福祉計画・介護保険事業支援計画＞（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095602.pdf"
+     },
+     {
+      "name": "概要（とくしま高齢者いきいきプラン（2027～2029）＜第10期徳島県高齢者保健福祉計画・介護保険事業支援計画＞（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095603.pdf"
+     },
+     {
+      "name": "とくしま高齢者いきいきプラン（2027～2029）＜第10期徳島県高齢者保健福祉計画・介護保険事業支援計画＞（素案）",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095705.pdf"
+     }
+    ],
+    "howto": "ご意見を提出される方は、氏名及び住所を明記の上、次のいずれかの方法により、提出してください。\nホームページから投稿の場合はご意見提出フォームにより、その他の場合は別紙により提出してください。\n電話によるご意見の受付はいたしませんので、あらかじめご了承ください。\nお預かりした個人情報は、パブリックコメントへの投稿に対する内容確認または回答が必要な場合のご連絡にのみ利用させていただきます。",
+    "contact": "■内容について\n徳島県 保健福祉部 長寿いきがい課 介護支援担当\n電話:088-621-2213 FAX:088-621-2840\nメールアドレス:choujuikigaika@pref.tokushima.lg.jp\n■提出方法について\n徳島県 生活環境部 県民ふれあい課 広聴担当\n電話:088-621-2095 FAX:088-621-2862\nメールアドレス:kenminfureaika@pref.tokushima.lg.jp"
+   },
+   "tags": [
+    "社会保障"
+   ]
+  },
+  {
+   "id": "4742136715",
+   "pref": "徳島県",
+   "title": "「徳島県障がい者施策基本計画<中間見直し版>」(素案)について県民の皆さんのご意見を募集します。",
+   "url": "https://www.pref.tokushima.lg.jp/public_comment/7308704/7308705/7318183/",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "パブリックコメント募集要領（徳島県障がい者施策基本計画＜中間見直し版＞（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095935.pdf"
+     },
+     {
+      "name": "意見提出用紙（徳島県障がい者施策基本計画＜中間見直し版＞（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095923.docx"
+     },
+     {
+      "name": "意見提出用紙（徳島県障がい者施策基本計画＜中間見直し版＞（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095925.pdf"
+     },
+     {
+      "name": "概要_徳島県障がい者施策基本計画＜中間見直し版＞（素案）",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095446.pdf"
+     },
+     {
+      "name": "徳島県障がい者施策基本計画＜中間見直し版＞（素案）",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095447.pdf"
+     }
+    ],
+    "howto": "ご意見を提出される方は、氏名及び住所を明記の上、次のいずれかの方法により、提出してください。\nホームページから投稿の場合はご意見提出フォームにより、その他の場合は別紙により提出してください。\n電話によるご意見の受付はいたしませんので、あらかじめご了承ください。\nお預かりした個人情報は、パブリックコメントへの投稿に対する内容確認または回答が必要な場合のご連絡にのみ利用させていただきます。",
+    "contact": "■内容について\n徳島県 保健福祉部 障がい福祉課 企画担当\n電話:088-621-2239 FAX:088-621-2241\nメールアドレス:syougaifukushika@pref.tokushima.lg.jp\n■提出方法について\n徳島県 生活環境部 県民ふれあい課 広聴担当\n電話:088-621-2095 FAX:088-621-2862\nメールアドレス:kenminfureaika@pref.tokushima.lg.jp"
+   },
+   "tags": []
+  },
+  {
    "id": "312640273c",
    "pref": "徳島県",
    "title": "「徳島県消費者基本計画」(素案)について県民の皆さんのご意見を募集します。",
@@ -3698,6 +3951,64 @@
     "howto": "ご意見については、郵送、電子メール、電子申請により受付けます。\n「意見等提出用紙」に必要事項を記入の上、送信(送付)ください。\nご意見の受付は、募集期間最終日の令和9年1月4日(月曜日)17時到着分までとさせていただきます。\n郵送の場合\n〒902-8501 沖縄県那覇市寄宮1-2-16\n沖縄県教育庁働き方改革推進課あて\n電子メールの場合\n件名「次期沖縄県公立学校における働き方改革推進計画(新プラン・素案)に対する意見について」とし、「意見等提出用紙」を添付の上、次のアドレスに送信ください。\n電子メール:aa318800@pref.okinawa.lg.jp\n電子申請の場合\n沖縄県電子申請システム(外部リンク)(外部リンク)\n意見を提出する際の留意点",
     "contact": "沖縄県 沖縄県教育庁 働き方改革推進課\n〒902-8501 沖縄県那覇市寄宮1丁目2番16号(旧県立図書館)\n電話:098-894-7883 ファクス:098-866-2724\nお問い合わせは専用フォームをご利用ください。"
    }
+  },
+  {
+   "id": "f583f372fd",
+   "pref": "沖縄県",
+   "title": "第5次沖縄県消費者基本計画(案)に対する県民意見の募集",
+   "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042083.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "意見提出様式",
+      "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/042/083/ikenteisyutuyoushi.docx"
+     },
+     {
+      "name": "第5次沖縄県消費者基本計画案（本文）",
+      "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/042/083/honbun.pdf"
+     },
+     {
+      "name": "第5次沖縄県消費者基本計画案（参考資料）",
+      "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/042/083/2sankousiryou.pdf"
+     }
+    ],
+    "howto": "1.提出方法\n電子メール、郵送又はファクスのいずれかの方法により、「沖縄県生活福祉部生活安全安心課」あてに提出してください。\nなお、電子メール又はファクスで提出する場合は、件名を「第5次沖縄県消費者基本計画(案)に対する意見」としてください。",
+    "contact": "沖縄県 生活福祉部 生活安全安心課\n〒900-8570 沖縄県那覇市泉崎1-2-2 行政棟3階(南側)\n電話:098-866-2187 ファクス:098-866-2789\nお問い合わせは専用フォームをご利用ください。"
+   }
+  },
+  {
+   "id": "99429d51a9",
+   "pref": "福島県",
+   "title": "第12次福島県職業能力開発計画(案)について",
+   "url": "https://www.pref.fukushima.lg.jp/sec/32021e/plan12.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "第12次福島県職業能力開発計画（案） [PDFファイル／2.79MB]",
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/773395.pdf"
+     },
+     {
+      "name": "県民意見提出書 [PDFファイル／42KB]",
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/773396.pdf"
+     },
+     {
+      "name": "県民意見提出書 [Excelファイル／28KB]",
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/773397.xls"
+     }
+    ],
+    "howto": "「県民意見提出書」、または下記「[県民意見提出書]の形式」により、次に掲げるいずれかの方法で提出して\nください。\n(1) 郵便\n(2) FAX\n(3) 電子メール(題名を「第12次福島県職業能力開発計画(案)に関する意見」としてください。)\n[県民意見提出書]の形式\n宛先:福島県商工労働部産業人材育成課\n件名:「第12次福島県職業能力開発計画(案)」に関する意見\n氏名(団体の場合は名称):\n住所(所在地):〒\n電話番号:\n御意見:〈該当箇所(ページ及び行)〉",
+    "contact": ""
+   },
+   "tags": []
   },
   {
    "id": "d6564eb566",
@@ -3925,6 +4236,72 @@
    "tags": []
   },
   {
+   "id": "ebf95a78b4",
+   "pref": "埼玉県",
+   "title": "第6次企業局経営計画(素案)",
+   "url": "https://www.pref.saitama.lg.jp/c1301/90a00-5kanen/dai6ji_kennkome.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-07",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "意見募集案内（PDF：166KB）（別ウィンドウで開きます）",
+      "url": "https://www.pref.saitama.lg.jp/documents/290158/1204-0107_dai6jikennkome_ikennbosyuu.pdf"
+     },
+     {
+      "name": "（参考）別紙意見提出様式（ワード：17KB）（別ウィンドウで開きます）",
+      "url": "https://www.pref.saitama.lg.jp/documents/290158/1204-0107_dai6jikennkome_youshiki.docx"
+     },
+     {
+      "name": "第6次企業局経営計画（素案）（PDF：13,316KB）（別ウィンドウで開きます）",
+      "url": "https://www.pref.saitama.lg.jp/documents/290158/dai6ji_soann.pdf"
+     }
+    ],
+    "howto": "(1)記載事項\nア 個人で御提出いただく場合\n住所、氏名、御意見(県外にお住いの場合は、通勤・通学先の市町村名を住所と併せて記載してください。)\nイ 法人、その他の団体で御提出いただく場合\n主たる事務所の所在地、名称、代表者の氏名、御意見\n(2)対象者\n県内に住所を有する個人、法人、団体及び県内への通勤・通学者",
+    "contact": "企業局 総務課 企画・人材開発担当\n郵便番号330-0063 埼玉県さいたま市浦和区高砂三丁目14番21号 職員会館2階\n電話:048-830-7016\nファックス:048-822-9609\nお問い合わせフォーム"
+   }
+  },
+  {
+   "id": "80864af33c",
+   "pref": "埼玉県",
+   "title": "魅力ある県立高校づくりの方針(令和7年3月策定版)第1期実施方策(案)",
+   "url": "https://www.pref.saitama.lg.jp/f2219/r7miryokuhoushin/dai1kijisshihousakuan.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "意見募集案内",
+      "url": "https://www.pref.saitama.lg.jp/documents/272752/ikenbosyu.pdf"
+     },
+     {
+      "name": "意見様式（ワード：37KB）",
+      "url": "https://www.pref.saitama.lg.jp/documents/272752/iken.docx"
+     },
+     {
+      "name": "意見様式",
+      "url": "https://www.pref.saitama.lg.jp/documents/272752/iken.pdf"
+     },
+     {
+      "name": "魅力ある県立高校づくりの方針（令和7年3月策定版）第1期実施方策（案）",
+      "url": "https://www.pref.saitama.lg.jp/documents/272752/zissihousaku.pdf"
+     },
+     {
+      "name": "「魅力ある県立高校づくりの方針（令和7年3月策定版）第1期実施方策（案）」策定に向けて",
+      "url": "https://www.pref.saitama.lg.jp/documents/272752/mukete.pdf"
+     }
+    ],
+    "howto": "(1)記載事項\nア 個人で御提出いただく場合\n住所(県外在住の場合は通勤・通学する市町村名も併せて記載)、氏名、御意見\nイ 法人その他の団体で御提出いただく場合\n主たる事務所の所在地、名称、代表者の氏名、御意見",
+    "contact": "教育局 魅力ある高校づくり課 再編整備担当\n郵便番号330-9301 埼玉県さいたま市浦和区高砂三丁目15番1号 第2庁舎4階\n電話:048-830-6902\nお問い合わせフォーム\n2:ふつう"
+   }
+  },
+  {
    "id": "8c685b3b40",
    "pref": "茨城県",
    "title": "「茨城県地域防災計画(原子力災害対策計画編)」の改定(案)等に関する意見募集",
@@ -4117,6 +4494,90 @@
   "c63123d68e": "a920ac5a70"
  },
  "pages": {
+  "https://www.pref.hokkaido.lg.jp/ks/skn/yasei/azarashi/275880.html": {
+   "id": "f94d81aa16",
+   "pref": "北海道",
+   "title": "北海道アザラシ管理計画(第4期)の道民意見提出手続",
+   "url": "https://www.pref.hokkaido.lg.jp/ks/skn/yasei/azarashi/275880.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "道民意見提出手続の意見募集要領",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/7/4/8/5/_/01_%E6%84%8F%E8%A6%8B%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%98(%E5%8C%97%E6%B5%B7%E9%81%93%E3%82%A2%E3%82%B6%E3%83%A9%E3%82%B7%E7%AE%A1%E7%90%86%E8%A8%88%E7%94%BB(%E7%AC%AC4%E6%9C%9F)%E7%B4%A0%E6%A1%88.pdf"
+     },
+     {
+      "name": "北海道アザラシ管理計画（第４期）（概要版）（素案）",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/5/2/0/3/_/04_%E7%B4%A0%E6%A1%88(%E6%A6%82%E8%A6%81).pdf"
+     },
+     {
+      "name": "北海道アザラシ管理計画（第４期）（素案）",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/7/4/8/7/_/04_%E3%82%A2%E3%82%B6%E3%83%A9%E3%82%B7%E7%AE%A1%E7%90%86%E8%A8%88%E7%94%BB%E7%AC%AC4%E6%9C%9F%20(%E7%B4%A0%E6%A1%88).pdf"
+     },
+     {
+      "name": "参考資料（素案）",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/9/7/8/0/_/05_%E5%8F%82%E8%80%83%E8%B3%87%E6%96%99(%E7%B4%A0%E6%A1%88).pdf"
+     },
+     {
+      "name": "北海道アザラシ管理計画(第4期)素案の概要やさしい版",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/7/4/8/8/_/%E5%8C%97%E6%B5%B7%E9%81%93%E3%82%A2%E3%82%B6%E3%83%A9%E3%82%B7%E7%AE%A1%E7%90%86%E8%A8%88%E7%94%BB(%E7%AC%AC4%E6%9C%9F)%E7%B4%A0%E6%A1%88%E3%81%AE%E6%A6%82%E8%A6%81%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E7%89%88.pdf"
+     },
+     {
+      "name": "意見提出用紙（Word版） (DOCX 17.5KB)",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/5/2/2/7/_/02_%E6%84%8F%E8%A6%8B%E6%8F%90%E5%87%BA%E7%94%A8%E7%B4%99(%E5%8C%97%E6%B5%B7%E9%81%93%E3%82%A2%E3%82%B6%E3%83%A9%E3%82%B7%E7%AE%A1%E7%90%86%E8%A8%88%E7%94%BB(%E7%AC%AC4%E6%9C%9F)).docx"
+     }
+    ],
+    "howto": "(1) 郵便\n〒060-8588\n北海道札幌市中央区北3条⻄6丁目\n北海道環境生活部自然環境局野生動物対策課宛て\n※ 意見提出用紙をご活用願います。\n(2) FAX\n011-232-6790\n※意見提出用紙をご活用願います。\n(3) 電子メール\nkansei.yasei●pref.hokkaido.lg.jp\n迷惑メール対策のため、「@」を●に表記しています。メールを送信する際は半角@に置き換えてくだ\nさい。",
+    "contact": "環境生活部自然環境局\n〒060-8588札幌市中央区北3条西6丁目\n電話:\n011-204-5203\nFax:\n011-232-6790\nお問い合わせフォーム\n2026年12月4日"
+   }
+  },
+  "https://www.pref.hokkaido.lg.jp/ks/skn/275647.html": {
+   "id": "124937cd3f",
+   "pref": "北海道",
+   "title": "第14次北海道鳥獣保護管理事業計画の道民意見提出手続",
+   "url": "https://www.pref.hokkaido.lg.jp/ks/skn/275647.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "道民意見提出手続の意見募集要領",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/7/0/0/9/_/03_%E6%84%8F%E8%A6%8B%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%98(%E7%AC%AC14%E6%AC%A1%E5%8C%97%E6%B5%B7%E9%81%93%E9%B3%A5%E7%8D%A3%E4%BF%9D%E8%AD%B7%E7%AE%A1%E7%90%86%E4%BA%8B%E6%A5%AD%E8%A8%88%E7%94%BB)%E4%BF%AE.pdf"
+     },
+     {
+      "name": "第14次北海道鳥獣保護管理事業計画（素案）の概要",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/7/0/1/0/_/06-1_%E9%B3%A5%E7%8D%A3%E4%BF%9D%E8%AD%B7%E7%AE%A1%E7%90%86%E4%BA%8B%E6%A5%AD%E8%A8%88%E7%94%BB%E6%A6%82%E8%A6%81_%E3%83%91%E3%83%96%E3%82%B3%E3%83%A1%E7%94%A8.pdf"
+     },
+     {
+      "name": "第14次北海道鳥獣保護管理事業計画（素案）",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/7/1/7/0/_/06-2_%E7%AC%AC14%E6%AC%A1%E5%8C%97%E6%B5%B7%E9%81%93%E9%B3%A5%E7%8D%A3%E4%BF%9D%E8%AD%B7%E7%AE%A1%E7%90%86%E4%BA%8B%E6%A5%AD%E8%A8%88%E7%94%BB(%E7%B4%A0%E6%A1%88)%E3%83%91%E3%83%96%E3%82%B3%E3%83%A1%E7%94%A8.pdf"
+     },
+     {
+      "name": "第14次北海道鳥獣保護管理事業計画（素案）の概要（やさしい版）",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/7/6/6/4/_/03_%E5%8C%97%E6%B5%B7%E9%81%93%E9%B3%A5%E7%8D%A3%E4%BF%9D%E8%AD%B7%E7%AE%A1%E7%90%86%E4%BA%8B%E6%A5%AD%E8%A8%88%E7%94%BB%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E7%89%88_%E3%83%91%E3%83%96%E3%82%B3%E3%83%A1%E7%94%A8.pdf"
+     },
+     {
+      "name": "第13次北海道鳥獣保護管理事業計画",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/5/6/9/4/0/9/7/_/%E7%AC%AC13%E6%AC%A1%E8%A8%88%E7%94%BB(%E7%AD%96%E5%AE%9A%E7%89%88).pdf"
+     },
+     {
+      "name": "意見提出用紙（Word版） (DOCX 17.5KB)",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/7/0/1/3/_/04_%E6%84%8F%E8%A6%8B%E6%8F%90%E5%87%BA%E7%94%A8%E7%B4%99(%E7%AC%AC14%E6%AC%A1%E5%8C%97%E6%B5%B7%E9%81%93%E9%B3%A5%E7%8D%A3%E4%BF%9D%E8%AD%B7%E7%AE%A1%E7%90%86%E4%BA%8B%E6%A5%AD%E8%A8%88%E7%94%BB).docx"
+     },
+     {
+      "name": "意見提出用紙（PDF版）",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/7/0/1/5/_/04_%E6%84%8F%E8%A6%8B%E6%8F%90%E5%87%BA%E7%94%A8%E7%B4%99(%E7%AC%AC14%E6%AC%A1%E5%8C%97%E6%B5%B7%E9%81%93%E9%B3%A5%E7%8D%A3%E4%BF%9D%E8%AD%B7%E7%AE%A1%E7%90%86%E4%BA%8B%E6%A5%AD%E8%A8%88%E7%94%BB).pdf"
+     }
+    ],
+    "howto": "ご意見は、次のいずれかの方法で提出してください。\n・ 郵便 〒060-8588 札幌市中央区北3条西6丁目 北海道環境生活部自然環境局野生動物対策課(野生鳥獣係)\n・ ファクシミリ 011-232-6790(番号をお間違えのないようお願いいたします)\n・ 電子メール kansei.yasei@pref.hokkaido.lg.jp\n留意事項\n意見の提出に当っては、日本語でお願いします。\n意見の提出に当っては、住所・氏名(団体の名称)を必ず記載してください。なお、意見の要旨と併せて、意見を提出された方の住所(市町村名のみ)を公表することがあります。\n意見が長文の場合や大部の資料を添付する場合は、併せてその要旨を提出してください。\n電子メールによる意見の提出は、ファイル形式をテキスト形式とし、添付ファイルによる提出は御遠慮願います。\n意見受付後、約3日(土曜日・日曜日、休日を除く)以内に受け付けた旨を御連絡いたしますので、連絡がない場合は、電話・ファクシミリ・電子メール等でお問い合わせ願います。なお、連絡は、電子メールの送信・電話・ファクシミリ・郵送等により行います。",
+    "contact": "環境生活部自然環境局野生動物対策課野生鳥獣係\n〒060-8588札幌市中央区北3条西6丁目\n電話:\n011-204-5205\nFax:\n011-232-6790\nお問い合わせフォーム\n2026年12月4日"
+   }
+  },
   "https://www.pref.hokkaido.lg.jp/hf/cis/iryokeikaku/iryokeikakupubcomme.html": {
    "id": "cb2ce3a60f",
    "pref": "北海道",
@@ -4669,16 +5130,6 @@
    "checked": "2026-12-04",
    "first_seen": "2026-10-20"
   },
-  "https://www.pref.hokkaido.lg.jp/ss/tsk/240384.html": {
-   "id": "6cf27c273b",
-   "pref": "北海道",
-   "title": "北海道グローバル戦略(テキスト版)",
-   "url": "https://www.pref.hokkaido.lg.jp/ss/tsk/240384.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-03",
-   "first_seen": "2026-10-27"
-  },
   "https://www.pref.hokkaido.lg.jp/kz/gxs/116726.html": {
    "id": "b33763f3f6",
    "pref": "北海道",
@@ -5009,26 +5460,6 @@
    "checked": "2026-12-04",
    "first_seen": "2026-10-20"
   },
-  "https://www.pref.hokkaido.lg.jp/hf/kms/245373.html": {
-   "id": "9a8783b454",
-   "pref": "北海道",
-   "title": "「こどもの権利」についてのデジタルハンドブック・動画",
-   "url": "https://www.pref.hokkaido.lg.jp/hf/kms/245373.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-04",
-   "first_seen": "2026-10-20"
-  },
-  "https://www.pref.hokkaido.lg.jp/hf/kms/225405.html": {
-   "id": "e1930df192",
-   "pref": "北海道",
-   "title": "「こどもの権利」等について学ぶ各種企画の実施について",
-   "url": "https://www.pref.hokkaido.lg.jp/hf/kms/225405.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-04",
-   "first_seen": "2026-10-20"
-  },
   "https://www.pref.aomori.lg.jp/soshiki/kendo/kasensabo/aomorikaiganhozen_R08_ikenboshu.html": {
    "id": "c194ecd757",
    "pref": "青森県",
@@ -5327,6 +5758,16 @@
    "checked": "2026-12-04",
    "first_seen": "2026-09-28"
   },
+  "https://www.pref.iwate.jp/public_comment/1097882/1103925.html#4238057f05": {
+   "id": "1ae36a8f61",
+   "pref": "岩手県",
+   "title": "第3期岩手県県産木材等利用促進行動計画(素案)にかかる意見募集について",
+   "url": "https://www.pref.iwate.jp/public_comment/1097882/1103925.html",
+   "start": "2026-12-08",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
   "https://www.pref.iwate.jp/public_comment/1097882/1103427.html#5c5076e363": {
    "id": "a0ec3af522",
    "pref": "岩手県",
@@ -5456,6 +5897,42 @@
    "deadline": "2026-11-30",
    "checked": "2026-12-04",
    "first_seen": "2026-10-31"
+  },
+  "https://www.pref.iwate.jp/public_comment/1097882/1103925.html": {
+   "id": "a5f1900ceb",
+   "pref": "岩手県",
+   "title": "第3期岩手県県産木材等利用促進行動計画(素案)にかかる意見募集について",
+   "url": "https://www.pref.iwate.jp/public_comment/1097882/1103925.html",
+   "start": "2026-12-08",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "第3期岩手県県産木材等利用促進行動計画（素案） 意見募集案内",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/925/boshuannai.pdf"
+     },
+     {
+      "name": "第3期岩手県県産木材等利用促進行動計画概要（素案）",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/925/keikakugaiyo.pdf"
+     },
+     {
+      "name": "第3期岩手県県産木材等利用促進行動計画（素案）",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/925/soan.pdf"
+     },
+     {
+      "name": "意見回答様式",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/925/kaito.docx"
+     },
+     {
+      "name": "第3期岩手県県産木材等利用促進行動 やさしい版",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/925/yasashii.docx"
+     }
+    ],
+    "howto": "郵送(手紙、ハガキ)、ファクス、電子メールにより、下記のあて先にお送りください。\n様式は自由ですが、「記入用紙」を参考までに用意しておりますので、御活用ください。\n(御意見には、「住所」「名前」を必ず御記入ください)",
+    "contact": "農林水産部 林業振興課 林業・木材担当\n〒020-8570 岩手県盛岡市内丸10-1\n電話番号:019-629-5774 ファクス番号:019-629-5779\nお問い合わせは専用フォームをご利用ください。"
+   }
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1103427.html": {
    "id": "d8256f075c",
@@ -6954,6 +7431,34 @@
     "contact": ""
    }
   },
+  "https://www.pref.fukushima.lg.jp/sec/32021e/plan12.html": {
+   "id": "99429d51a9",
+   "pref": "福島県",
+   "title": "第12次福島県職業能力開発計画(案)について",
+   "url": "https://www.pref.fukushima.lg.jp/sec/32021e/plan12.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "第12次福島県職業能力開発計画（案） [PDFファイル／2.79MB]",
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/773395.pdf"
+     },
+     {
+      "name": "県民意見提出書 [PDFファイル／42KB]",
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/773396.pdf"
+     },
+     {
+      "name": "県民意見提出書 [Excelファイル／28KB]",
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/773397.xls"
+     }
+    ],
+    "howto": "「県民意見提出書」、または下記「[県民意見提出書]の形式」により、次に掲げるいずれかの方法で提出して\nください。\n(1) 郵便\n(2) FAX\n(3) 電子メール(題名を「第12次福島県職業能力開発計画(案)に関する意見」としてください。)\n[県民意見提出書]の形式\n宛先:福島県商工労働部産業人材育成課\n件名:「第12次福島県職業能力開発計画(案)」に関する意見\n氏名(団体の場合は名称):\n住所(所在地):〒\n電話番号:\n御意見:〈該当箇所(ページ及び行)〉",
+    "contact": ""
+   }
+  },
   "http://www.pref.fukushima.jp/sec/16005d/kotsuanzenkeikaku12.html#177efb77ac": {
    "id": "5c1a671bc3",
    "pref": "福島県",
@@ -6993,6 +7498,16 @@
    "deadline": "2026-12-15",
    "checked": "2026-12-04",
    "first_seen": "2026-11-16"
+  },
+  "https://www.pref.fukushima.lg.jp/sec/32021e/plan12.html#c10b45f7d9": {
+   "id": "18fe71f4b0",
+   "pref": "福島県",
+   "title": "第12次福島県職業能力開発計画(案)について",
+   "url": "https://www.pref.fukushima.lg.jp/sec/32021e/plan12.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
   },
   "https://www.pref.fukushima.lg.jp/sec/16035a/eia-jyourei-kaisei.html#784eace142": {
    "id": "3ffe809419",
@@ -7720,6 +8235,26 @@
    "checked": "2026-12-04",
    "first_seen": "2026-12-01"
   },
+  "https://www.pref.saitama.lg.jp/f2219/r7miryokuhoushin/dai1kijisshihousakuan.html#94ff14ac96": {
+   "id": "80864af33c",
+   "pref": "埼玉県",
+   "title": "魅力ある県立高校づくりの方針(令和7年3月策定版)第1期実施方策(案)",
+   "url": "https://www.pref.saitama.lg.jp/f2219/r7miryokuhoushin/dai1kijisshihousakuan.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.pref.saitama.lg.jp/c1301/90a00-5kanen/dai6ji_kennkome.html#4abb5fbee4": {
+   "id": "ebf95a78b4",
+   "pref": "埼玉県",
+   "title": "第6次企業局経営計画(素案)",
+   "url": "https://www.pref.saitama.lg.jp/c1301/90a00-5kanen/dai6ji_kennkome.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-07",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
   "https://www.pref.saitama.lg.jp/a0301/kenminc/index.html": {
    "id": "a786346aaf",
    "pref": "埼玉県",
@@ -8058,6 +8593,70 @@
     ],
     "howto": "御意見については、(参考)別紙意見提出様式を御利用いただくか、任意の書面に下記項目を記載し御提出ください。\n(1)記載事項\nア 個人で御提出いただく場合\n住所、氏名、御意見\nイ 法人、その他の団体で御提出いただく場合\n主たる事務所の所在地、名称、代表者の氏名、御意見\n※ 住所、氏名(法人等の場合は主たる事務所の所在地、名称及び代表者の氏名)は必ず記載してください。\n(2)対象者\n県内に住所を有する個人、法人、団体及び県内への通勤・通学者",
     "contact": "環境部 みどり自然課 ネイチャーポジティブ推進担当\n郵便番号330-9301 埼玉県さいたま市浦和区高砂三丁目15番1号 第3庁舎2階\n電話:048-830-3146\nファックス:048-830-4775\nお問い合わせフォーム"
+   }
+  },
+  "https://www.pref.saitama.lg.jp/f2219/r7miryokuhoushin/dai1kijisshihousakuan.html": {
+   "id": "acd72ff8c6",
+   "pref": "埼玉県",
+   "title": "魅力ある県立高校づくりの方針(令和7年3月策定版)第1期実施方策(案)",
+   "url": "https://www.pref.saitama.lg.jp/f2219/r7miryokuhoushin/dai1kijisshihousakuan.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "意見募集案内",
+      "url": "https://www.pref.saitama.lg.jp/documents/272752/ikenbosyu.pdf"
+     },
+     {
+      "name": "意見様式（ワード：37KB）",
+      "url": "https://www.pref.saitama.lg.jp/documents/272752/iken.docx"
+     },
+     {
+      "name": "意見様式",
+      "url": "https://www.pref.saitama.lg.jp/documents/272752/iken.pdf"
+     },
+     {
+      "name": "魅力ある県立高校づくりの方針（令和7年3月策定版）第1期実施方策（案）",
+      "url": "https://www.pref.saitama.lg.jp/documents/272752/zissihousaku.pdf"
+     },
+     {
+      "name": "「魅力ある県立高校づくりの方針（令和7年3月策定版）第1期実施方策（案）」策定に向けて",
+      "url": "https://www.pref.saitama.lg.jp/documents/272752/mukete.pdf"
+     }
+    ],
+    "howto": "(1)記載事項\nア 個人で御提出いただく場合\n住所(県外在住の場合は通勤・通学する市町村名も併せて記載)、氏名、御意見\nイ 法人その他の団体で御提出いただく場合\n主たる事務所の所在地、名称、代表者の氏名、御意見",
+    "contact": "教育局 魅力ある高校づくり課 再編整備担当\n郵便番号330-9301 埼玉県さいたま市浦和区高砂三丁目15番1号 第2庁舎4階\n電話:048-830-6902\nお問い合わせフォーム\n2:ふつう"
+   }
+  },
+  "https://www.pref.saitama.lg.jp/c1301/90a00-5kanen/dai6ji_kennkome.html": {
+   "id": "6a62c03101",
+   "pref": "埼玉県",
+   "title": "第6次企業局経営計画(素案)",
+   "url": "https://www.pref.saitama.lg.jp/c1301/90a00-5kanen/dai6ji_kennkome.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-07",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "意見募集案内（PDF：166KB）（別ウィンドウで開きます）",
+      "url": "https://www.pref.saitama.lg.jp/documents/290158/1204-0107_dai6jikennkome_ikennbosyuu.pdf"
+     },
+     {
+      "name": "（参考）別紙意見提出様式（ワード：17KB）（別ウィンドウで開きます）",
+      "url": "https://www.pref.saitama.lg.jp/documents/290158/1204-0107_dai6jikennkome_youshiki.docx"
+     },
+     {
+      "name": "第6次企業局経営計画（素案）（PDF：13,316KB）（別ウィンドウで開きます）",
+      "url": "https://www.pref.saitama.lg.jp/documents/290158/dai6ji_soann.pdf"
+     }
+    ],
+    "howto": "(1)記載事項\nア 個人で御提出いただく場合\n住所、氏名、御意見(県外にお住いの場合は、通勤・通学先の市町村名を住所と併せて記載してください。)\nイ 法人、その他の団体で御提出いただく場合\n主たる事務所の所在地、名称、代表者の氏名、御意見\n(2)対象者\n県内に住所を有する個人、法人、団体及び県内への通勤・通学者",
+    "contact": "企業局 総務課 企画・人材開発担当\n郵便番号330-0063 埼玉県さいたま市浦和区高砂三丁目14番21号 職員会館2階\n電話:048-830-7016\nファックス:048-822-9609\nお問い合わせフォーム"
    }
   },
   "https://www.pref.saitama.lg.jp/a0301/tyosaku-rinku.html": {
@@ -11203,6 +11802,40 @@
    "checked": "2026-12-04",
    "first_seen": "2026-09-28"
   },
+  "https://www.pref.toyama.jp/1021/kensei/kenseisanka/kenseisanka/publiccomment/kj00015208-001-01.html#7d18f666b7": {
+   "id": "1a7636b0a3",
+   "pref": "富山県",
+   "title": "富山県地域交通戦略改訂案に対する意見募集について",
+   "url": "https://www.pref.toyama.jp/1021/kensei/kenseisanka/kenseisanka/publiccomment/kj00015208-001-01.html",
+   "start": "2026-12-04",
+   "deadline": "2026-12-17",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  "https://www.pref.toyama.jp/8000/kendodukuri/koukyou/koukyoukoutsuu/senryakukaigi/kj00081205.html": {
+   "id": "0315788c98",
+   "pref": "富山県",
+   "title": "富山県地域交通戦略改訂案に対する意見募集について",
+   "url": "https://www.pref.toyama.jp/8000/kendodukuri/koukyou/koukyoukoutsuu/senryakukaigi/kj00081205.html",
+   "start": "2026-12-04",
+   "deadline": "2026-12-17",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "富山県地域交通戦略改訂案（PDF：269KB）（別ウィンドウで開きます）",
+      "url": "https://www.pref.toyama.jp/documents/58653/kaiteian.pdf"
+     },
+     {
+      "name": "富山県地域交通戦略（改訂後の全文）（PDF：6,854KB）（別ウィンドウで開きます）",
+      "url": "https://www.pref.toyama.jp/documents/58653/zenbun.pdf"
+     }
+    ],
+    "howto": "郵送 〒930-8501(住所記載不要)\n富山県交通政策局地域交通・新幹線政策室\n交通戦略企画課交通計画担当 あて\nファクシミリ 076-444-9656\n県ホームページのパブリックコメント専用フォーム\nhttps://www.pref.toyama.jp/1021/pubcomme-form.html\n意見提出時の留意事項\n提出様式は任意ですが、住所、氏名、電話番号を必ず記載してください。また、法人の場合は所在地、法人名、電話番号を必ず記載してください(記載された個人情報は、当意見募集に係る利用目的以外の目的には使用いたしません。)。別添の「ご意見の提出様式」をご活用ください。\n電話でのご意見の受付はできませんので、あらかじめご了承ください。\n意見の取り扱い\n皆様からいただいたご意見につきましては、交通戦略企画課でとりまとめ、戦略を改訂するうえでの参考とさせていただきます。\nご意見の概要及びこれらに関する考え方につきましては、後日、ホームページ等で公表いたします。",
+    "contact": "所属課室:交通政策局地域交通・新幹線政策室交通戦略企画課交通計画担当\n〒930-8501 富山市新総曲輪1-7 県庁本館3階\n電話番号:076-444-3124\nファックス番号:076-444-9656"
+   }
+  },
   "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/publicr8.html#bebcef6db4": {
    "id": "67e110be71",
    "pref": "石川県",
@@ -11871,6 +12504,28 @@
    "first_seen": "2026-11-10",
    "list": true
   },
+  "https://www.pref.ishikawa.lg.jp/syoko/koubo/suisochousa.html": {
+   "id": "c3a4fde33f",
+   "pref": "石川県",
+   "title": "「石川県における民間主導による水素供給設備整備促進に向けた調査」業務委託プロポーザルの実施について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/koubo/suisochousa.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/healthcare/kyogikai/20211018.html": {
+   "id": "3ea3023952",
+   "pref": "石川県",
+   "title": "「石川県における水素導入・利活用等アクションプラン策定業務」業務委託プロポーザルの実施について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/healthcare/kyogikai/20211018.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "list": true
+  },
   "https://www.pref.ishikawa.lg.jp/syoko/shouhinkikaku/bosyu.html": {
    "id": "e0e0467c64",
    "pref": "石川県",
@@ -11900,6 +12555,72 @@
    "deadline": null,
    "checked": "2026-12-03",
    "first_seen": "2026-11-23"
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/kenkoukeiei.html": {
+   "id": "47104fe057",
+   "pref": "石川県",
+   "title": "「コロナ時代だからこそ取り組む健康経営」講演会について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/kenkoukeiei.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/keieijizokusienkin/puropozaru.html": {
+   "id": "377f3bd200",
+   "pref": "石川県",
+   "title": "「石川県経営持続支援金及び石川県版家賃支援給付金管理運営事業」業務委託先の公募について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/keieijizokusienkin/puropozaru.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkei_shisatsu.html": {
+   "id": "819d1c786e",
+   "pref": "石川県",
+   "title": "岐阜県IoT活用先進企業視察ツアーの参加者募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkei_shisatsu.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkeiseminer.html": {
+   "id": "7f927c1d3d",
+   "pref": "石川県",
+   "title": "AI・IoT導入セミナー・交流会(岐阜県・石川県企業交流会)参加企業の募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkeiseminer.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/iot/ai-iot_h30-2.html": {
+   "id": "1c6360353e",
+   "pref": "石川県",
+   "title": "AI・IoTを活用した業務効率化・省力化支援事業(2次公募)について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/iot/ai-iot_h30-2.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/jouhou/shouryokuka_ai_iot.html": {
+   "id": "57c7e7cf24",
+   "pref": "石川県",
+   "title": "AI・IoTを活用した業務効率化・省力化支援事業について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/jouhou/shouryokuka_ai_iot.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "list": true
   },
   "https://www.pref.fukui.lg.jp/doc/kouho/pabukome/publicjissi2.html": {
    "id": "68b09f22a6",
@@ -14033,16 +14754,6 @@
    "checked": "2026-12-04",
    "first_seen": "2026-11-13"
   },
-  "https://www.pref.tottori.lg.jp/330754.htm": {
-   "id": "9d6e014dcd",
-   "pref": "鳥取県",
-   "title": "鳥取県の原子力防災WEBサイトの復旧について",
-   "url": "https://www.pref.tottori.lg.jp/330754.htm",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-04",
-   "first_seen": "2026-11-10"
-  },
   "https://www.pref.tottori.lg.jp/9320.htm": {
    "id": "a93864dfe8",
    "pref": "鳥取県",
@@ -14901,6 +15612,114 @@
    "checked": "2026-12-04",
    "first_seen": "2026-11-03"
   },
+  "https://www.pref.tokushima.lg.jp/public_comment/7308704/7308705/7318016/": {
+   "id": "dd3e6f4862",
+   "pref": "徳島県",
+   "title": "「第8次徳島県保健医療計画<中間見直し版>」(素案)について県民の皆さんのご意見を募集します。",
+   "url": "https://www.pref.tokushima.lg.jp/public_comment/7308704/7308705/7318016/",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "パブリックコメント募集要領（「第8次徳島県保健医療計画＜中間見直し版＞」（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095006.pdf"
+     },
+     {
+      "name": "機密性1｜意見提出用紙（「第8次徳島県保健医療計画＜中間見直し版＞」（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095426.docx"
+     },
+     {
+      "name": "機密性1｜意見提出用紙（「第8次徳島県保健医療計画＜中間見直し版＞」（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095427.pdf"
+     },
+     {
+      "name": "概要（「第8次徳島県保健医療計画＜中間見直し版＞」（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1094984.pdf"
+     },
+     {
+      "name": "「第8次徳島県保健医療計画＜中間見直し版＞」（素案）",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1094985.pdf"
+     }
+    ],
+    "howto": "ご意見を提出される方は、氏名及び住所を明記の上、次のいずれかの方法により、提出してください。\nホームページから投稿の場合はご意見提出フォームにより、その他の場合は別紙により提出してください。\n電話によるご意見の受付はいたしませんので、あらかじめご了承ください。\nお預かりした個人情報は、パブリックコメントへの投稿に対する内容確認または回答が必要な場合のご連絡にのみ利用させていただきます。",
+    "contact": "■内容について\n徳島県 保健福祉部 医療政策課 地域医療・医師確保担当\n電話:088-621-2738 FAX:088-621-2898\nメールアドレス:iryouseisakuka@pref.tokushima.lg.jp\n■提出方法について\n徳島県 生活環境部 県民ふれあい課 広聴担当\n電話:088-621-2095 FAX:088-621-2862\nメールアドレス:kenminfureaika@pref.tokushima.lg.jp"
+   }
+  },
+  "https://www.pref.tokushima.lg.jp/public_comment/7308704/7308705/7318035/": {
+   "id": "b73f083253",
+   "pref": "徳島県",
+   "title": "「とくしま高齢者いきいきプラン(2027~2029)<第10期徳島県高齢者保健福祉計画・介護保険事業支援計画>(素案)」について県民の皆さんのご意見を募集します。",
+   "url": "https://www.pref.tokushima.lg.jp/public_comment/7308704/7308705/7318035/",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "パブリックコメント募集要領（とくしま高齢者いきいきプラン（2027～2029）＜第10期徳島県高齢者保健福祉計画・介護保険事業支援計画＞（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095604.pdf"
+     },
+     {
+      "name": "意見提出用紙（とくしま高齢者いきいきプラン（2027～2029）＜第10期徳島県高齢者保健福祉計画・介護保険事業支援計画＞（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095601.docx"
+     },
+     {
+      "name": "意見提出用紙（とくしま高齢者いきいきプラン（2027～2029）＜第10期徳島県高齢者保健福祉計画・介護保険事業支援計画＞（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095602.pdf"
+     },
+     {
+      "name": "概要（とくしま高齢者いきいきプラン（2027～2029）＜第10期徳島県高齢者保健福祉計画・介護保険事業支援計画＞（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095603.pdf"
+     },
+     {
+      "name": "とくしま高齢者いきいきプラン（2027～2029）＜第10期徳島県高齢者保健福祉計画・介護保険事業支援計画＞（素案）",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095705.pdf"
+     }
+    ],
+    "howto": "ご意見を提出される方は、氏名及び住所を明記の上、次のいずれかの方法により、提出してください。\nホームページから投稿の場合はご意見提出フォームにより、その他の場合は別紙により提出してください。\n電話によるご意見の受付はいたしませんので、あらかじめご了承ください。\nお預かりした個人情報は、パブリックコメントへの投稿に対する内容確認または回答が必要な場合のご連絡にのみ利用させていただきます。",
+    "contact": "■内容について\n徳島県 保健福祉部 長寿いきがい課 介護支援担当\n電話:088-621-2213 FAX:088-621-2840\nメールアドレス:choujuikigaika@pref.tokushima.lg.jp\n■提出方法について\n徳島県 生活環境部 県民ふれあい課 広聴担当\n電話:088-621-2095 FAX:088-621-2862\nメールアドレス:kenminfureaika@pref.tokushima.lg.jp"
+   }
+  },
+  "https://www.pref.tokushima.lg.jp/public_comment/7308704/7308705/7318183/": {
+   "id": "4742136715",
+   "pref": "徳島県",
+   "title": "「徳島県障がい者施策基本計画<中間見直し版>」(素案)について県民の皆さんのご意見を募集します。",
+   "url": "https://www.pref.tokushima.lg.jp/public_comment/7308704/7308705/7318183/",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "パブリックコメント募集要領（徳島県障がい者施策基本計画＜中間見直し版＞（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095935.pdf"
+     },
+     {
+      "name": "意見提出用紙（徳島県障がい者施策基本計画＜中間見直し版＞（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095923.docx"
+     },
+     {
+      "name": "意見提出用紙（徳島県障がい者施策基本計画＜中間見直し版＞（素案））",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095925.pdf"
+     },
+     {
+      "name": "概要_徳島県障がい者施策基本計画＜中間見直し版＞（素案）",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095446.pdf"
+     },
+     {
+      "name": "徳島県障がい者施策基本計画＜中間見直し版＞（素案）",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1095447.pdf"
+     }
+    ],
+    "howto": "ご意見を提出される方は、氏名及び住所を明記の上、次のいずれかの方法により、提出してください。\nホームページから投稿の場合はご意見提出フォームにより、その他の場合は別紙により提出してください。\n電話によるご意見の受付はいたしませんので、あらかじめご了承ください。\nお預かりした個人情報は、パブリックコメントへの投稿に対する内容確認または回答が必要な場合のご連絡にのみ利用させていただきます。",
+    "contact": "■内容について\n徳島県 保健福祉部 障がい福祉課 企画担当\n電話:088-621-2239 FAX:088-621-2241\nメールアドレス:syougaifukushika@pref.tokushima.lg.jp\n■提出方法について\n徳島県 生活環境部 県民ふれあい課 広聴担当\n電話:088-621-2095 FAX:088-621-2862\nメールアドレス:kenminfureaika@pref.tokushima.lg.jp"
+   }
+  },
   "https://www.pref.tokushima.lg.jp/public_comment/7308704/7308705/7318019/": {
    "id": "312640273c",
    "pref": "徳島県",
@@ -15118,6 +15937,30 @@
    "deadline": null,
    "checked": "2026-12-03",
    "first_seen": "2026-11-30"
+  },
+  "https://www.pref.kagawa.lg.jp/kenkouseisaku/kokuho/uneihousinpabukome202612.html": {
+   "id": "db0eeba1f4",
+   "pref": "香川県",
+   "title": "第2期香川県国民健康保険運営方針 中間見直し(素案)についてパブリック・コメント(意見公募)を実施します",
+   "url": "https://www.pref.kagawa.lg.jp/kenkouseisaku/kokuho/uneihousinpabukome202612.html",
+   "start": "2026-12-07",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "第2期香川県国民健康保険運営方針 中間見直し（素案）",
+      "url": "https://www.pref.kagawa.lg.jp/documents/64920/uneihousintyukanminaosisoan.pdf"
+     },
+     {
+      "name": "関係資料：素案の概要",
+      "url": "https://www.pref.kagawa.lg.jp/documents/64920/uneihousintyukanminaosigaiyou.pdf"
+     }
+    ],
+    "howto": "(1)案についての意見は、下記の提出先へ郵送(令和9年1月6日消印有効)、持参、FAX、電子メールで提出してください。電話による受付はしません。\n(2)意見を記載する様式は任意ですが、氏名、住所、電話番号を明記してください。意見の内容以外は公表しません。\n(3)意見は、日本語による文書(電子文書を含みます。)で提出してください。\n(4)意見が大部になる場合には、要約を添付してください。",
+    "contact": "健康福祉部健康政策課\n国民健康保険・後期高齢者医療制度\n第2期香川県国民健康保険運営方針 中間見直し(素案)についてパブリック・コメント(意見公募)を実施します\n第2期香川県国民健康保険運営方針 中間見直し(素案)についてパブリック・コメント(意見公募)を実施します(お知らせ)\n第2期香川県国民健康保険運営方針(中間見直し)(素案)についてパブリック・コメント(意見公募)を実施する予定です\n綾川町国民健康保険陶(すえ)病院 大原昌樹院長が(公社)全国国民健康保険診療施設協議会の会長に就任しました。\nマイナンバーカードの健康保険証利用について"
+   }
   },
   "https://www.pref.kagawa.lg.jp/dowaseisaku/keikaku/r8papukome2.html": {
    "id": "6f9e7cc673",
@@ -15812,6 +16655,34 @@
    "deadline": null,
    "checked": "2026-12-04",
    "first_seen": "2026-09-28"
+  },
+  "https://www.pref.fukuoka.lg.jp/contents/ondanka3plan-pub.html": {
+   "id": "535659ba1a",
+   "pref": "福岡県",
+   "title": "「福岡県地球温暖化対策実行計画(第3次・案)」への県民意見を募集!~脱炭素社会の実現に向けた新たなロードマップ~",
+   "url": "https://www.pref.fukuoka.lg.jp/contents/ondanka3plan-pub.html",
+   "start": "2026-12-04",
+   "deadline": "2026-12-18",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "福岡県地球温暖化対策実行計画（第３次・案） [PDFファイル／7.78MB]",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/304794.pdf"
+     },
+     {
+      "name": "【参考資料】福岡県地球温暖化対策実行計画（第３次）専門委員会案の概要 [PDFファイル／935KB]",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/304481.pdf"
+     },
+     {
+      "name": "意見書様式 [Wordファイル／21KB]",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/304483.docx"
+     }
+    ],
+    "howto": "「意見提出様式」に必要事項を記入の上、募集期間終了までに、書面の持参、郵送、電子メール又はファクシミリにより提出してください。\n意見書様式 [Wordファイル/21KB]",
+    "contact": ""
+   }
   },
   "https://www.pref.fukuoka.lg.jp/contents/gyoseikaikakushingikaitoshin.html": {
    "id": "ac7a44f76e",
@@ -16820,6 +17691,16 @@
    "checked": "2026-12-04",
    "first_seen": "2026-11-30"
   },
+  "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042083.html#e50c6d4a13": {
+   "id": "f583f372fd",
+   "pref": "沖縄県",
+   "title": "第5次沖縄県消費者基本計画(案)に対する県民意見の募集",
+   "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042083.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042098.html#3ee9da73b5": {
    "id": "65f1807bd5",
    "pref": "沖縄県",
@@ -17008,6 +17889,34 @@
     ],
     "howto": "ご意見については、郵送、電子メール、電子申請により受付けます。\n「意見等提出用紙」に必要事項を記入の上、送信(送付)ください。\nご意見の受付は、募集期間最終日の令和9年1月4日(月曜日)17時到着分までとさせていただきます。\n郵送の場合\n〒902-8501 沖縄県那覇市寄宮1-2-16\n沖縄県教育庁働き方改革推進課あて\n電子メールの場合\n件名「次期沖縄県公立学校における働き方改革推進計画(新プラン・素案)に対する意見について」とし、「意見等提出用紙」を添付の上、次のアドレスに送信ください。\n電子メール:aa318800@pref.okinawa.lg.jp\n電子申請の場合\n沖縄県電子申請システム(外部リンク)(外部リンク)\n意見を提出する際の留意点",
     "contact": "沖縄県 沖縄県教育庁 働き方改革推進課\n〒902-8501 沖縄県那覇市寄宮1丁目2番16号(旧県立図書館)\n電話:098-894-7883 ファクス:098-866-2724\nお問い合わせは専用フォームをご利用ください。"
+   }
+  },
+  "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042083.html": {
+   "id": "b74fdef926",
+   "pref": "沖縄県",
+   "title": "第5次沖縄県消費者基本計画(案)に対する県民意見の募集",
+   "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042083.html",
+   "start": "2026-12-04",
+   "deadline": "2027-01-04",
+   "checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "detail": {
+    "files": [
+     {
+      "name": "意見提出様式",
+      "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/042/083/ikenteisyutuyoushi.docx"
+     },
+     {
+      "name": "第5次沖縄県消費者基本計画案（本文）",
+      "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/042/083/honbun.pdf"
+     },
+     {
+      "name": "第5次沖縄県消費者基本計画案（参考資料）",
+      "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/042/083/2sankousiryou.pdf"
+     }
+    ],
+    "howto": "1.提出方法\n電子メール、郵送又はファクスのいずれかの方法により、「沖縄県生活福祉部生活安全安心課」あてに提出してください。\nなお、電子メール又はファクスで提出する場合は、件名を「第5次沖縄県消費者基本計画(案)に対する意見」としてください。",
+    "contact": "沖縄県 生活福祉部 生活安全安心課\n〒900-8570 沖縄県那覇市泉崎1-2-2 行政棟3階(南側)\n電話:098-866-2187 ファクス:098-866-2789\nお問い合わせは専用フォームをご利用ください。"
    }
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042098.html": {
