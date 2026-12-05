@@ -1,18 +1,7 @@
 {
- "updated": "2026-12-04T19:55+09:00",
+ "updated": "2026-12-05T12:20+09:00",
  "source": "list",
  "items": [
-  {
-   "id": "120260022",
-   "title": "「警備業法施行規則の一部を改正する内閣府令案」等に対する意見の募集について",
-   "category": "警察",
-   "ministry": "国家公安委員会・警察庁",
-   "published": "2026-08-07T23:59:00+09:00",
-   "deadline": "2026-09-05T23:59:00+09:00",
-   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=120260022&Mode=0",
-   "first_seen": "2026-09-28",
-   "tags": []
-  },
   {
    "id": "495260143",
    "title": "化学物質による健康障害防止のための濃度の基準の適用等に関する技術上の指針の一部を改正する件（案）に関する御意見の募集について",
@@ -14274,6 +14263,38 @@
    }
   },
   {
+   "id": "665261201",
+   "title": "通訳案内士法施行規則の一部を改正する省令案に関する意見募集について",
+   "category": "観光",
+   "ministry": "観光庁",
+   "published": "2026-12-05T23:59:00+09:00",
+   "deadline": "2027-01-03T23:59:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=665261201&Mode=0",
+   "first_seen": "2026-12-05",
+   "tags": [
+    "民泊"
+   ],
+   "detail": {
+    "rule_name": "通訳案内士法施行規則の一部を改正する省令",
+    "law": "通訳案内士法（昭和24年法律第210号）第17条 等",
+    "guide_files": [
+     {
+      "name": "意見募集要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325111"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "概要",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325112"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "観光庁国際観光部国際観光課"
+   }
+  },
+  {
    "id": "495260281",
    "title": "「特定個人情報保護評価書（全項目評価書）（案）」に関する御意見の募集について",
    "category": "厚生",
@@ -14339,6 +14360,36 @@
     "other_files": [],
     "note": "",
     "contact": "経済産業省貿易経済安全保障局貿易管理部農水産室"
+   }
+  },
+  {
+   "id": "495260284",
+   "title": "結核医療の基準の一部を改正する件（案）について",
+   "category": "厚生",
+   "ministry": "厚生労働省",
+   "published": "2026-12-05T23:59:00+09:00",
+   "deadline": "2027-01-04T00:00:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260284&Mode=0",
+   "first_seen": "2026-12-05",
+   "tags": [],
+   "detail": {
+    "rule_name": "結核医療の基準の一部を改正する件",
+    "law": "感染症の予防及び感染症の患者に対する医療に関する法律施行規則（平成10年厚生省令第99号）第20条の２",
+    "guide_files": [
+     {
+      "name": "意見公募要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325113"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "概要",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325114"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "厚生労働省健康・生活衛生局感染症対策部感染症対策課\n03-5253-1111 内線8055"
    }
   },
   {
