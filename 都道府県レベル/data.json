@@ -1,389 +1,290 @@
 {
- "updated": "2026-12-07T12:01+09:00",
+ "updated": "2026-12-08T16:27+09:00",
  "status": {
   "北海道": {
    "url": "https://www.pref.hokkaido.lg.jp/public.html",
    "error": null,
    "open": 12,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "青森県": {
    "url": "https://www.pref.aomori.lg.jp/soshiki/soumu/koho/iken.html",
    "error": null,
-   "open": 1,
-   "checked": "2026-12-07"
+   "open": 2,
+   "checked": "2026-12-08"
   },
   "岩手県": {
    "url": "https://www.pref.iwate.jp/public_comment/index.html",
    "error": null,
-   "open": 30,
-   "checked": "2026-12-07"
+   "open": 28,
+   "checked": "2026-12-08"
   },
   "宮城県": {
    "url": "https://www.pref.miyagi.jp/soshiki/kohou/publiccmentitiran.html",
    "error": null,
    "open": 8,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "秋田県": {
    "url": "https://www.pref.akita.lg.jp/pages/genre/12272",
    "error": null,
-   "open": 19,
-   "checked": "2026-12-07"
+   "open": 24,
+   "checked": "2026-12-08"
   },
   "山形県": {
    "url": "https://www.pref.yamagata.jp/kensei/joho/kocho/publiccomment/index.html",
    "error": null,
    "open": 2,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "福島県": {
    "url": "https://www.pref.fukushima.lg.jp/sec/01010e/koucho1-004.html",
    "error": null,
    "open": 4,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "茨城県": {
    "url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/category/public-comment.html",
    "error": null,
    "open": 12,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "栃木県": {
    "url": "https://www.pref.tochigi.lg.jp/kensei/iken/public-comment/index.html",
    "error": null,
    "open": 4,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "群馬県": {
    "url": "https://www.pref.gunma.jp/page/16405.html",
    "error": null,
    "open": 2,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "埼玉県": {
    "url": "https://www.pref.saitama.lg.jp/a0301/kenminc/bosyuu.html",
    "error": null,
    "open": 12,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "千葉県": {
    "url": "https://www.pref.chiba.lg.jp/cate/kt/kenminsanka/ikenboshuu/iken/index.html",
    "error": null,
-   "open": 10,
-   "checked": "2026-12-07"
+   "open": 8,
+   "checked": "2026-12-08"
   },
   "東京都": {
    "url": "https://www.metro.tokyo.lg.jp/purpose/opinion",
    "error": null,
    "open": 3,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "神奈川県": {
    "url": "https://www.pref.kanagawa.jp/pub/list-2.html",
    "error": null,
    "open": 2,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "新潟県": {
    "url": "https://www.pref.niigata.lg.jp/sec/kaikaku/1189463573014.html",
    "error": null,
    "open": 1,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "富山県": {
    "url": "https://www.pref.toyama.jp/kensei/kenseisanka/kenseisanka/publiccomment/index.html",
    "error": null,
    "open": 4,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "石川県": {
    "url": "https://www.pref.ishikawa.lg.jp/kensei/koho/publiccomment/index.html",
    "error": null,
    "open": 2,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "福井県": {
    "url": "https://www.pref.fukui.lg.jp/doc/kouho/pabukome/pubcome.html",
    "error": null,
    "open": 0,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "山梨県": {
    "url": "https://www.pref.yamanashi.jp/gyoukaku/public/index.html",
    "error": null,
    "open": 5,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "長野県": {
    "url": "https://www.pref.nagano.lg.jp/koho/kensei/koho/public/index.html",
    "error": null,
    "open": 3,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "岐阜県": {
    "url": "https://www.pref.gifu.lg.jp/page/203.html",
    "error": null,
    "open": 3,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "静岡県": {
    "url": "https://www.pref.shizuoka.jp/kensei/gyoseikaikaku/johokokai/1002310/1067293/index.html",
    "error": null,
-   "open": 0,
-   "checked": "2026-12-07"
+   "open": 1,
+   "checked": "2026-12-08"
   },
   "愛知県": {
    "url": "https://www.pref.aichi.jp/adv/ba.php?id=600",
    "error": null,
    "open": 1,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "三重県": {
    "url": "https://www.pref.mie.lg.jp/KOUKAI/33773024450.htm",
    "error": null,
    "open": 1,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "滋賀県": {
    "url": "https://www.pref.shiga.lg.jp/bj00/10105.html",
    "error": null,
    "open": 0,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "京都府": {
    "url": "https://www.pref.kyoto.jp/comment/",
    "error": null,
    "open": 0,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "大阪府": {
    "url": "https://www.pref.osaka.lg.jp/o070050/fumin/public/index.html",
    "error": null,
    "open": 2,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "兵庫県": {
    "url": "https://web.pref.hyogo.lg.jp/kk12/ac09_000000032.html",
    "error": null,
    "open": 0,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "奈良県": {
    "url": "https://www.pref.nara.lg.jp/kenseijouhou/kouhou/kenminnokoe/publiccomment/index.html",
    "error": null,
    "open": 0,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "和歌山県": {
    "url": "https://www.pref.wakayama.lg.jp/prefg/000200/ikenbosyu_index.html",
    "error": null,
    "open": 0,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "鳥取県": {
    "url": "https://www.pref.tottori.lg.jp/publiccomment/",
    "error": null,
    "open": 0,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "島根県": {
    "url": "https://www.pref.shimane.lg.jp/admin/seisaku/koho/come/",
    "error": null,
    "open": 0,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "岡山県": {
    "url": "https://www.pref.okayama.jp/page/detail-27145.html",
    "error": null,
    "open": 19,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "広島県": {
    "url": "https://www.pref.hiroshima.lg.jp/soshiki/19/1177324369710.html",
    "error": null,
-   "open": 0,
-   "checked": "2026-12-07"
+   "open": 1,
+   "checked": "2026-12-08"
   },
   "山口県": {
    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/21/13213.html",
    "error": null,
    "open": 0,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "徳島県": {
    "url": "https://www.pref.tokushima.lg.jp/public_comment/",
    "error": null,
    "open": 11,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "香川県": {
    "url": "https://www.pref.kagawa.lg.jp/cgi-bin/page/list.php?tpl_type=2&page_type=9",
    "error": null,
-   "open": 11,
-   "checked": "2026-12-07"
+   "open": 12,
+   "checked": "2026-12-08"
   },
   "愛媛県": {
    "url": "https://www.pref.ehime.jp/adv/ba.php?id=19",
    "error": null,
    "open": 0,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "高知県": {
    "url": "https://www.pref.kochi.lg.jp/ikenkobo/",
    "error": null,
-   "open": 3,
-   "checked": "2026-12-07"
+   "open": 4,
+   "checked": "2026-12-08"
   },
   "福岡県": {
    "url": "https://www.pref.fukuoka.lg.jp/life/8/72/259/",
    "error": null,
-   "open": 5,
-   "checked": "2026-12-07"
+   "open": 4,
+   "checked": "2026-12-08"
   },
   "佐賀県": {
    "url": "https://www.pref.saga.lg.jp/list00726.html",
    "error": null,
    "open": 0,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "長崎県": {
    "url": "https://www.pref.nagasaki.jp/public-comments/",
    "error": null,
    "open": 2,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "熊本県": {
    "url": "https://www.pref.kumamoto.jp/site/public-comment/",
    "error": null,
    "open": 2,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "大分県": {
    "url": "https://www.pref.oita.jp/site/public-comment/",
    "error": null,
    "open": 1,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "宮崎県": {
    "url": "https://www.pref.miyazaki.lg.jp/kense/koho/p-comment/index.html",
    "error": null,
    "open": 2,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "鹿児島県": {
    "url": "https://www.pref.kagoshima.jp/kohokocho/public/index.html",
    "error": null,
-   "open": 4,
-   "checked": "2026-12-07"
+   "open": 8,
+   "checked": "2026-12-08"
   },
   "沖縄県": {
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/index.html",
    "error": null,
    "open": 14,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   }
  },
  "items": [
-  {
-   "id": "b98a15d899",
-   "pref": "千葉県",
-   "title": "第3次千葉県特別支援教育推進基本計画中間評価及び後期計画(案)に関する意見募集について",
-   "url": "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/koukikeikaku.html",
-   "start": null,
-   "deadline": "2026-12-07",
-   "checked": "2026-12-07",
-   "first_seen": "2026-11-10",
-   "detail": {
-    "files": [
-     {
-      "name": "第3次千葉県特別支援教育推進基本計画中間評価及び後期計画(案)",
-      "url": "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/documents/an.pdf"
-     },
-     {
-      "name": "第3次千葉県特別支援教育推進基本計画中間評価及び後期計画(案)【概要】",
-      "url": "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/documents/gaiyou.pdf"
-     },
-     {
-      "name": "様式（ワード：34KB）",
-      "url": "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/documents/youshiki.doc"
-     },
-     {
-      "name": "様式",
-      "url": "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/documents/youshiki.pdf"
-     }
-    ],
-    "howto": "",
-    "contact": "所属課室:教育振興部特別支援教育課\n電話番号:0120-23-1008\nファックス番号:043-221-1158\n2:ふつう"
-   },
-   "tags": []
-  },
-  {
-   "id": "960b9aa69e",
-   "pref": "岩手県",
-   "title": "岩手県住宅マスタープラン(岩手県住生活基本計画)(素案)についての意見募集",
-   "url": "https://www.pref.iwate.jp/public_comment/1097882/1102688.html",
-   "start": "2026-11-06",
-   "deadline": "2026-12-07",
-   "checked": "2026-12-07",
-   "first_seen": "2026-10-28",
-   "tags": [],
-   "detail": {
-    "files": [
-     {
-      "name": "意見募集要項",
-      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/688/youkou.pdf"
-     },
-     {
-      "name": "岩手県住宅マスタープラン(岩手県住生活基本計画）（素案）【概要版】",
-      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/688/gaiyou.pdf"
-     },
-     {
-      "name": "岩手県住宅マスタープラン(岩手県住生活基本計画）（素案）【本文】",
-      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/688/honbun.pdf"
-     },
-     {
-      "name": "意見記入様式",
-      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/688/yousiki.docx"
-     },
-     {
-      "name": "岩手県住宅マスタープラン(岩手県住生活基本計画）（素案）の概要【やさしい版】",
-      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/688/yasasii.pdf"
-     },
-     {
-      "name": "回答用紙【やさしい版】",
-      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/688/kaitou.docx"
-     }
-    ],
-    "howto": "1.郵送(手紙、ハガキ)、ファクス、電子メールにより、下記のあて先にお送りください。",
-    "contact": "県土整備部 建築住宅課 住宅計画担当\n〒020-8570 岩手県盛岡市内丸10-1\n電話番号:019-629-5934 ファクス番号:019-651-4160\nお問い合わせは専用フォームをご利用ください。"
-   }
-  },
-  {
-   "id": "e68a0e412d",
-   "pref": "福岡県",
-   "title": "「福岡県環境総合ビジョン(第六次福岡県環境総合基本計画)(案)」への意見を募集します",
-   "url": "https://www.pref.fukuoka.lg.jp/contents/6thvision-pub.html",
-   "start": "2026-11-24",
-   "deadline": "2026-12-07",
-   "checked": "2026-12-07",
-   "first_seen": "2026-11-24",
-   "detail": {
-    "files": [
-     {
-      "name": "福岡県環境総合ビジョン（第六次福岡県環境総合基本計画）（案） [PDFファイル／8.96MB]",
-      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/303677.pdf"
-     },
-     {
-      "name": "意見書様式 [Wordファイル／20KB]",
-      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/303893.docx"
-     }
-    ],
-    "howto": "意見書提出様式に必要事項(氏名及び住所(法人又は団体の場合は、名称、代表者の氏名及び主たる事務所の所在地)並びに連絡先(電話番号又は電子メールアドレス))を明記の上、募集期間終了までに、郵送、持参、Fax、電子メールのいずれかの方法により提出してください。\nなお、御意見を正確に把握する必要があるため、電話による御意見はお受けできません。\n意見書様式 [Wordファイル/20KB]",
-    "contact": ""
-   },
-   "tags": []
-  },
   {
    "id": "7687bd8a71",
    "pref": "千葉県",
@@ -391,7 +292,7 @@
    "url": "https://www.pref.chiba.lg.jp/suisan/iken/r8/yuugyosyobunkijun.html",
    "start": null,
    "deadline": "2026-12-08",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-09",
    "detail": {
     "files": [
@@ -436,7 +337,7 @@
    "url": "https://www.pref.saitama.lg.jp/a0701/iryou-keikaku/comment-8th-2026.html",
    "start": "2026-11-10",
    "deadline": "2026-12-09",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -461,7 +362,7 @@
    "url": "https://www.pref.kanagawa.jp/docs/u2h/pub/c7167192.html",
    "start": "2026-11-09",
    "deadline": "2026-12-09",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-09",
    "detail": {
     "files": [
@@ -494,7 +395,7 @@
    "url": "https://www.pref.kanagawa.jp/docs/u2h/pub/c5194723.html",
    "start": "2026-11-09",
    "deadline": "2026-12-09",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-09",
    "detail": {
     "files": [
@@ -527,7 +428,7 @@
    "url": "https://www.pref.kagoshima.jp/ah07/kasen/ryuuikisuigaitaisaku.html",
    "start": "2026-11-09",
    "deadline": "2026-12-09",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-07",
    "tags": [],
    "detail": {
@@ -737,7 +638,7 @@
    "url": "https://www.pref.fukuoka.lg.jp/contents/syokuhin-anzen-keikaku3.html",
    "start": "2026-12-01",
    "deadline": "2026-12-10",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-01",
    "detail": {
     "files": [
@@ -834,7 +735,7 @@
    "url": "https://www.pref.chiba.lg.jp/bousaik/iken/2026/kokuhokeikaku.html",
    "start": null,
    "deadline": "2026-12-11",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-17",
    "detail": {
     "files": [
@@ -871,7 +772,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/kasen/kyukita_kasenseibikeikaku_pubcome.html",
    "start": "2026-11-12",
    "deadline": "2026-12-11",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-14",
    "tags": [],
    "detail": {
@@ -912,7 +813,7 @@
    "url": "https://www.pref.tochigi.lg.jp/d05/syokuhinnross/20261111public.html",
    "start": "2026-11-12",
    "deadline": "2026-12-11",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-12",
    "tags": []
   },
@@ -960,7 +861,7 @@
    "url": "https://www.pref.fukuoka.lg.jp/contents/zikisougoukeikaku-public.html",
    "start": "2026-12-01",
    "deadline": "2026-12-14",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-01",
    "detail": {
     "files": [
@@ -1051,7 +952,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041966.html",
    "start": "2026-11-16",
    "deadline": "2026-12-15",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-16",
    "tags": [],
    "detail": {
@@ -1134,7 +1035,7 @@
    "url": "https://www.pref.miyazaki.lg.jp/choju/press/2026/11/20261109102321.html",
    "start": null,
    "deadline": "2026-12-16",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-17",
    "detail": {
     "files": [
@@ -1169,7 +1070,7 @@
    "url": "https://www.pref.ibaraki.jp/hokenfukushi/seiei/suido/seiei/minpaku/pabukome.html",
    "start": "2026-11-17",
    "deadline": "2026-12-16",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-17",
    "tags": [
     "民泊"
@@ -1217,7 +1118,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/886475.html",
    "start": "2026-11-18",
    "deadline": "2026-12-17",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -1254,7 +1155,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1064506.html",
    "start": "2026-11-18",
    "deadline": "2026-12-17",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -1291,7 +1192,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1064784.html",
    "start": "2026-11-18",
    "deadline": "2026-12-17",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -1349,7 +1250,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102659.html",
    "start": "2026-11-18",
    "deadline": "2026-12-17",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-06",
    "tags": [],
    "detail": {
@@ -1431,7 +1332,7 @@
    "url": "https://www.pref.ibaraki.jp/hokenfukushi/fukushi/jinken/jinkenkeikaku_publiccomment.html",
    "start": "2026-11-18",
    "deadline": "2026-12-17",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-25",
    "tags": [],
    "detail": {
@@ -1460,7 +1361,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1064541.html",
    "start": "2026-11-19",
    "deadline": "2026-12-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-20",
    "tags": [
     "社会保障"
@@ -1503,7 +1404,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1103303.html",
    "start": "2026-11-19",
    "deadline": "2026-12-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -1596,7 +1497,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102524.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -1633,7 +1534,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102525.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -1670,7 +1571,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102526.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -1707,7 +1608,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102527.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -1744,7 +1645,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102528.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -1781,7 +1682,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102529.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -1818,7 +1719,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041941.html",
    "start": "2026-11-19",
    "deadline": "2026-12-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -1969,7 +1870,7 @@
    "url": "https://www.pref.saitama.lg.jp/a0806/kankodukuri/daiyonki.html",
    "start": "2026-11-20",
    "deadline": "2026-12-21",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-20",
    "tags": [],
    "detail": {
@@ -2039,7 +1940,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1065581.html",
    "start": "2026-11-18",
    "deadline": "2026-12-21",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19",
    "tags": [],
    "detail": {
@@ -2076,7 +1977,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1103254.html",
    "start": "2026-11-20",
    "deadline": "2026-12-21",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-13",
    "tags": [],
    "detail": {
@@ -2154,7 +2055,7 @@
    "url": "https://www.pref.tochigi.lg.jp/c07/joseishien/2026joseishien4.html",
    "start": "2026-11-20",
    "deadline": "2026-12-21",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-20",
    "tags": []
   },
@@ -2165,7 +2066,7 @@
    "url": "https://www.pref.tochigi.lg.jp/e09/pabukome_kokuhounneihousin.html",
    "start": "2026-11-20",
    "deadline": "2026-12-21",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-20",
    "tags": [
     "社会保障"
@@ -2178,7 +2079,7 @@
    "url": "https://www.pref.osaka.lg.jp/o130100/kasenseibi/keikaku/r08okawa.html",
    "start": "2026-11-24",
    "deadline": "2026-12-23",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-24",
    "detail": {
     "files": [
@@ -2211,7 +2112,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1015327.html",
    "start": "2026-11-19",
    "deadline": "2026-12-23",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-20",
    "tags": [],
    "detail": {
@@ -2264,7 +2165,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1103387.html",
    "start": "2026-11-24",
    "deadline": "2026-12-23",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-21",
    "tags": [],
    "detail": {
@@ -2371,7 +2272,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1065238.html",
    "start": "2026-11-25",
    "deadline": "2026-12-24",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-26",
    "tags": [],
    "detail": {
@@ -2408,7 +2309,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1065269.html",
    "start": "2026-11-25",
    "deadline": "2026-12-24",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-26",
    "tags": [],
    "detail": {
@@ -2470,7 +2371,7 @@
    "url": "https://www.pref.ibaraki.jp/doboku/jutaku/kikaku/02jutakusesaku/juseikatsu/juseikatsukihon-kaitei2026.html",
    "start": "2026-11-25",
    "deadline": "2026-12-24",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-25",
    "tags": [],
    "detail": {
@@ -2495,7 +2396,7 @@
    "url": "https://www.pref.kagawa.lg.jp/kenkyoui/kokokyoiku/koko/kaikaku/pubcom.html",
    "start": "2026-11-24",
    "deadline": "2026-12-24",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-24",
    "detail": {
     "files": [
@@ -2528,7 +2429,7 @@
    "url": "https://www.pref.kagawa.lg.jp/kenkyoui/kyoisomu/plan/kihon/public_comment.html",
    "start": "2026-11-24",
    "deadline": "2026-12-24",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-24",
    "detail": {
     "files": [
@@ -2706,7 +2607,7 @@
    "url": "http://www.pref.okayama.lg.jp/page/1063942.html",
    "start": "2026-11-24",
    "deadline": "2026-12-25",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-25",
    "tags": [
     "社会保障"
@@ -2835,7 +2736,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042165.html",
    "start": "2026-11-26",
    "deadline": "2026-12-25",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-26",
    "tags": [],
    "detail": {
@@ -2860,7 +2761,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/publicr8.html",
    "start": "2026-12-04",
    "deadline": "2026-12-25",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-04",
    "tags": [
     "社会保障"
@@ -3017,7 +2918,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/syoufuku/r8syougaikeikaku-ikenbosyu.html",
    "start": "2026-11-27",
    "deadline": "2026-12-26",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-28",
    "tags": [
     "社会保障"
@@ -3307,7 +3208,7 @@
    "url": "https://www.pref.saitama.lg.jp/a0508/koikiryokuchi/20261201kenminkomento.html",
    "start": "2026-12-01",
    "deadline": "2026-12-28",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-01",
    "tags": [],
    "detail": {
@@ -3340,7 +3241,7 @@
    "url": "https://www.pref.saitama.lg.jp/a0508/seibututayousei/20261201kennminnkomennto2.html",
    "start": "2026-12-01",
    "deadline": "2026-12-28",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-01",
    "tags": [],
    "detail": {
@@ -3373,7 +3274,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/souzou/pabukomer8.html",
    "start": "2026-11-27",
    "deadline": "2026-12-28",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-28",
    "tags": [],
    "detail": {
@@ -3398,7 +3299,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1103427.html",
    "start": "2026-11-27",
    "deadline": "2026-12-28",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-27",
    "tags": [
     "子育て"
@@ -3565,7 +3466,7 @@
    "url": "https://www.pref.hokkaido.lg.jp/hf/cis/iryokeikaku/iryokeikakupubcomme.html",
    "start": "2026-12-01",
    "deadline": "2026-12-31",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-01",
    "detail": {
     "files": [
@@ -3740,7 +3641,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/iryou/iryoukeikaku/8zityuukannpabukome.html",
    "start": "2026-12-04",
    "deadline": "2027-01-04",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-07",
    "tags": [],
    "detail": {
@@ -3894,7 +3795,7 @@
    "url": "https://www.pref.tokushima.lg.jp/public_comment/7308704/7308705/7318019/",
    "start": "2026-12-01",
    "deadline": "2027-01-04",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-01",
    "detail": {
     "files": [
@@ -3931,7 +3832,7 @@
    "url": "https://www.pref.tochigi.lg.jp/e05/welfare/shougaisha/sesaku/2026tochigikenizonsyoutaisakusuisinkeikaku-paburikku.html",
    "start": "2026-12-04",
    "deadline": "2027-01-04",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-04",
    "tags": []
   },
@@ -3942,7 +3843,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042044.html",
    "start": "2026-11-30",
    "deadline": "2027-01-04",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-30",
    "tags": [],
    "detail": {
@@ -3971,7 +3872,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042083.html",
    "start": "2026-12-04",
    "deadline": "2027-01-04",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-04",
    "tags": [],
    "detail": {
@@ -4108,7 +4009,7 @@
    "url": "https://www.pref.kagoshima.jp/ab16/lgbt.html",
    "start": "2026-12-01",
    "deadline": "2027-01-04",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-30",
    "tags": [],
    "detail": {
@@ -4214,7 +4115,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042098.html",
    "start": "2026-12-02",
    "deadline": "2027-01-05",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-03",
    "tags": [],
    "detail": {
@@ -4353,7 +4254,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042211.html",
    "start": "2026-12-07",
    "deadline": "2027-01-06",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-07",
    "tags": [],
    "detail": {
@@ -4374,6 +4275,27 @@
     "howto": "電子メール及び郵送により受け付けます。「意見提出用紙」に必要事項を記入の上、送信(送付)をお願いします。\nご意見の受付は、募集期間最終日の令和9年1月6日(水曜日)までの到着分までとさせていただきます。\nなお、郵送の場合は令和9年1月6日(水曜日)の消印有効です。\n郵送の場合\n「意見提出用紙」を次のあて先に送付をお願いします。\n〒900-8570 沖縄県那覇市泉崎1-2-2\n沖縄県企画部 企画調整課 企画班\n電子メールの場合\n件名を「新・沖縄21世紀ビジョン基本計画改定(案)に関する意見」とし、「意見提出用紙」を添付の上、次のアドレスあて送信をお願いします。\n電子メール:aa010006@pref.okinawa.lg.jp\n意見を提出する際の留意点\n住所、氏名、連絡先は必ず記載するようお願いします。",
     "contact": "沖縄県 企画部 企画調整課\n〒900-8570 沖縄県那覇市泉崎1-2-2 行政棟7階(北側)\n電話:098-866-2026 ファクス:098-866-2351\nお問い合わせは専用フォームをご利用ください。"
    }
+  },
+  {
+   "id": "337e31b10e",
+   "pref": "青森県",
+   "title": "第5次青森県消費生活基本計画(原案)",
+   "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/seikatsu/shohi-keikaku_public-comment.html",
+   "start": "2026-12-08",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "detail": {
+    "files": [
+     {
+      "name": "第５次青森県消費生活基本計画（原案）[1050KB]",
+      "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/seikatsu/files/5shohikeikaku.pdf"
+     }
+    ],
+    "howto": "郵便、FAX又は電子メールによるものとします。(1月6日(水曜日)必着)\n(3) 意見提出にあたっての様式は特にありませんが、提出される方の住所・氏名(法人等の場合は、その名称・事務所所在地等の連絡先)を明記してください。住所・氏名が記載されていない場合は、提出意見として取り扱わない場合があります。",
+    "contact": ""
+   },
+   "tags": []
   },
   {
    "id": "8880098027",
@@ -4525,13 +4447,78 @@
    "tags": []
   },
   {
+   "id": "44d5b6fc0b",
+   "pref": "高知県",
+   "title": "「第14次高知県鳥獣保護管理事業計画(案)」及び「高知県第二種特定鳥獣(ニホンジカ・イノシシ・ニホンザル)管理計画(案)」について(意見公募期間:令和8年12月8日から令和9年1月6日まで)",
+   "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/",
+   "start": "2026-12-08",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "detail": {
+    "files": [
+     {
+      "name": "第14次高知県鳥獣保護管理事業計画（案）の概要[PDF：54.9KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245152059_1.pdf"
+     },
+     {
+      "name": "第14次高知県鳥獣保護管理事業計画（案）[PDF：1.02MB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245152234_1.pdf"
+     },
+     {
+      "name": "高知県第二種特定鳥獣（ニホンジカ）管理計画（案）の概要[PDF：344KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245152611_1.pdf"
+     },
+     {
+      "name": "高知県第二種特定鳥獣（ニホンジカ）管理計画（案）[PDF：3.77MB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245153243_1.pdf"
+     },
+     {
+      "name": "高知県第二種特定鳥獣（イノシシ）管理計画（案）の概要[PDF：444KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245153435_1.pdf"
+     },
+     {
+      "name": "高知県第二種特定鳥獣（イノシシ）管理計画（案）[PDF：2.58MB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245153838_1.pdf"
+     },
+     {
+      "name": "高知県第二種特定鳥獣（ニホンザル）管理計画（案）の概要[PDF：323KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245154242_1.pdf"
+     },
+     {
+      "name": "高知県第二種特定鳥獣（ニホンザル）管理計画（案）[PDF：12.5MB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245154535_1.pdf"
+     },
+     {
+      "name": "意見提出様式（第14次高知県鳥獣保護管理事業計画案）[DOC：14KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_2026124515474_1.doc"
+     },
+     {
+      "name": "意見提出様式（高知県第二種特定鳥獣（ニホンジカ）管理計画案）[DOC：14KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245154817_1.doc"
+     },
+     {
+      "name": "意見提出様式（高知県第二種特定鳥獣（イノシシ）管理計画案）[DOC：14KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_2026124515498_1.doc"
+     },
+     {
+      "name": "意見提出様式（高知県第二種特定鳥獣（ニホンザル）管理計画案）[DOC：14KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245155024_1.doc"
+     }
+    ],
+    "howto": "次のいずれかの方法で提出してください。\n・ 電子メール:080601@ken.pref.kochi.lg.jp\n※件名を「鳥獣関係計画案に対する意見」にして、送付してください。\n・ 郵送:〒780-8570 高知市丸ノ内1-2-20 高知県総合企画部中山間地域対策課鳥獣対策室\n・ FAX:088-823-9258",
+    "contact": ""
+   },
+   "tags": []
+  },
+  {
    "id": "ebf95a78b4",
    "pref": "埼玉県",
    "title": "第6次企業局経営計画(素案)",
    "url": "https://www.pref.saitama.lg.jp/c1301/90a00-5kanen/dai6ji_kennkome.html",
    "start": "2026-12-04",
    "deadline": "2027-01-07",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-04",
    "tags": [],
    "detail": {
@@ -4560,7 +4547,7 @@
    "url": "https://www.pref.saitama.lg.jp/f2219/r7miryokuhoushin/dai1kijisshihousakuan.html",
    "start": "2026-12-04",
    "deadline": "2027-01-08",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-04",
    "tags": [],
    "detail": {
@@ -4591,13 +4578,90 @@
    }
   },
   {
+   "id": "1ae36a8f61",
+   "pref": "岩手県",
+   "title": "第3期岩手県県産木材等利用促進行動計画(素案)にかかる意見募集について",
+   "url": "https://www.pref.iwate.jp/public_comment/1097882/1103925.html",
+   "start": "2026-12-08",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-04",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "第3期岩手県県産木材等利用促進行動計画（素案） 意見募集案内",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/925/boshuannai.pdf"
+     },
+     {
+      "name": "第3期岩手県県産木材等利用促進行動計画概要（素案）",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/925/keikakugaiyo.pdf"
+     },
+     {
+      "name": "第3期岩手県県産木材等利用促進行動計画（素案）",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/925/soan.pdf"
+     },
+     {
+      "name": "意見回答様式",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/925/kaito.docx"
+     },
+     {
+      "name": "第3期岩手県県産木材等利用促進行動 やさしい版",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/925/yasashii.docx"
+     }
+    ],
+    "howto": "郵送(手紙、ハガキ)、ファクス、電子メールにより、下記のあて先にお送りください。\n様式は自由ですが、「記入用紙」を参考までに用意しておりますので、御活用ください。\n(御意見には、「住所」「名前」を必ず御記入ください)",
+    "contact": "農林水産部 林業振興課 林業・木材担当\n〒020-8570 岩手県盛岡市内丸10-1\n電話番号:019-629-5774 ファクス番号:019-629-5779\nお問い合わせは専用フォームをご利用ください。"
+   }
+  },
+  {
+   "id": "de81827de2",
+   "pref": "広島県",
+   "title": "ひろしまの森づくり事業に関する推進方針(案)​",
+   "url": "https://www.pref.hiroshima.lg.jp/site/hiroshimanomorizukuri/suishinhoushinan.html",
+   "start": "2026-12-07",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "detail": {
+    "files": [
+     {
+      "name": "ひろしまの森づくり事業に関する推進方針（案） (PDFファイル)(2.81MB)",
+      "url": "https://www.pref.hiroshima.lg.jp/uploaded/life/1156545_9858865_misc.pdf"
+     },
+     {
+      "name": "パブコメ実施方針 (PDFファイル)(73KB)",
+      "url": "https://www.pref.hiroshima.lg.jp/uploaded/life/1156545_9860364_misc.pdf"
+     },
+     {
+      "name": "御意見記入用紙 (Wordファイル)(22KB)",
+      "url": "https://www.pref.hiroshima.lg.jp/uploaded/life/1156545_9858864_misc.docx"
+     }
+    ],
+    "howto": "",
+    "contact": "広島県農林水産局森林保全課 森づくり推進グループ 電話:082-513-3694\nこのページに関するお問い合わせ先\n森林保全課\n〒730-8511\n広島市中区基町10番52号\n代表"
+   },
+   "tags": []
+  },
+  {
+   "id": "39fce259f7",
+   "pref": "秋田県",
+   "title": "秋田県防災基本条例(仮称)素案",
+   "url": "https://www.pref.akita.lg.jp/pages/archive/390",
+   "start": "2026-12-08",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-07",
+   "first_seen": "2026-11-27",
+   "tags": []
+  },
+  {
    "id": "4c3f457afb",
    "pref": "群馬県",
    "title": "第3期群馬県国民健康保険運営方針の一部改定 原案",
    "url": "https://www.pref.gunma.jp/page/784528.html",
    "start": "2026-12-07",
    "deadline": "2027-01-08",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-07",
    "tags": [
     "社会保障"
@@ -4632,7 +4696,7 @@
    "url": "https://www.pref.ibaraki.jp/seikatsukankyo/gentai/kikaku/nuclear/bosai/01/ikenbosyuu.html",
    "start": "2026-11-30",
    "deadline": "2027-01-08",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-30",
    "tags": [],
    "detail": {
@@ -4649,6 +4713,43 @@
     "howto": "記載様式は、自由とします。\n次の事項を記載の上、(2)の提出先あて郵送、FAX、電子メール、いばらき電子申請・届出サービス\nのいずれかの方法により提出願います。\n・氏名(法人・団体等にあっては、その名称、担当部署、担当者氏名)\n・住所(法人・団体等にあっては、法人等の担当部署の所在地)\n・連絡方法(電話番号、FAX番号又はメールアドレス)\n・意見の内容(簡潔に記載してください。また、意見に係る該当頁・該当する項目等を記載すると\nともに、意見の根拠となる資料等がある場合は、出典等の明示をお願いします。)",
     "contact": "防災・危機管理部原子力安全対策課企画・防災\n〒310-8555 茨城県水戸市笠原町978番6\n電話番号:029-301-2922\nFAX番号:029-301-2929\nお問い合わせフォーム"
    }
+  },
+  {
+   "id": "c3f938704c",
+   "pref": "静岡県",
+   "title": "特別支援学校施設整備基本計画",
+   "url": "https://www.pref.shizuoka.jp/kensei/gyoseikaikaku/johokokai/1002310/1067293/1067295/1086946.html",
+   "start": "2026-12-08",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "detail": {
+    "files": [
+     {
+      "name": "計画等の案の概要(様式第1号)",
+      "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/086/946/youshiki1.pdf"
+     },
+     {
+      "name": "県民意見の募集について(様式第3号)",
+      "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/086/946/youshiki3gou.pdf"
+     },
+     {
+      "name": "意見提出様式（任意様式）",
+      "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/086/946/youshikininni.docx"
+     },
+     {
+      "name": "特別支援学校施設整備基本計画の概要",
+      "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/086/946/gaiyou.pdf"
+     },
+     {
+      "name": "特別支援学校施設整備基本計画案",
+      "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/086/946/keikakuann.pdf"
+     }
+    ],
+    "howto": "持参、郵送、ファクシミリ又は電子メールのいずれかの方法で意見書(様式自由)を提出してください。\nなお、いただいた意見の内容について照会する場合がありますので、意見書には氏名、住所及び連絡先(電話番号等)を明記してください。",
+    "contact": ""
+   },
+   "tags": []
   },
   {
    "id": "631c462226",
@@ -4676,13 +4777,71 @@
    "tags": []
   },
   {
+   "id": "5896aaf567",
+   "pref": "鹿児島県",
+   "title": "雄川水系河川整備計画(変更案)",
+   "url": "https://www.pref.kagoshima.jp/ah07/kasen/ogawaseibikeikaku.html",
+   "start": "2026-12-08",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "雄川水系河川整備計画（変更案）",
+      "url": "https://www.pref.kagoshima.jp/ah07/kasen/documents/132025_20261125200605-1.pdf"
+     },
+     {
+      "name": "意見提出用紙（WORD：21KB）",
+      "url": "https://www.pref.kagoshima.jp/ah07/kasen/documents/132025_20261125200439-1.docx"
+     },
+     {
+      "name": "意見提出用紙",
+      "url": "https://www.pref.kagoshima.jp/ah07/kasen/documents/132025_20261125200503-1.pdf"
+     }
+    ],
+    "howto": "(1)郵送又はFAX,(2)電子メール,(3)電子申請システムのいずれかの方法により提出してください。\n※御意見の内容を確認させていただく場合がありますので,住所,氏名及び連絡先(電話番号,メールアドレス等)を必ず明記くださいますようお願いします。\n※御意見の内容を正確に把握するため,電話,窓口での口頭による御意見はお受けしておりませんので,あらかじめ御了承ください。\n意見提出用紙(WORD:21KB)\n意見提出用紙(PDF:180KB)\n(1)郵送又はFAXの場合\n「意見提出用紙」を県ホームページよりダウンロード又は上記閲覧場所で入手の上,必要事項を御記入いただき,以下に記載のあて先に郵送又はFAXしてください。\n〒890-8577\n鹿児島県鹿児島市鴨池新町10番1号\n鹿児島県土木部河川課治水係\n電話:099-286-3593\nFAX:099-286-5625",
+    "contact": "土木部河川課\n電話番号:099-286-3596\n2:ふつう"
+   }
+  },
+  {
+   "id": "0448fb15ae",
+   "pref": "鹿児島県",
+   "title": "甲突川水系河川整備計画(案)",
+   "url": "https://www.pref.kagoshima.jp/ah07/kasen/koutsukigawaseibikeikaku.html",
+   "start": "2026-12-08",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "甲突川水系河川整備計画（案）",
+      "url": "https://www.pref.kagoshima.jp/ah07/kasen/documents/132024_20261125190138-1.pdf"
+     },
+     {
+      "name": "意見提出用紙（WORD：21KB）",
+      "url": "https://www.pref.kagoshima.jp/ah07/kasen/documents/132024_20261125190309-1.docx"
+     },
+     {
+      "name": "意見提出用紙",
+      "url": "https://www.pref.kagoshima.jp/ah07/kasen/documents/132024_20261125190338-1.pdf"
+     }
+    ],
+    "howto": "(1)郵送又はFAX,(2)電子メール,(3)電子申請システムのいずれかの方法により提出してください。\n※御意見の内容を確認させていただく場合がありますので,住所,氏名及び連絡先(電話番号,メールアドレス等)を必ず明記くださいますようお願いします。\n※御意見の内容を正確に把握するため,電話,窓口での口頭による御意見はお受けしておりませんので,あらかじめ御了承ください。\n意見提出用紙(WORD:21KB)\n意見提出用紙(PDF:179KB)\n(1)郵送又はFAXの場合\n「意見提出用紙」を県ホームページよりダウンロード又は上記閲覧場所で入手の上,必要事項を御記入いただき,以下に記載のあて先に郵送又はFAXしてください。\n〒890-8577\n鹿児島県鹿児島市鴨池新町10番1号\n鹿児島県土木部河川課治水係\n電話:099-286-3593\nFAX:099-286-5625",
+    "contact": "土木部河川課\n電話番号:099-286-3596\n2:ふつう"
+   }
+  },
+  {
    "id": "e5ea5ef7a1",
    "pref": "茨城県",
    "title": "「茨城県地域防災計画(地震災害対策計画編、津波災害対策計画編、風水害等対策計画編)」の改定(案)に対する意見募集",
    "url": "https://www.pref.ibaraki.jp/seikatsukankyo/bousaikiki/bousai/chiikibousaikeikaku/2026publiccomment.html",
    "start": "2026-12-01",
    "deadline": "2027-01-09",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-01",
    "tags": [],
    "detail": {
@@ -4715,7 +4874,7 @@
    "url": "https://www.pref.yamanashi.jp/gyoukaku/public/fujisan-hz/fuji-tram.html",
    "start": "2026-11-25",
    "deadline": "2027-01-20",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-03",
    "tags": [],
    "detail": {
@@ -4801,7 +4960,7 @@
    "url": "https://www.toshiseibi.metro.tokyo.lg.jp/machizukuri/kozo_seibi/tamanew/miryoku/photocontest",
    "start": "2026-11-09",
    "deadline": "2027-01-24",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-10",
    "detail": {
     "files": [],
@@ -4825,7 +4984,7 @@
    "url": "https://www.pref.hokkaido.lg.jp/hf/kki/kokuhouneihoushindouminiken2.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-07",
    "list": true
   },
@@ -4836,7 +4995,7 @@
    "url": "https://www.pref.hokkaido.lg.jp/hf/khf/275215.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-07",
    "list": true
   },
@@ -4931,7 +5090,7 @@
    "url": "https://www.pref.hokkaido.lg.jp/hf/cis/iryokeikaku/iryokeikakupubcomme.html",
    "start": "2026-12-01",
    "deadline": "2026-12-31",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-01",
    "detail": {
     "files": [
@@ -5155,7 +5314,7 @@
    "url": "https://www.pref.hokkaido.lg.jp/hf/kms/kodomopc.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-20",
    "list": true
   },
@@ -5400,7 +5559,7 @@
    "url": "https://www.pref.hokkaido.lg.jp/kn/kss/kaiganhozen_kihonkeikaku_publiccomment.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-20",
    "list": true
   },
@@ -6026,6 +6185,26 @@
    "checked": "2026-12-07",
    "first_seen": "2026-10-20"
   },
+  "https://www.pref.aomori.lg.jp/soshiki/kotsu/seikatsu/shohi-keikaku_public-comment.html": {
+   "id": "337e31b10e",
+   "pref": "青森県",
+   "title": "第5次青森県消費生活基本計画(原案)",
+   "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/seikatsu/shohi-keikaku_public-comment.html",
+   "start": "2026-12-08",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "detail": {
+    "files": [
+     {
+      "name": "第５次青森県消費生活基本計画（原案）[1050KB]",
+      "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/seikatsu/files/5shohikeikaku.pdf"
+     }
+    ],
+    "howto": "郵便、FAX又は電子メールによるものとします。(1月6日(水曜日)必着)\n(3) 意見提出にあたっての様式は特にありませんが、提出される方の住所・氏名(法人等の場合は、その名称・事務所所在地等の連絡先)を明記してください。住所・氏名が記載されていない場合は、提出意見として取り扱わない場合があります。",
+    "contact": ""
+   }
+  },
   "https://www.pref.aomori.lg.jp/soshiki/kendo/kasensabo/aomorikaiganhozen_R08_ikenboshu.html": {
    "id": "c194ecd757",
    "pref": "青森県",
@@ -6331,18 +6510,8 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1103925.html",
    "start": "2026-12-08",
    "deadline": "2027-01-08",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-04"
-  },
-  "https://www.pref.iwate.jp/public_comment/1097882/1103894.html#94b3d06768": {
-   "id": "545b60d41c",
-   "pref": "岩手県",
-   "title": "岩手県AX/DX推進計画(仮称)(素案)に対する意見募集について",
-   "url": "https://www.pref.iwate.jp/public_comment/1097882/1103894.html",
-   "start": "2026-12-09",
-   "deadline": "2027-01-08",
-   "checked": "2026-12-07",
-   "first_seen": "2026-12-07"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1103427.html#5c5076e363": {
    "id": "a0ec3af522",
@@ -6351,7 +6520,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1103427.html",
    "start": "2026-11-27",
    "deadline": "2026-12-28",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-27"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1103387.html#d05e208a5b": {
@@ -6361,7 +6530,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1103387.html",
    "start": "2026-11-24",
    "deadline": "2026-12-23",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-21"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1103303.html#d07c33ad3c": {
@@ -6371,18 +6540,8 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1103303.html",
    "start": "2026-11-19",
    "deadline": "2026-12-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19"
-  },
-  "https://www.pref.iwate.jp/public_comment/1097882/1102688.html#2c7b67c021": {
-   "id": "960b9aa69e",
-   "pref": "岩手県",
-   "title": "岩手県住宅マスタープラン(岩手県住生活基本計画)(素案)についての意見募集",
-   "url": "https://www.pref.iwate.jp/public_comment/1097882/1102688.html",
-   "start": "2026-11-06",
-   "deadline": "2026-12-07",
-   "checked": "2026-12-07",
-   "first_seen": "2026-10-28"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102659.html#11dfa72f94": {
    "id": "703449b1a7",
@@ -6391,7 +6550,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102659.html",
    "start": "2026-11-18",
    "deadline": "2026-12-17",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-06"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1103254.html#fe72a68ba2": {
@@ -6401,7 +6560,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1103254.html",
    "start": "2026-11-20",
    "deadline": "2026-12-21",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-13"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102524.html#8759cad767": {
@@ -6411,7 +6570,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102524.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102525.html#c1e0142bc9": {
@@ -6421,7 +6580,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102525.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102526.html#25fc07c579": {
@@ -6431,7 +6590,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102526.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102527.html#a7eacc2e1b": {
@@ -6441,7 +6600,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102527.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102528.html#660534e88e": {
@@ -6451,7 +6610,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102528.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102529.html#b97720643b": {
@@ -6461,8 +6620,18 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102529.html",
    "start": "2026-11-18",
    "deadline": "2026-12-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19"
+  },
+  "https://www.pref.iwate.jp/public_comment/1097882/1102688.html#2c7b67c021": {
+   "id": "960b9aa69e",
+   "pref": "岩手県",
+   "title": "岩手県住宅マスタープラン(岩手県住生活基本計画)(素案)についての意見募集",
+   "url": "https://www.pref.iwate.jp/public_comment/1097882/1102688.html",
+   "start": "2026-11-06",
+   "deadline": "2026-12-07",
+   "checked": "2026-12-08",
+   "first_seen": "2026-10-28"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102511.html#d7e93d8729": {
    "id": "8408b49c58",
@@ -6471,7 +6640,7 @@
    "url": "https://www.pref.iwate.jp/public_comment/1097882/1102511.html",
    "start": "2026-10-30",
    "deadline": "2026-11-30",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-31"
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1103925.html": {
@@ -6508,46 +6677,6 @@
     ],
     "howto": "郵送(手紙、ハガキ)、ファクス、電子メールにより、下記のあて先にお送りください。\n様式は自由ですが、「記入用紙」を参考までに用意しておりますので、御活用ください。\n(御意見には、「住所」「名前」を必ず御記入ください)",
     "contact": "農林水産部 林業振興課 林業・木材担当\n〒020-8570 岩手県盛岡市内丸10-1\n電話番号:019-629-5774 ファクス番号:019-629-5779\nお問い合わせは専用フォームをご利用ください。"
-   }
-  },
-  "https://www.pref.iwate.jp/public_comment/1097882/1103894.html": {
-   "id": "2cafa98d0a",
-   "pref": "岩手県",
-   "title": "岩手県AX/DX推進計画(仮称)(素案)に対する意見募集について",
-   "url": "https://www.pref.iwate.jp/public_comment/1097882/1103894.html",
-   "start": "2026-12-09",
-   "deadline": "2027-01-08",
-   "checked": "2026-12-07",
-   "first_seen": "2026-12-07",
-   "detail": {
-    "files": [
-     {
-      "name": "意見募集要項",
-      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/894/yoko.pdf"
-     },
-     {
-      "name": "AX／DX推進計画（仮称）（素案）",
-      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/894/honbun_1201.pdf"
-     },
-     {
-      "name": "AX／DX推進計画（仮称）（素案）【概要版】",
-      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/894/gaiyo_1201.pdf"
-     },
-     {
-      "name": "意見参考様式",
-      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/894/kinyu.docx"
-     },
-     {
-      "name": "AX／DX推進計画（仮称）（素案）_やさしい版",
-      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/894/yasashi.pdf"
-     },
-     {
-      "name": "意見記入用紙【やさしい版】",
-      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/894/kinyu_yasashi.docx"
-     }
-    ],
-    "howto": "郵送(封書、はがき)、ファクス又は電子メールにより、下記の宛先にお送りください。\n御意見には、「住所」及び「氏名」を御記入ください。\n様式は自由ですが、参考様式を用意しておりますので、御活用ください。",
-    "contact": "ふるさと振興部 科学・情報政策室 デジタル推進担当\n〒020-8570 岩手県盛岡市内丸10-1\n電話番号:019-629-5313 ファクス:019-629-5766\nお問い合わせは専用フォームをご利用ください。"
    }
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1103427.html": {
@@ -6788,46 +6917,6 @@
     ],
     "howto": "郵送(手紙、ハガキ)、ファクス、電子メールにより、下記のあて先にお送りください。\n注 様式は自由ですが、「参考様式」を用意しておりますので、御活用ください。\n注 御意見には、「住所」「名前」を必ず御記入ください。",
     "contact": "総務部 税務課 電子システム担当\n〒020-8570 岩手県盛岡市内丸10-1\n電話番号:019-629-5141 ファクス番号:019-629-5149\nお問い合わせは専用フォームをご利用ください。"
-   }
-  },
-  "https://www.pref.iwate.jp/public_comment/1097882/1102688.html": {
-   "id": "730d8da249",
-   "pref": "岩手県",
-   "title": "岩手県住宅マスタープラン(岩手県住生活基本計画)(素案)についての意見募集",
-   "url": "https://www.pref.iwate.jp/public_comment/1097882/1102688.html",
-   "start": "2026-11-06",
-   "deadline": "2026-12-07",
-   "checked": "2026-12-07",
-   "first_seen": "2026-10-28",
-   "detail": {
-    "files": [
-     {
-      "name": "意見募集要項",
-      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/688/youkou.pdf"
-     },
-     {
-      "name": "岩手県住宅マスタープラン(岩手県住生活基本計画）（素案）【概要版】",
-      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/688/gaiyou.pdf"
-     },
-     {
-      "name": "岩手県住宅マスタープラン(岩手県住生活基本計画）（素案）【本文】",
-      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/688/honbun.pdf"
-     },
-     {
-      "name": "意見記入様式",
-      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/688/yousiki.docx"
-     },
-     {
-      "name": "岩手県住宅マスタープラン(岩手県住生活基本計画）（素案）の概要【やさしい版】",
-      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/688/yasasii.pdf"
-     },
-     {
-      "name": "回答用紙【やさしい版】",
-      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/688/kaitou.docx"
-     }
-    ],
-    "howto": "1.郵送(手紙、ハガキ)、ファクス、電子メールにより、下記のあて先にお送りください。",
-    "contact": "県土整備部 建築住宅課 住宅計画担当\n〒020-8570 岩手県盛岡市内丸10-1\n電話番号:019-629-5934 ファクス番号:019-651-4160\nお問い合わせは専用フォームをご利用ください。"
    }
   },
   "https://www.pref.iwate.jp/public_comment/1097882/1102659.html": {
@@ -7126,6 +7215,46 @@
     "contact": "環境生活部 自然保護課 野生生物担当\n〒020-8570 岩手県盛岡市内丸10-1\n電話番号:019-629-5371 ファクス番号:019-629-5379\nお問い合わせは専用フォームをご利用ください。"
    }
   },
+  "https://www.pref.iwate.jp/public_comment/1097882/1102688.html": {
+   "id": "730d8da249",
+   "pref": "岩手県",
+   "title": "岩手県住宅マスタープラン(岩手県住生活基本計画)(素案)についての意見募集",
+   "url": "https://www.pref.iwate.jp/public_comment/1097882/1102688.html",
+   "start": "2026-11-06",
+   "deadline": "2026-12-07",
+   "checked": "2026-12-07",
+   "first_seen": "2026-10-28",
+   "detail": {
+    "files": [
+     {
+      "name": "意見募集要項",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/688/youkou.pdf"
+     },
+     {
+      "name": "岩手県住宅マスタープラン(岩手県住生活基本計画）（素案）【概要版】",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/688/gaiyou.pdf"
+     },
+     {
+      "name": "岩手県住宅マスタープラン(岩手県住生活基本計画）（素案）【本文】",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/688/honbun.pdf"
+     },
+     {
+      "name": "意見記入様式",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/688/yousiki.docx"
+     },
+     {
+      "name": "岩手県住宅マスタープラン(岩手県住生活基本計画）（素案）の概要【やさしい版】",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/688/yasasii.pdf"
+     },
+     {
+      "name": "回答用紙【やさしい版】",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/688/kaitou.docx"
+     }
+    ],
+    "howto": "1.郵送(手紙、ハガキ)、ファクス、電子メールにより、下記のあて先にお送りください。",
+    "contact": "県土整備部 建築住宅課 住宅計画担当\n〒020-8570 岩手県盛岡市内丸10-1\n電話番号:019-629-5934 ファクス番号:019-651-4160\nお問い合わせは専用フォームをご利用ください。"
+   }
+  },
   "https://www.pref.iwate.jp/public_comment/1097882/1102511.html": {
    "id": "0f354e5eaf",
    "pref": "岩手県",
@@ -7152,6 +7281,56 @@
     ],
     "howto": "郵便、ファクシミリ、電子メールにより、下記の提出先にお送りください。なお、電話での御意見はお受けできませんので御注意ください。\n様式は自由です。",
     "contact": "農林水産部 森林整備課 計画担当\n〒020-8570 岩手県盛岡市内丸10-1\n電話番号:019-629-5782 ファクス番号:019-629-5794\nお問い合わせは専用フォームをご利用ください。"
+   }
+  },
+  "https://www.pref.iwate.jp/public_comment/1097882/1103894.html#94b3d06768": {
+   "id": "545b60d41c",
+   "pref": "岩手県",
+   "title": "岩手県AX/DX推進計画(仮称)(素案)に対する意見募集について",
+   "url": "https://www.pref.iwate.jp/public_comment/1097882/1103894.html",
+   "start": "2026-12-09",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-07",
+   "first_seen": "2026-12-07"
+  },
+  "https://www.pref.iwate.jp/public_comment/1097882/1103894.html": {
+   "id": "2cafa98d0a",
+   "pref": "岩手県",
+   "title": "岩手県AX/DX推進計画(仮称)(素案)に対する意見募集について",
+   "url": "https://www.pref.iwate.jp/public_comment/1097882/1103894.html",
+   "start": "2026-12-09",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-07",
+   "first_seen": "2026-12-07",
+   "detail": {
+    "files": [
+     {
+      "name": "意見募集要項",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/894/yoko.pdf"
+     },
+     {
+      "name": "AX／DX推進計画（仮称）（素案）",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/894/honbun_1201.pdf"
+     },
+     {
+      "name": "AX／DX推進計画（仮称）（素案）【概要版】",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/894/gaiyo_1201.pdf"
+     },
+     {
+      "name": "意見参考様式",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/894/kinyu.docx"
+     },
+     {
+      "name": "AX／DX推進計画（仮称）（素案）_やさしい版",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/894/yasashi.pdf"
+     },
+     {
+      "name": "意見記入用紙【やさしい版】",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/103/894/kinyu_yasashi.docx"
+     }
+    ],
+    "howto": "郵送(封書、はがき)、ファクス又は電子メールにより、下記の宛先にお送りください。\n御意見には、「住所」及び「氏名」を御記入ください。\n様式は自由ですが、参考様式を用意しておりますので、御活用ください。",
+    "contact": "ふるさと振興部 科学・情報政策室 デジタル推進担当\n〒020-8570 岩手県盛岡市内丸10-1\n電話番号:019-629-5313 ファクス:019-629-5766\nお問い合わせは専用フォームをご利用ください。"
    }
   },
   "https://www.pref.miyagi.jp/life/sub/11/index.html": {
@@ -7181,7 +7360,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/kasen/kyukita_kasenseibikeikaku_pubcome.html",
    "start": "2026-11-12",
    "deadline": "2026-12-11",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-14"
   },
   "https://www.pref.miyagi.jp/soshiki/syoufuku/r8syougaikeikaku-ikenbosyu.html#10fd885fdd": {
@@ -7191,7 +7370,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/syoufuku/r8syougaikeikaku-ikenbosyu.html",
    "start": "2026-11-27",
    "deadline": "2026-12-26",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-28"
   },
   "https://www.pref.miyagi.jp/soshiki/souzou/pabukomer8.html#42501c4691": {
@@ -7201,7 +7380,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/souzou/pabukomer8.html",
    "start": "2026-11-27",
    "deadline": "2026-12-28",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-28"
   },
   "https://www.pref.miyagi.jp/soshiki/iryou/iryoukeikaku/8zityuukannpabukome.html#d5bd04369a": {
@@ -7211,7 +7390,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/iryou/iryoukeikaku/8zityuukannpabukome.html",
    "start": "2026-12-04",
    "deadline": "2027-01-04",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-07"
   },
   "https://www.pref.miyagi.jp/soshiki/kasen/sendaiwannenganpabukome.html#c1cf0f6967": {
@@ -7221,7 +7400,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/kasen/sendaiwannenganpabukome.html",
    "start": "2026-08-10",
    "deadline": "2026-09-10",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.miyagi.jp/soshiki/kasen/sanrikuminamienganpabukome.html#37a067ca34": {
@@ -7231,7 +7410,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/kasen/sanrikuminamienganpabukome.html",
    "start": "2026-08-10",
    "deadline": "2026-09-10",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.miyagi.jp/site/myu/pc2026.html#cbc799199f": {
@@ -7241,7 +7420,7 @@
    "url": "https://www.pref.miyagi.jp/site/myu/pc2026.html",
    "start": "2026-09-10",
    "deadline": "2026-10-09",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.miyagi.jp/site/kengikai/public_comment_20260918.html#1fc177e881": {
@@ -7251,7 +7430,7 @@
    "url": "https://www.pref.miyagi.jp/site/kengikai/public_comment_20260918.html",
    "start": "2026-09-18",
    "deadline": "2026-10-16",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.miyagi.jp/soshiki/kankyo-s/kihonkeikaku5-public-comment.html#38f720b865": {
@@ -7261,7 +7440,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/kankyo-s/kihonkeikaku5-public-comment.html",
    "start": "2026-10-05",
    "deadline": "2026-11-04",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-06"
   },
   "https://www.pref.miyagi.jp/soshiki/sanzin/12syokunou-plan/pabucome.html#97d66fae26": {
@@ -7271,7 +7450,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/sanzin/12syokunou-plan/pabucome.html",
    "start": "2026-10-06",
    "deadline": "2026-11-05",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-06"
   },
   "https://www.pref.miyagi.jp/soshiki/sinkou/tikatsu-sanson/sansonhousin.html#db94881a6d": {
@@ -7281,7 +7460,7 @@
    "url": "https://www.pref.miyagi.jp/soshiki/sinkou/tikatsu-sanson/sansonhousin.html",
    "start": "2026-10-23",
    "deadline": "2026-11-22",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-24"
   },
   "https://www.pref.miyagi.jp/soshiki/kasen/kyukita_kasenseibikeikaku_pubcome.html": {
@@ -7687,7 +7866,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-23",
    "list": true
   },
@@ -7698,28 +7877,28 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/100200",
    "start": "2026-11-17",
    "deadline": "2026-12-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-17"
   },
-  "https://www.pref.akita.lg.jp/pages/archive/390#bd1fc80687": {
-   "id": "bc8d28fb46",
+  "https://www.pref.akita.lg.jp/pages/archive/100803#bd1fc80687": {
+   "id": "d7b490c458",
    "pref": "秋田県",
    "title": "秋田県一時保護委託者の登録等に関する基準を定める条例(案)",
-   "url": "https://www.pref.akita.lg.jp/pages/archive/390",
+   "url": "https://www.pref.akita.lg.jp/pages/archive/100803",
    "start": "2026-12-04",
    "deadline": "2027-01-05",
-   "checked": "2026-12-07",
-   "first_seen": "2026-11-25"
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08"
   },
-  "https://www.pref.akita.lg.jp/pages/archive/390#ac73fe77ae": {
-   "id": "39fce259f7",
+  "https://www.pref.akita.lg.jp/pages/archive/100977#ac73fe77ae": {
+   "id": "87b946c353",
    "pref": "秋田県",
    "title": "秋田県防災基本条例(仮称)素案",
-   "url": "https://www.pref.akita.lg.jp/pages/archive/390",
+   "url": "https://www.pref.akita.lg.jp/pages/archive/100977",
    "start": "2026-12-08",
    "deadline": "2027-01-08",
-   "checked": "2026-12-07",
-   "first_seen": "2026-11-27"
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#be15e9e525": {
    "id": "b6ce2a6f31",
@@ -7728,7 +7907,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-11",
    "deadline": "2027-01-12",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-20"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#20a2f012ef": {
@@ -7738,7 +7917,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-11",
    "deadline": "2027-01-12",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-20"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#b8fa7b10df": {
@@ -7748,7 +7927,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-11",
    "deadline": "2027-01-12",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-21"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#0470c7e995": {
@@ -7758,7 +7937,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-11",
    "deadline": "2027-01-12",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-21"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#9c2e015cef": {
@@ -7768,7 +7947,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-11",
    "deadline": "2027-01-12",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-23"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#d0421b7b0b": {
@@ -7778,7 +7957,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-11",
    "deadline": "2027-01-12",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-23"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#6ef18fd636": {
@@ -7788,7 +7967,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-11",
    "deadline": "2027-01-12",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-24"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#987af2ce81": {
@@ -7798,7 +7977,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-14",
    "deadline": "2027-01-14",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-05"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#767aef9904": {
@@ -7808,7 +7987,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-15",
    "deadline": "2027-01-16",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-27"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#047ecff40d": {
@@ -7818,7 +7997,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-16",
    "deadline": "2027-01-15",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-03"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#a36a6600e7": {
@@ -7828,7 +8007,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-18",
    "deadline": "2027-01-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-24"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#4c56e66b72": {
@@ -7838,7 +8017,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-18",
    "deadline": "2027-01-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-24"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#4e4a183271": {
@@ -7848,8 +8027,18 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-18",
    "deadline": "2027-01-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-07"
+  },
+  "https://www.pref.akita.lg.jp/pages/archive/390#437719f76d": {
+   "id": "2530828919",
+   "pref": "秋田県",
+   "title": "秋田県高等学校教育改革実行計画(素案)",
+   "url": "https://www.pref.akita.lg.jp/pages/archive/390",
+   "start": "2026-12-21",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#ab827cadbe": {
    "id": "44fb1bc7ae",
@@ -7858,7 +8047,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/390",
    "start": "2026-12-22",
    "deadline": "2027-01-23",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-24"
   },
   "https://www.pref.akita.lg.jp/pages/archive/100200": {
@@ -7868,7 +8057,7 @@
    "url": "https://www.pref.akita.lg.jp/pages/archive/100200",
    "start": "2026-11-17",
    "deadline": "2026-12-18",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-17",
    "detail": {
     "files": [
@@ -7895,6 +8084,74 @@
     ],
     "howto": "郵送、ファクシミリ、電子メール、入力フォームのいずれかの方法により提出してください。\nhttps://docs.google.com/forms/d/e/1FAIpQLSegHq5HMHHPI_3CpTBpzqNZg1HrsJPn6qwbjqt0kVoyV2PefA/viewform?usp=publish-editor",
     "contact": "建設部 河川砂防課\nTEL:018-860-2511\nFAX:018-860-3809\nE-mail:r-kikaku@mail2.pref.akita.lg.jp"
+   }
+  },
+  "https://www.pref.akita.lg.jp/pages/archive/100803": {
+   "id": "dd5b7a93c0",
+   "pref": "秋田県",
+   "title": "秋田県一時保護委託者の登録等に関する基準を定める条例(案)",
+   "url": "https://www.pref.akita.lg.jp/pages/archive/100803",
+   "start": "2026-12-04",
+   "deadline": "2027-01-05",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "detail": {
+    "files": [
+     {
+      "name": "「秋田県一時保護委託者の登録等に関する基準を定める条例（案）」に関する意見募集について [54KB]",
+      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000100803_00/01_意見募集について (1).pdf"
+     },
+     {
+      "name": "「秋田県一時保護委託者の登録等に関する基準を定める条例（案）」の概要 [63KB]",
+      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000100803_00/02_%E6%9D%A1%E4%BE%8B%EF%BC%88%E6%A1%88%EF%BC%89%E3%81%AE%E6%A6%82%E8%A6%81.pdf"
+     },
+     {
+      "name": "別添：基準府令（官報の写し） [146KB]",
+      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000100803_00/03_%E5%88%A5%E6%B7%BB%EF%BC%9A%E5%9F%BA%E6%BA%96%E5%BA%9C%E4%BB%A4%EF%BC%88%E5%AE%98%E5%A0%B1%E3%81%AE%E5%86%99%E3%81%97%EF%BC%89.pdf"
+     },
+     {
+      "name": "意見書様式（Word形式） [12KB]",
+      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000100803_00/04_%E6%84%8F%E8%A6%8B%E6%9B%B8%E6%A7%98%E5%BC%8F.docx"
+     },
+     {
+      "name": "意見書様式（PDF形式） [24KB]",
+      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000100803_00/04_%E6%84%8F%E8%A6%8B%E6%9B%B8%E6%A7%98%E5%BC%8F.pdf"
+     }
+    ],
+    "howto": "郵便、ファクシミリ、電子メール、入力フォームのいずれかの方法により提出してください。\n・入力フォーム",
+    "contact": "健康福祉部 地域・家庭福祉課\nTEL:018-860-1342\nFAX:018-860-3844\nE-mail:chifuku@pref.akita.lg.jp"
+   }
+  },
+  "https://www.pref.akita.lg.jp/pages/archive/100977": {
+   "id": "2fff096a1c",
+   "pref": "秋田県",
+   "title": "秋田県防災基本条例(仮称)素案",
+   "url": "https://www.pref.akita.lg.jp/pages/archive/100977",
+   "start": "2026-12-08",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "detail": {
+    "files": [
+     {
+      "name": "秋田県防災基本条例（仮称）素案関する意見募集（パブリックコメント）の実施について [103KB]",
+      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000100977_00/01意見募集の実施について.pdf"
+     },
+     {
+      "name": "秋田県防災基本条例（仮称）素案の概要.pdf [55KB]",
+      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000100977_00/02秋田県防災基本条例（仮称）素案の概要.pdf"
+     },
+     {
+      "name": "秋田県防災基本条例（仮称）素案 [269KB]",
+      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000100977_00/03秋田県防災基本条例（仮称）素案.pdf"
+     },
+     {
+      "name": "意見書様式.docx [19KB]",
+      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000100977_00/04意見書様式.docx"
+     }
+    ],
+    "howto": "郵便、ファクシミリ又は電子メールのいずれかの方法により提出してください。(意見書様式をダウンロードしてください。)",
+    "contact": "総務部 総合防災課\nTEL:018-860-4505\nFAX:018-824-1190\nE-mail:bousai@pref.akita.lg.jp"
    }
   },
   "https://www.pref.akita.lg.jp/pages/archive/94625": {
@@ -7946,6 +8203,26 @@
    "deadline": null,
    "checked": "2026-12-07",
    "first_seen": "2026-12-07"
+  },
+  "https://www.pref.akita.lg.jp/pages/archive/390#bd1fc80687": {
+   "id": "bc8d28fb46",
+   "pref": "秋田県",
+   "title": "秋田県一時保護委託者の登録等に関する基準を定める条例(案)",
+   "url": "https://www.pref.akita.lg.jp/pages/archive/390",
+   "start": "2026-12-04",
+   "deadline": "2027-01-05",
+   "checked": "2026-12-07",
+   "first_seen": "2026-11-25"
+  },
+  "https://www.pref.akita.lg.jp/pages/archive/390#ac73fe77ae": {
+   "id": "39fce259f7",
+   "pref": "秋田県",
+   "title": "秋田県防災基本条例(仮称)素案",
+   "url": "https://www.pref.akita.lg.jp/pages/archive/390",
+   "start": "2026-12-08",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-07",
+   "first_seen": "2026-11-27"
   },
   "https://www.pref.akita.lg.jp/pages/archive/390#d4269f7689": {
    "id": "eea6789c2f",
@@ -8132,7 +8409,7 @@
    "url": "http://www.pref.fukushima.jp/sec/16005d/kotsuanzenkeikaku12.html",
    "start": "2026-08-28",
    "deadline": "2026-10-22",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-07"
   },
   "https://www.pref.fukushima.lg.jp/sec/01010e/koucho-public2026.html#b7fa44cfe3": {
@@ -8142,7 +8419,7 @@
    "url": "https://www.pref.fukushima.lg.jp/sec/01010e/koucho-public2026.html",
    "start": "2026-09-25",
    "deadline": "2026-10-15",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16"
   },
   "https://www.pref.fukushima.lg.jp/sec/01010e/koucho-public2026.html#d3a5891bc6": {
@@ -8152,7 +8429,7 @@
    "url": "https://www.pref.fukushima.lg.jp/sec/01010e/koucho-public2026.html",
    "start": "2026-10-23",
    "deadline": "2026-11-24",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-26"
   },
   "https://www.pref.fukushima.lg.jp/sec/32011a/chukan-minaoshi.html#9fe1cee7b7": {
@@ -8162,7 +8439,7 @@
    "url": "https://www.pref.fukushima.lg.jp/sec/32011a/chukan-minaoshi.html",
    "start": "2026-11-16",
    "deadline": "2026-12-15",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-16"
   },
   "https://www.pref.fukushima.lg.jp/sec/32021e/plan12.html#c10b45f7d9": {
@@ -8172,7 +8449,7 @@
    "url": "https://www.pref.fukushima.lg.jp/sec/32021e/plan12.html",
    "start": "2026-12-04",
    "deadline": "2027-01-04",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-04"
   },
   "https://www.pref.fukushima.lg.jp/sec/16035a/eia-jyourei-kaisei.html#784eace142": {
@@ -8182,7 +8459,7 @@
    "url": "https://www.pref.fukushima.lg.jp/sec/16035a/eia-jyourei-kaisei.html",
    "start": "2026-10-15",
    "deadline": "2026-11-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-15"
   },
   "https://www.pref.fukushima.lg.jp/sec/41025a/ryuuikitisui-soan.html": {
@@ -8244,7 +8521,7 @@
    "url": "https://www.pref.ibaraki.jp/hokenfukushi/seiei/suido/seiei/minpaku/pabukome.html",
    "start": "2026-11-17",
    "deadline": "2026-12-16",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-17"
   },
   "https://www.pref.ibaraki.jp/hokenfukushi/fukushi/jinken/jinkenkeikaku_publiccomment.html#0a4fb0a427": {
@@ -8254,7 +8531,7 @@
    "url": "https://www.pref.ibaraki.jp/hokenfukushi/fukushi/jinken/jinkenkeikaku_publiccomment.html",
    "start": "2026-11-18",
    "deadline": "2026-12-17",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-25"
   },
   "https://www.pref.ibaraki.jp/doboku/jutaku/kikaku/02jutakusesaku/juseikatsu/juseikatsukihon-kaitei2026.html#41e9217d29": {
@@ -8264,7 +8541,7 @@
    "url": "https://www.pref.ibaraki.jp/doboku/jutaku/kikaku/02jutakusesaku/juseikatsu/juseikatsukihon-kaitei2026.html",
    "start": "2026-11-25",
    "deadline": "2026-12-24",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-25"
   },
   "https://www.pref.ibaraki.jp/seikatsukankyo/gentai/kikaku/nuclear/bosai/01/ikenbosyuu.html#fe42da3c41": {
@@ -8274,7 +8551,7 @@
    "url": "https://www.pref.ibaraki.jp/seikatsukankyo/gentai/kikaku/nuclear/bosai/01/ikenbosyuu.html",
    "start": "2026-11-30",
    "deadline": "2027-01-08",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-30"
   },
   "https://www.pref.ibaraki.jp/seikatsukankyo/bousaikiki/bousai/chiikibousaikeikaku/2026publiccomment.html#a9168918ea": {
@@ -8284,7 +8561,7 @@
    "url": "https://www.pref.ibaraki.jp/seikatsukankyo/bousaikiki/bousai/chiikibousaikeikaku/2026publiccomment.html",
    "start": "2026-12-01",
    "deadline": "2027-01-09",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-01"
   },
   "https://www.pref.ibaraki.jp/shiru/kensei-sanka-iken/index.html": {
@@ -8304,7 +8581,7 @@
    "url": "https://www.pref.ibaraki.jp/hokenfukushi/seiei/suido/seiei/minpaku/pabukome.html",
    "start": "2026-11-17",
    "deadline": "2026-12-16",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-17",
    "detail": {
     "files": [
@@ -8432,7 +8709,7 @@
    "url": "https://www.pref.ibaraki.jp/seikatsukankyo/bousaikiki/bousai/chiikibousaikeikaku/2026publiccomment.html",
    "start": "2026-12-01",
    "deadline": "2027-01-09",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-01",
    "detail": {
     "files": [
@@ -8524,7 +8801,7 @@
    "url": "https://www.pref.tochigi.lg.jp/e05/welfare/shougaisha/sesaku/2026tochigikenizonsyoutaisakusuisinkeikaku-paburikku.html",
    "start": "2026-12-04",
    "deadline": "2027-01-04",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-04"
   },
   "https://www.pref.tochigi.lg.jp/c07/joseishien/2026joseishien4.html#f6f15478a1": {
@@ -8534,7 +8811,7 @@
    "url": "https://www.pref.tochigi.lg.jp/c07/joseishien/2026joseishien4.html",
    "start": "2026-11-20",
    "deadline": "2026-12-21",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-20"
   },
   "https://www.pref.tochigi.lg.jp/e09/pabukome_kokuhounneihousin.html#ae3f05fc4d": {
@@ -8544,7 +8821,7 @@
    "url": "https://www.pref.tochigi.lg.jp/e09/pabukome_kokuhounneihousin.html",
    "start": "2026-11-20",
    "deadline": "2026-12-21",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-20"
   },
   "https://www.pref.tochigi.lg.jp/d05/syokuhinnross/20261111public.html#bbf782256c": {
@@ -8554,7 +8831,7 @@
    "url": "https://www.pref.tochigi.lg.jp/d05/syokuhinnross/20261111public.html",
    "start": "2026-11-12",
    "deadline": "2026-12-11",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-12"
   },
   "https://www.pref.tochigi.lg.jp/e05/welfare/shougaisha/sesaku/2026tochigikenizonsyoutaisakusuisinkeikaku-paburikku.html": {
@@ -8564,7 +8841,7 @@
    "url": "https://www.pref.tochigi.lg.jp/e05/welfare/shougaisha/sesaku/2026tochigikenizonsyoutaisakusuisinkeikaku-paburikku.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-04",
    "list": true
   },
@@ -8575,7 +8852,7 @@
    "url": "https://www.pref.tochigi.lg.jp/c07/joseishien/2026joseishien4.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-29",
    "list": true
   },
@@ -8586,7 +8863,7 @@
    "url": "https://www.pref.tochigi.lg.jp/e09/pabukome_kokuhounneihousin.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-29",
    "list": true
   },
@@ -8597,7 +8874,7 @@
    "url": "https://www.pref.tochigi.lg.jp/d05/syokuhinnross/20261111public.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-29",
    "list": true
   },
@@ -8838,18 +9115,8 @@
    "url": "https://www.pref.gunma.jp/page/780603.html",
    "start": "2026-11-02",
    "deadline": "2026-12-01",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-02"
-  },
-  "https://www.pref.gunma.jp/page/783698.html#99484d878a": {
-   "id": "0a2390d64b",
-   "pref": "群馬県",
-   "title": "湯けむりぐんま温泉文化振興条例(案) 原案",
-   "url": "https://www.pref.gunma.jp/page/783698.html",
-   "start": "2026-11-21",
-   "deadline": "2026-11-30",
-   "checked": "2026-12-07",
-   "first_seen": "2026-11-21"
   },
   "https://www.pref.gunma.jp/page/784528.html#97c7f6cddf": {
    "id": "4c3f457afb",
@@ -8858,7 +9125,7 @@
    "url": "https://www.pref.gunma.jp/page/784528.html",
    "start": "2026-12-07",
    "deadline": "2027-01-08",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-07"
   },
   "https://www.pref.gunma.jp/page/784528.html": {
@@ -8900,7 +9167,7 @@
    "url": "https://www.pref.saitama.lg.jp/a0701/iryou-keikaku/comment-8th-2026.html",
    "start": "2026-11-10",
    "deadline": "2026-12-09",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.saitama.lg.jp/a0806/kankodukuri/daiyonki.html#c81b8a2408": {
@@ -8910,7 +9177,7 @@
    "url": "https://www.pref.saitama.lg.jp/a0806/kankodukuri/daiyonki.html",
    "start": "2026-11-20",
    "deadline": "2026-12-21",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-20"
   },
   "https://www.pref.saitama.lg.jp/a0508/koikiryokuchi/20261201kenminkomento.html#1ab6dc338c": {
@@ -8920,7 +9187,7 @@
    "url": "https://www.pref.saitama.lg.jp/a0508/koikiryokuchi/20261201kenminkomento.html",
    "start": "2026-12-01",
    "deadline": "2026-12-28",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-01"
   },
   "https://www.pref.saitama.lg.jp/a0508/seibututayousei/20261201kennminnkomennto2.html#094a3adcbd": {
@@ -8930,7 +9197,7 @@
    "url": "https://www.pref.saitama.lg.jp/a0508/seibututayousei/20261201kennminnkomennto2.html",
    "start": "2026-12-01",
    "deadline": "2026-12-28",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-01"
   },
   "https://www.pref.saitama.lg.jp/f2219/r7miryokuhoushin/dai1kijisshihousakuan.html#94ff14ac96": {
@@ -8940,7 +9207,7 @@
    "url": "https://www.pref.saitama.lg.jp/f2219/r7miryokuhoushin/dai1kijisshihousakuan.html",
    "start": "2026-12-04",
    "deadline": "2027-01-08",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-04"
   },
   "https://www.pref.saitama.lg.jp/c1301/90a00-5kanen/dai6ji_kennkome.html#4abb5fbee4": {
@@ -8950,7 +9217,7 @@
    "url": "https://www.pref.saitama.lg.jp/c1301/90a00-5kanen/dai6ji_kennkome.html",
    "start": "2026-12-04",
    "deadline": "2027-01-07",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-04"
   },
   "https://www.pref.saitama.lg.jp/a0301/kenminc/index.html": {
@@ -9176,7 +9443,7 @@
    "url": "https://www.pref.saitama.lg.jp/a0701/iryou-keikaku/comment-8th-2026.html",
    "start": "2026-11-10",
    "deadline": "2026-12-09",
-   "checked": "2026-12-03",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19",
    "detail": {
     "files": [
@@ -9236,7 +9503,7 @@
    "url": "https://www.pref.saitama.lg.jp/a0508/koikiryokuchi/20261201kenminkomento.html",
    "start": "2026-12-01",
    "deadline": "2026-12-28",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-01",
    "detail": {
     "files": [
@@ -9268,7 +9535,7 @@
    "url": "https://www.pref.saitama.lg.jp/a0508/seibututayousei/20261201kennminnkomennto2.html",
    "start": "2026-12-01",
    "deadline": "2026-12-28",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-01",
    "detail": {
     "files": [
@@ -9452,7 +9719,7 @@
    "url": "https://www.pref.chiba.lg.jp/bousaik/iken/2026/kokuhokeikaku.html",
    "start": null,
    "deadline": "2026-12-11",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-17",
    "detail": {
     "files": [
@@ -9561,38 +9828,6 @@
     "contact": "所属課室:環境生活部水質保全課湖沼浄化対策班\n電話番号:043-223-3821\nファックス番号:043-222-8044\n2:ふつう"
    }
   },
-  "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/koukikeikaku.html": {
-   "id": "b98a15d899",
-   "pref": "千葉県",
-   "title": "第3次千葉県特別支援教育推進基本計画中間評価及び後期計画(案)に関する意見募集について",
-   "url": "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/koukikeikaku.html",
-   "start": null,
-   "deadline": "2026-12-07",
-   "checked": "2026-12-07",
-   "first_seen": "2026-11-10",
-   "detail": {
-    "files": [
-     {
-      "name": "第3次千葉県特別支援教育推進基本計画中間評価及び後期計画(案)",
-      "url": "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/documents/an.pdf"
-     },
-     {
-      "name": "第3次千葉県特別支援教育推進基本計画中間評価及び後期計画(案)【概要】",
-      "url": "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/documents/gaiyou.pdf"
-     },
-     {
-      "name": "様式（ワード：34KB）",
-      "url": "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/documents/youshiki.doc"
-     },
-     {
-      "name": "様式",
-      "url": "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/documents/youshiki.pdf"
-     }
-    ],
-    "howto": "",
-    "contact": "所属課室:教育振興部特別支援教育課\n電話番号:0120-23-1008\nファックス番号:043-221-1158\n2:ふつう"
-   }
-  },
   "https://www.pref.chiba.lg.jp/suisan/iken/r8/yuugyosyobunkijun.html": {
    "id": "7687bd8a71",
    "pref": "千葉県",
@@ -9600,7 +9835,7 @@
    "url": "https://www.pref.chiba.lg.jp/suisan/iken/r8/yuugyosyobunkijun.html",
    "start": null,
    "deadline": "2026-12-08",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-09",
    "detail": {
     "files": [
@@ -9671,6 +9906,38 @@
     ],
     "howto": "別紙の意見提出様式(様式PDF(PDF:108.5KB)、様式ワード(ワード:21.9KB))に御記入の上、千葉県総合企画部政策企画課政策室まで、原則、下記のいずれかの方法により提出してください。\nまた、御意見を御提出いただく際、題名は「千葉県地域産業成長プランの変更原案に関する意見」としてください。\nなお、提出意見は、日本語を使用してください。\n下記方法による意見提出が困難な場合は、ホームページ下部のお問い合わせ先まで、個別にお問い合わせください。\n(1)電子メールを使用する場合\n電子メールアドレス:seisui01(アットマーク)mz.pref.chiba.lg.jp 千葉県総合企画部政策企画課政策室宛て\n※(アットマーク)を@に変更して送信してください。\n※特定電子メールの送信の適正化等に関する法律に基づき、上記の電子メールアドレスへの広告宣伝メールの送信を拒否いたします。\n(2)郵送する場合\n〒260-8667(住所記載不要)千葉市中央区市場町1-1",
     "contact": "所属課室:総合企画部政策企画課政策室\n電話番号:043-223-2483\nファックス番号:043-225-4467\nホーム > 県政情報・統計 > 組織・行財政 > 計画と評価 > 地域産業成長プラン > 千葉県地域産業成長プランの変更原案に関する意見募集について\n最近閲覧したページ 機能の説明\nこのホームページ(ウェブサイト)について\nリンク・著作権・プライバシー・免責事項等\nサイト運営の考え方"
+   }
+  },
+  "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/koukikeikaku.html": {
+   "id": "b98a15d899",
+   "pref": "千葉県",
+   "title": "第3次千葉県特別支援教育推進基本計画中間評価及び後期計画(案)に関する意見募集について",
+   "url": "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/koukikeikaku.html",
+   "start": null,
+   "deadline": "2026-12-07",
+   "checked": "2026-12-07",
+   "first_seen": "2026-11-10",
+   "detail": {
+    "files": [
+     {
+      "name": "第3次千葉県特別支援教育推進基本計画中間評価及び後期計画(案)",
+      "url": "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/documents/an.pdf"
+     },
+     {
+      "name": "第3次千葉県特別支援教育推進基本計画中間評価及び後期計画(案)【概要】",
+      "url": "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/documents/gaiyou.pdf"
+     },
+     {
+      "name": "様式（ワード：34KB）",
+      "url": "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/documents/youshiki.doc"
+     },
+     {
+      "name": "様式",
+      "url": "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/documents/youshiki.pdf"
+     }
+    ],
+    "howto": "",
+    "contact": "所属課室:教育振興部特別支援教育課\n電話番号:0120-23-1008\nファックス番号:043-221-1158\n2:ふつう"
    }
   },
   "https://www.pref.chiba.lg.jp/jinji/ninyou/iken/2026/ninyokisoku-kaisei.html": {
@@ -10030,7 +10297,7 @@
    "url": "https://www.pref.chiba.lg.jp/shigen/iken/2026/kouikikakeikaku-iken.html",
    "start": "2026-11-27",
    "deadline": "2026-12-28",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-28"
   },
   "https://www.pref.chiba.lg.jp/bousaik/iken/2026/kokuhokeikaku.html#8bf7142721": {
@@ -10040,7 +10307,7 @@
    "url": "https://www.pref.chiba.lg.jp/bousaik/iken/2026/kokuhokeikaku.html",
    "start": "2026-11-16",
    "deadline": "2026-12-11",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-17"
   },
   "https://www.pref.chiba.lg.jp/seisaku/iken/2026/sangyouseityouplan2.html#61672309f9": {
@@ -10050,7 +10317,7 @@
    "url": "https://www.pref.chiba.lg.jp/seisaku/iken/2026/sangyouseityouplan2.html",
    "start": "2026-11-13",
    "deadline": "2026-11-30",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-13"
   },
   "https://www.pref.chiba.lg.jp/suisan/iken/r8/teguri3.html#4eb983bb2f": {
@@ -10060,7 +10327,7 @@
    "url": "https://www.pref.chiba.lg.jp/suisan/iken/r8/teguri3.html",
    "start": "2026-11-12",
    "deadline": "2026-12-11",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-12"
   },
   "https://www.pref.chiba.lg.jp/seihou/iken/r8/koueki-ikenboshuu.html#701cb6c169": {
@@ -10070,7 +10337,7 @@
    "url": "https://www.pref.chiba.lg.jp/seihou/iken/r8/koueki-ikenboshuu.html",
    "start": "2026-10-22",
    "deadline": "2026-11-21",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-22"
   },
   "https://www.pref.chiba.lg.jp/seihou/iken/r8/ikenboshuu-shintaku.html#e9e24de736": {
@@ -10080,7 +10347,7 @@
    "url": "https://www.pref.chiba.lg.jp/seihou/iken/r8/ikenboshuu-shintaku.html",
    "start": "2026-10-22",
    "deadline": "2026-11-20",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-22"
   },
   "https://www.pref.chiba.lg.jp/hoken/iken/2026/tyuukanminaosi.html#eac9abbc8b": {
@@ -10090,7 +10357,7 @@
    "url": "https://www.pref.chiba.lg.jp/hoken/iken/2026/tyuukanminaosi.html",
    "start": "2026-10-16",
    "deadline": "2026-11-16",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-17"
   },
   "https://www.pref.chiba.lg.jp/shinrin/iken/r8/r8syubyoukaisei.html#6c0e767d4e": {
@@ -10100,7 +10367,7 @@
    "url": "https://www.pref.chiba.lg.jp/shinrin/iken/r8/r8syubyoukaisei.html",
    "start": "2026-10-15",
    "deadline": "2026-11-16",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-15"
   },
   "https://www.pref.chiba.lg.jp/suisan/iken/r8/baikago.html#1870ebb70c": {
@@ -10110,7 +10377,7 @@
    "url": "https://www.pref.chiba.lg.jp/suisan/iken/r8/baikago.html",
    "start": "2026-10-02",
    "deadline": "2026-11-02",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-02"
   },
   "https://www.pref.chiba.lg.jp/seihou/iken/r8/koubunshokanri.html#f6ad60ae6a": {
@@ -10120,7 +10387,7 @@
    "url": "https://www.pref.chiba.lg.jp/seihou/iken/r8/koubunshokanri.html",
    "start": "2026-08-24",
    "deadline": "2026-09-24",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/ontai/iken/2026/jorei.html#f6f6cd4be2": {
@@ -10130,7 +10397,7 @@
    "url": "https://www.pref.chiba.lg.jp/ontai/iken/2026/jorei.html",
    "start": "2026-08-24",
    "deadline": "2026-09-24",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/suiho/iken/r8/shidouyoukouiken2026.html#ff4f3f5880": {
@@ -10140,7 +10407,7 @@
    "url": "https://www.pref.chiba.lg.jp/suiho/iken/r8/shidouyoukouiken2026.html",
    "start": "2026-09-01",
    "deadline": "2026-11-02",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/suisan/iken/r8/kajiki.html#27e589b598": {
@@ -10150,7 +10417,7 @@
    "url": "https://www.pref.chiba.lg.jp/suisan/iken/r8/kajiki.html",
    "start": "2026-08-14",
    "deadline": "2026-10-28",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/juutaku/iken/2026/iken.html#2a104bc57c": {
@@ -10160,7 +10427,7 @@
    "url": "https://www.pref.chiba.lg.jp/juutaku/iken/2026/iken.html",
    "start": "2026-09-01",
    "deadline": "2026-10-14",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/kankou/iken/2026/shukuhakuzeiseido.html#9bf0c83c6e": {
@@ -10170,7 +10437,7 @@
    "url": "https://www.pref.chiba.lg.jp/kankou/iken/2026/shukuhakuzeiseido.html",
    "start": "2026-06-26",
    "deadline": "2026-10-09",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/gakuji/iken/2026/ikennkoubo2026.html#5ffc2cfb9a": {
@@ -10180,7 +10447,7 @@
    "url": "https://www.pref.chiba.lg.jp/gakuji/iken/2026/ikennkoubo2026.html",
    "start": "2026-07-27",
    "deadline": "2026-10-01",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/suisan/iken/r8/kaikugyojyoukeikaku.html#2c259014f0": {
@@ -10190,7 +10457,7 @@
    "url": "https://www.pref.chiba.lg.jp/suisan/iken/r8/kaikugyojyoukeikaku.html",
    "start": "2026-07-21",
    "deadline": "2026-09-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/gyoshigen/iken/2026/r8-unagi.html#77a06d4ece": {
@@ -10200,7 +10467,7 @@
    "url": "https://www.pref.chiba.lg.jp/gyoshigen/iken/2026/r8-unagi.html",
    "start": "2026-07-15",
    "deadline": "2026-09-11",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/suisan/iken/r8/itabiki.html#adaa2748e8": {
@@ -10210,7 +10477,7 @@
    "url": "https://www.pref.chiba.lg.jp/suisan/iken/r8/itabiki.html",
    "start": "2026-05-25",
    "deadline": "2026-09-09",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/kouen/iken/2026/kisokukaisei.html": {
@@ -10844,7 +11111,7 @@
    "url": "https://www.pref.chiba.lg.jp/kenchiku/iken/r07/mana4-bosyuu.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28",
    "list": true
   },
@@ -11575,7 +11842,7 @@
    "url": "https://www.pref.chiba.lg.jp/suisan/iken/r8/baikago.html",
    "start": "2026-10-02",
    "deadline": "2026-11-02",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-02"
   },
   "https://www.pref.chiba.lg.jp/seihou/iken/r8/koueki-ikenboshuu.html#2df4d28cb4": {
@@ -11585,7 +11852,7 @@
    "url": "https://www.pref.chiba.lg.jp/seihou/iken/r8/koueki-ikenboshuu.html",
    "start": "2026-10-22",
    "deadline": "2026-11-20",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-22"
   },
   "https://www.pref.chiba.lg.jp/kyouiku/taiiku/iken/2026/bukatudoutiikitennkai.html#a8e5d0a70b": {
@@ -11595,7 +11862,7 @@
    "url": "https://www.pref.chiba.lg.jp/kyouiku/taiiku/iken/2026/bukatudoutiikitennkai.html",
    "start": "2026-09-18",
    "deadline": "2026-10-19",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/koukikeikaku.html#3b3e48517f": {
@@ -11605,7 +11872,7 @@
    "url": "https://www.pref.chiba.lg.jp/kyouiku/shien/iken/2026/koukikeikaku.html",
    "start": "2026-11-09",
    "deadline": "2026-12-07",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-10"
   },
   "https://www.my.metro.tokyo.lg.jp/w/000-20261126-281736146": {
@@ -11640,7 +11907,7 @@
    "url": "https://www.fukushi.metro.tokyo.lg.jp/information/press/2026/10/102101",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-22",
    "list": true
   },
@@ -11651,7 +11918,7 @@
    "url": "https://www.fukushi.metro.tokyo.lg.jp/information/press/2026/10/101615",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-17",
    "list": true
   },
@@ -11662,7 +11929,7 @@
    "url": "https://www.fukushi.metro.tokyo.lg.jp/information/press/2026/9/090701",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-15",
    "list": true
   },
@@ -11673,7 +11940,7 @@
    "url": "https://www.hokeniryo.metro.tokyo.lg.jp/information/press/2026/09/2026090702",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-20",
    "list": true
   },
@@ -11684,7 +11951,7 @@
    "url": "https://www.kensetsu.metro.tokyo.lg.jp/information/press/r8/06/2026062602",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-21",
    "list": true
   },
@@ -11695,7 +11962,7 @@
    "url": "https://www.soumu.metro.tokyo.lg.jp/01soumu-johokokaika/jyuyokohyo/2",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-07",
    "list": true
   },
@@ -11706,7 +11973,7 @@
    "url": "https://www.my.metro.tokyo.lg.jp/search/?tag=187671",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-07",
    "list": true
   },
@@ -11767,7 +12034,7 @@
    "url": "https://www.my.metro.tokyo.lg.jp/business/search/?category=188532&utm_source=search&utm_medium=internal&utm_id=sidebar",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -11883,6 +12150,34 @@
     "contact": ""
    }
   },
+  "https://www.metro.tokyo.lg.jp/information/press/2026/09/2026090701": {
+   "id": "918d8a5ba9",
+   "pref": "東京都",
+   "title": "9月7日 「身体障害者手帳の交付に関する事務に係る特定個人情報保護評価書(案)」意見募集",
+   "url": "https://www.metro.tokyo.lg.jp/information/press/2026/09/2026090701",
+   "start": "2026-09-07",
+   "deadline": "2026-10-07",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "detail": {
+    "files": [
+     {
+      "name": "特定個人情報保護評価に関する規則（個人情報保護委員会ホームページ）（PDF：118KB）（外部サイトへリンク）",
+      "url": "https://www.ppc.go.jp/files/pdf/PIA_kisoku.pdf"
+     },
+     {
+      "name": "特定個人情報保護評価指針（個人情報保護委員会ホームページ）（PDF：703KB）（外部サイトへリンク）",
+      "url": "https://www.ppc.go.jp/files/pdf/PIA_shishin.pdf"
+     },
+     {
+      "name": "特定個人情報保護評価について（概要版）（個人情報保護委員会ホームページ）（PDF：268KB）（外部サイトへリンク）",
+      "url": "https://www.ppc.go.jp/files/pdf/hogohyouka_gaiyou.pdf"
+     }
+    ],
+    "howto": "",
+    "contact": ""
+   }
+  },
   "https://www.hokeniryo.metro.tokyo.lg.jp/basic": {
    "id": "7105da006b",
    "pref": "東京都",
@@ -11932,6 +12227,21 @@
    "deadline": null,
    "checked": "2026-12-06",
    "first_seen": "2026-11-20"
+  },
+  "https://www.metro.tokyo.lg.jp/information/press/2026/09/2026090707": {
+   "id": "d9730c384c",
+   "pref": "東京都",
+   "title": "東京都国民健康保険運営方針中間見直し案について御意見を募集します",
+   "url": "https://www.metro.tokyo.lg.jp/information/press/2026/09/2026090707",
+   "start": "2026-09-07",
+   "deadline": "2026-10-06",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "detail": {
+    "files": [],
+    "howto": "インターネット(専用フォーム)又は意見提出用紙にて郵送(当日消印有効)で御提出ください。\n(1)宛先\nア インターネット\n専用フォーム(外部サイトへリンク)を御利用ください。\nイ 郵送の場合\n〒163-8001\n東京都新宿区西新宿二丁目8番1号\n東京都庁第一本庁舎29階中央\n保健医療局保健政策部国民健康保険課調整担当宛\n※別紙 意見提出用紙(PDF:166KB/WORD:17KB)\n(2)記載事項\n以下の事項を記載してください。",
+    "contact": ""
+   }
   },
   "https://www.hokeniryo.metro.tokyo.lg.jp/policy/kojin_hogo": {
    "id": "229bc3dacd",
@@ -12020,7 +12330,7 @@
    "url": "https://www.metro.tokyo.lg.jp/information/press/2026/03/2026030207",
    "start": "2026-10-30",
    "deadline": "2026-10-30",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-24"
   },
   "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026112620": {
@@ -12190,7 +12500,7 @@
    "url": "https://www.toshiseibi.metro.tokyo.lg.jp/machizukuri/kozo_seibi/tamanew/miryoku/photocontest",
    "start": "2026-11-09",
    "deadline": "2027-01-24",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-10",
    "detail": {
     "files": [],
@@ -12205,7 +12515,7 @@
    "url": "https://www.fukushi.metro.tokyo.lg.jp/information/press/2026/10/101905",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-20",
    "list": true
   },
@@ -12289,16 +12599,6 @@
    "checked": "2026-12-06",
    "first_seen": "2026-11-21"
   },
-  "https://www.hokeniryo.metro.tokyo.lg.jp/information/press/2026/10/2026102701": {
-   "id": "e330501390",
-   "pref": "東京都",
-   "title": "知事指定薬物の新規指定について",
-   "url": "https://www.hokeniryo.metro.tokyo.lg.jp/information/press/2026/10/2026102701",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-06",
-   "first_seen": "2026-11-21"
-  },
   "https://www.pref.kanagawa.jp/docs/u2h/pub/c7167192.html": {
    "id": "67cedc535c",
    "pref": "神奈川県",
@@ -12306,7 +12606,7 @@
    "url": "https://www.pref.kanagawa.jp/docs/u2h/pub/c7167192.html",
    "start": "2026-11-09",
    "deadline": "2026-12-09",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-09",
    "detail": {
     "files": [
@@ -12338,7 +12638,7 @@
    "url": "https://www.pref.kanagawa.jp/docs/u2h/pub/c5194723.html",
    "start": "2026-11-09",
    "deadline": "2026-12-09",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-09",
    "detail": {
     "files": [
@@ -12436,7 +12736,7 @@
    "url": "https://www.pref.toyama.jp/1021/kensei/kenseisanka/kenseisanka/publiccomment/kj00015208-001-01.html",
    "start": "2026-12-04",
    "deadline": "2026-12-17",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-04"
   },
   "https://www.pref.toyama.jp/1021/kensei/kenseisanka/kenseisanka/publiccomment/kj00015208-001-01.html#365e6ffdad": {
@@ -12446,7 +12746,7 @@
    "url": "https://www.pref.toyama.jp/1021/kensei/kenseisanka/kenseisanka/publiccomment/kj00015208-001-01.html",
    "start": "2026-12-07",
    "deadline": "2027-01-05",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-07"
   },
   "https://www.pref.toyama.jp/8000/kendodukuri/koukyou/koukyoukoutsuu/senryakukaigi/kj00081205.html": {
@@ -12504,7 +12804,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/publicr8.html",
    "start": "2026-12-04",
    "deadline": "2026-12-25",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-04"
   },
   "https://www.pref.ishikawa.lg.jp/bousai/jyorei.html#25ebb00944": {
@@ -12514,7 +12814,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/bousai/jyorei.html",
    "start": "2026-11-04",
    "deadline": "2026-11-20",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-05"
   },
   "https://www.pref.ishikawa.lg.jp/kenju/shisaku/taishin/taishinr8.html#47a1b038b3": {
@@ -12524,7 +12824,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/kenju/shisaku/taishin/taishinr8.html",
    "start": "2026-10-20",
    "deadline": "2026-11-10",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-20"
   },
   "https://www.pref.ishikawa.lg.jp/syoko/syokubunka/publiccomment2026.html#682bfe54b0": {
@@ -12534,7 +12834,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/syokubunka/publiccomment2026.html",
    "start": "2026-09-04",
    "deadline": "2026-09-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/publicr8.html": {
@@ -12640,7 +12940,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/syokubunka/publiccomment2026.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28",
    "list": true
   },
@@ -12729,7 +13029,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/fund/seichoufund.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -12740,7 +13040,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/minato/puropo.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -12751,7 +13051,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_syoukibo_r8_proposal.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -12762,7 +13062,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/minato/puropo2.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -12773,7 +13073,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/kakuben/kakuben.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -12794,7 +13094,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/startup/koukyoutyoutatu-sekkei.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -12805,7 +13105,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/kagaryori_forum.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -12816,7 +13116,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/startup/noto-su-koubo.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -12827,7 +13127,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/kurasuta/cluster_propo.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -12858,7 +13158,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/startup/notokyoryokutai-recruit.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -12879,7 +13179,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/syoene/syoene_puropo.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -12890,7 +13190,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/startup/notokigyo-kyoryokutaiprp.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -12901,7 +13201,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/brand_design_camp2025_seminar.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -12912,7 +13212,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/brand_design_camp2025_program.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -12933,7 +13233,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/kagaryori.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -12954,7 +13254,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_design_camp2024_ci.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -12965,7 +13265,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_design_camp2024_dd.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -12976,7 +13276,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/startup/kyoten.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -12987,7 +13287,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/aeon/ishikawafair.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -12998,7 +13298,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_dojo_gaikan_torikumi.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -13009,7 +13309,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi20231201.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -13020,7 +13320,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/sangyoshinkoshishinpubcome.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -13031,7 +13331,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/zero/documents/syunnran.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -13052,7 +13352,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi20230808.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -13063,7 +13363,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/gx2.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -13074,7 +13374,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/sangyoukakushinsemina.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -13085,7 +13385,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi20230711.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -13096,7 +13396,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_dojo_zyuyou.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -13107,7 +13407,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi2.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -13118,7 +13418,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -13129,7 +13429,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_dojo_zyuyou_torikumi.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -13140,7 +13440,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/syouene.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-16",
    "list": true
   },
@@ -13161,7 +13461,7 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/zero/zero.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-10",
    "list": true
   },
@@ -13172,8 +13472,19 @@
    "url": "https://www.pref.ishikawa.lg.jp/syoko/koubo/suisochousa.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-04",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/healthcare/kyogikai/20211018.html": {
+   "id": "3ea3023952",
+   "pref": "石川県",
+   "title": "「石川県における水素導入・利活用等アクションプラン策定業務」業務委託プロポーザルの実施について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/healthcare/kyogikai/20211018.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
    "list": true
   },
   "https://www.pref.ishikawa.lg.jp/syoko/shouhinkikaku/bosyu.html": {
@@ -13206,6 +13517,72 @@
    "checked": "2026-12-06",
    "first_seen": "2026-11-23"
   },
+  "https://www.pref.ishikawa.lg.jp/syoko/kenkoukeiei.html": {
+   "id": "47104fe057",
+   "pref": "石川県",
+   "title": "「コロナ時代だからこそ取り組む健康経営」講演会について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/kenkoukeiei.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/keieijizokusienkin/puropozaru.html": {
+   "id": "377f3bd200",
+   "pref": "石川県",
+   "title": "「石川県経営持続支援金及び石川県版家賃支援給付金管理運営事業」業務委託先の公募について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/keieijizokusienkin/puropozaru.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkei_shisatsu.html": {
+   "id": "819d1c786e",
+   "pref": "石川県",
+   "title": "岐阜県IoT活用先進企業視察ツアーの参加者募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkei_shisatsu.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkeiseminer.html": {
+   "id": "7f927c1d3d",
+   "pref": "石川県",
+   "title": "AI・IoT導入セミナー・交流会(岐阜県・石川県企業交流会)参加企業の募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkeiseminer.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/iot/ai-iot_h30-2.html": {
+   "id": "1c6360353e",
+   "pref": "石川県",
+   "title": "AI・IoTを活用した業務効率化・省力化支援事業(2次公募)について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/iot/ai-iot_h30-2.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/jouhou/shouryokuka_ai_iot.html": {
+   "id": "57c7e7cf24",
+   "pref": "石川県",
+   "title": "AI・IoTを活用した業務効率化・省力化支援事業について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/jouhou/shouryokuka_ai_iot.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "list": true
+  },
   "https://www.pref.fukui.lg.jp/doc/kouho/pabukome/publicjissi2.html": {
    "id": "68b09f22a6",
    "pref": "福井県",
@@ -13215,6 +13592,16 @@
    "deadline": null,
    "checked": "2026-12-07",
    "first_seen": "2026-10-07"
+  },
+  "https://www.pref.yamanashi.jp/police/p_menkyo/menkyo_kouji1.html": {
+   "id": "152e387a8b",
+   "pref": "山梨県",
+   "title": "免許の取消し等に係る意見の聴取の期日及び場所の公示",
+   "url": "https://www.pref.yamanashi.jp/police/p_menkyo/menkyo_kouji1.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-06",
+   "first_seen": "2026-12-06"
   },
   "https://www.pref.yamanashi.jp/gyoukaku/public/linear-jks/kihonnhousinn-public.html": {
    "id": "ad07fa1513",
@@ -13251,16 +13638,6 @@
     "howto": "以下の「意見提出用紙」により、電子メール、郵送、ファクシミリのいずれかの方法で提出してください(電話でのご意見は受け付けておりません)。\n意見提出用紙(ワード:52KB)\n意見提出用紙(PDF:19KB)\n電子メールの場合\n以下の「ご意見提出フォーム」からご提出ください。個人情報を暗号化して送信します。\nご意見提出フォーム\n「ご意見提出フォーム」を利用しない場合は、意見提出用紙をダウンロードし、下記メールアドレスあてお送りください。\n地域・次世代交通推進グループ メールアドレス:chiiki-jks@pref.yamanashi.lg.jp\n郵送の場合\n〒400-8501 甲府市丸の内1-6-1\n山梨県 地域デザイン・新交通基盤推進局 地域・次世代交通推進グループ宛\nファクシミリの場合",
     "contact": ""
    }
-  },
-  "https://www.pref.yamanashi.jp/police/p_menkyo/menkyo_kouji1.html": {
-   "id": "152e387a8b",
-   "pref": "山梨県",
-   "title": "免許の取消し等に係る意見の聴取の期日及び場所の公示",
-   "url": "https://www.pref.yamanashi.jp/police/p_menkyo/menkyo_kouji1.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-06",
-   "first_seen": "2026-12-06"
   },
   "https://www.pref.yamanashi.jp/imuka/sido/houjin.html": {
    "id": "7895667e20",
@@ -13329,7 +13706,7 @@
    "url": "https://www.pref.yamanashi.jp/chouju/houmonnkaigoservice/houmonnkaigoservice.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-06",
    "list": true
   },
@@ -13390,7 +13767,7 @@
    "url": "https://www.pref.yamanashi.jp/gyoukaku/public/fujisan-hz/fuji-tram.html",
    "start": "2026-11-25",
    "deadline": "2027-01-20",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-03"
   },
   "https://www.pref.yamanashi.jp/gyoukaku/public/linear-jks/kihonnhousinn-public.html#7692870746": {
@@ -13400,7 +13777,7 @@
    "url": "https://www.pref.yamanashi.jp/gyoukaku/public/linear-jks/kihonnhousinn-public.html",
    "start": "2026-12-02",
    "deadline": "2027-01-20",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-03"
   },
   "https://www.pref.yamanashi.jp/gyoukaku/public/fujisan-hz/fuji-tram.html": {
@@ -13483,7 +13860,7 @@
    "url": "https://www.pref.nagano.lg.jp/kokuho/kenko/iryo/hoken/housin.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-01",
    "list": true
   },
@@ -13573,7 +13950,7 @@
    "url": "https://www.pref.nagano.lg.jp/koho/kensei/koho/public/r08pabukome11.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-20",
    "list": true
   },
@@ -13584,7 +13961,7 @@
    "url": "https://www.pref.nagano.lg.jp/koho/kensei/koho/public/r08pabukome13.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-27",
    "list": true
   },
@@ -13595,7 +13972,7 @@
    "url": "https://www.pref.nagano.lg.jp/koho/kensei/koho/public/r08pabukome12.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-26",
    "list": true
   },
@@ -13696,7 +14073,7 @@
    "url": "https://www.pref.nagano.lg.jp/kokuho/kenko/iryo/hoken/housinr2.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-01",
    "list": true
   },
@@ -13931,7 +14308,7 @@
    "url": "https://www.pref.gifu.lg.jp/page/458461.html",
    "start": "2027-01-16",
    "deadline": "2027-02-16",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.gifu.lg.jp/page/518897.html": {
@@ -14317,6 +14694,42 @@
    "deadline": null,
    "checked": "2026-12-07",
    "first_seen": "2026-09-28"
+  },
+  "https://www.pref.shizuoka.jp/kensei/gyoseikaikaku/johokokai/1002310/1067293/1067295/1086946.html": {
+   "id": "c3f938704c",
+   "pref": "静岡県",
+   "title": "特別支援学校施設整備基本計画",
+   "url": "https://www.pref.shizuoka.jp/kensei/gyoseikaikaku/johokokai/1002310/1067293/1067295/1086946.html",
+   "start": "2026-12-08",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "detail": {
+    "files": [
+     {
+      "name": "計画等の案の概要(様式第1号)",
+      "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/086/946/youshiki1.pdf"
+     },
+     {
+      "name": "県民意見の募集について(様式第3号)",
+      "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/086/946/youshiki3gou.pdf"
+     },
+     {
+      "name": "意見提出様式（任意様式）",
+      "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/086/946/youshikininni.docx"
+     },
+     {
+      "name": "特別支援学校施設整備基本計画の概要",
+      "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/086/946/gaiyou.pdf"
+     },
+     {
+      "name": "特別支援学校施設整備基本計画案",
+      "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/086/946/keikakuann.pdf"
+     }
+    ],
+    "howto": "持参、郵送、ファクシミリ又は電子メールのいずれかの方法で意見書(様式自由)を提出してください。\nなお、いただいた意見の内容について照会する場合がありますので、意見書には氏名、住所及び連絡先(電話番号等)を明記してください。",
+    "contact": ""
+   }
   },
   "https://www.pref.shizuoka.jp/kensei/gyoseikaikaku/johokokai/1002310/1067293/1067296/1085899.html": {
    "id": "b37d7c15a1",
@@ -14847,7 +15260,7 @@
    "url": "https://www.pref.shiga.lg.jp/bj00/10105.html",
    "start": "2026-10-23",
    "deadline": "2026-11-22",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-24"
   },
   "https://www.pref.shiga.lg.jp/menu/14923.html": {
@@ -14919,7 +15332,7 @@
    "url": "https://www.pref.kyoto.jp/comment/list.html",
    "start": "2026-10-06",
    "deadline": "2026-10-26",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-28"
   },
   "https://www.pref.kyoto.jp/comment/list.html#2e17b8144e": {
@@ -14929,7 +15342,7 @@
    "url": "https://www.pref.kyoto.jp/comment/list.html",
    "start": "2026-10-06",
    "deadline": "2026-10-26",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-28"
   },
   "https://www.pref.kyoto.jp/keikaku/r8publiccoment02.html#569741e7ef": {
@@ -14939,7 +15352,7 @@
    "url": "https://www.pref.kyoto.jp/keikaku/r8publiccoment02.html",
    "start": "2026-10-01",
    "deadline": "2026-10-21",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-03"
   },
   "https://www.pref.kyoto.jp/kotsuanzen/news/12jikeikaku.html": {
@@ -15001,7 +15414,7 @@
    "url": "https://www.pref.osaka.lg.jp/o130100/kasenseibi/keikaku/r08okawa.html",
    "start": "2026-11-24",
    "deadline": "2026-12-23",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-24",
    "detail": {
     "files": [
@@ -15043,7 +15456,7 @@
    "url": "https://www.pref.osaka.lg.jp/o070050/fumin/public/seido.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-30",
    "list": true
   },
@@ -15064,7 +15477,7 @@
    "url": "https://www.pref.osaka.lg.jp/fuseiunei/kouchou/publiccomment/dokushokankyouseibi/index.html",
    "start": null,
    "deadline": null,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-30",
    "list": true
   },
@@ -15305,7 +15718,7 @@
    "url": "https://www.pref.wakayama.lg.jp/prefg/080900/d00222877.html",
    "start": "2026-09-11",
    "deadline": "2026-10-13",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.wakayama.lg.jp/prefg/021400/d00223246.html#1f9e1af0d6": {
@@ -15315,7 +15728,7 @@
    "url": "https://www.pref.wakayama.lg.jp/prefg/021400/d00223246.html",
    "start": "2026-09-18",
    "deadline": "2026-10-17",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-06"
   },
   "https://www.pref.tottori.lg.jp/330872.htm": {
@@ -15365,7 +15778,7 @@
    "url": "http://www.pref.okayama.lg.jp/page/1063942.html",
    "start": "2026-11-24",
    "deadline": "2026-12-25",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-25"
   },
   "https://www.pref.okayama.lg.jp/page/1065238.html#151f03924b": {
@@ -15375,7 +15788,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1065238.html",
    "start": "2026-11-25",
    "deadline": "2026-12-24",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-26"
   },
   "https://www.pref.okayama.lg.jp/page/1065269.html#4f667f531e": {
@@ -15385,7 +15798,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1065269.html",
    "start": "2026-11-25",
    "deadline": "2026-12-24",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-26"
   },
   "https://www.pref.okayama.lg.jp/page/1015327.html#7a64824030": {
@@ -15395,7 +15808,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1015327.html",
    "start": "2026-11-19",
    "deadline": "2026-12-23",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-20"
   },
   "https://www.pref.okayama.lg.jp/page/1065581.html#3e99c7d9dc": {
@@ -15405,7 +15818,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1065581.html",
    "start": "2026-11-18",
    "deadline": "2026-12-21",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.okayama.lg.jp/page/1064541.html#8e85ffb3d5": {
@@ -15415,7 +15828,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1064541.html",
    "start": "2026-11-19",
    "deadline": "2026-12-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-20"
   },
   "https://www.pref.okayama.lg.jp/page/1064506.html#7f3356c1b2": {
@@ -15425,7 +15838,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1064506.html",
    "start": "2026-11-18",
    "deadline": "2026-12-17",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.okayama.lg.jp/page/886475.html#e82884141c": {
@@ -15435,7 +15848,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/886475.html",
    "start": "2026-11-18",
    "deadline": "2026-12-17",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.okayama.lg.jp/page/1064784.html#5835579913": {
@@ -15445,7 +15858,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1064784.html",
    "start": "2026-11-18",
    "deadline": "2026-12-17",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.okayama.lg.jp/page/1060117.html#d5a73813d9": {
@@ -15455,7 +15868,7 @@
    "url": "https://www.pref.okayama.lg.jp/page/1060117.html",
    "start": "2026-08-17",
    "deadline": "2026-09-16",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.okayama.lg.jp/page/detail-27123.html": {
@@ -15916,73 +16329,15 @@
     "contact": ""
    }
   },
-  "https://www.pref.hiroshima.lg.jp/soshiki/36/202610iken.html": {
-   "id": "3ed97bc1a1",
+  "https://www.pref.hiroshima.lg.jp/soshiki/58/fpp.html": {
+   "id": "363aa10742",
    "pref": "広島県",
-   "title": "広島県住民基本台帳法施行条例の一部改正​",
-   "url": "https://www.pref.hiroshima.lg.jp/soshiki/36/202610iken.html",
-   "start": "2026-10-29",
-   "deadline": "2026-11-27",
-   "checked": "2026-11-27",
-   "first_seen": "2026-10-30",
-   "detail": {
-    "files": [
-     {
-      "name": "住民基本台帳法施行条例の一部改正について (PDFファイル)(150KB)",
-      "url": "https://www.pref.hiroshima.lg.jp/uploaded/life/1141935_9838319_misc.pdf"
-     },
-     {
-      "name": "条例に追加又は削除する事務 (PDFファイル)(123KB)",
-      "url": "https://www.pref.hiroshima.lg.jp/uploaded/life/1141935_9845466_misc.pdf"
-     },
-     {
-      "name": "御意見記入用紙 (Wordファイル)(22KB)",
-      "url": "https://www.pref.hiroshima.lg.jp/uploaded/life/1141935_9838333_misc.docx"
-     },
-     {
-      "name": "御意見記入用紙 (PDFファイル)(115KB)",
-      "url": "https://www.pref.hiroshima.lg.jp/uploaded/life/1141935_9838338_misc.pdf"
-     }
-    ],
-    "howto": "",
-    "contact": "広島県地域政策局市町行財政課\n電話:082-513-2601"
-   }
-  },
-  "https://www.pref.hiroshima.lg.jp/site/eco/eiyouenrui-boshu.html": {
-   "id": "3619fc5ba1",
-   "pref": "広島県",
-   "title": "広島県栄養塩類管理計画",
-   "url": "https://www.pref.hiroshima.lg.jp/site/eco/eiyouenrui-boshu.html",
-   "start": "2026-10-09",
-   "deadline": "2026-11-09",
-   "checked": "2026-11-09",
-   "first_seen": "2026-10-10",
-   "detail": {
-    "files": [
-     {
-      "name": "パブリックコメント実施方針 (PDFファイル)(148KB)",
-      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/683816.pdf"
-     },
-     {
-      "name": "広島県栄養塩類管理計画素案 (PDFファイル)(8.51MB)",
-      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/683284.pdf"
-     },
-     {
-      "name": "御意見記入用紙 (Wordファイル)(14KB)",
-      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/683814.docx"
-     },
-     {
-      "name": "御意見記入用紙 (PDFファイル)(76KB)",
-      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/683815.pdf"
-     },
-     {
-      "name": "閲覧場所一覧 (PDFファイル)(56KB)",
-      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/682841.pdf"
-     }
-    ],
-    "howto": "次のいずれかの方法で提出してください。\n御意見記入用紙 (Wordファイル)(14KB)\n御意見記入用紙 (PDFファイル)(76KB)\n(1) 電子申請\n申請フォームから入力・送信してください。\n(2) 郵送・ファックス\n御意見記入用紙へ必要事項を御記入の上、次のあて先へ提出してください。\n【郵送先】〒730-8511 広島市中区基町10-52 広島県環境県民局環境保全課 水環境グループ 宛\n【Fax番号】082-227-4815\n(3) 電子メール\n御意見記入用紙へ必要事項を御記入の上、次のメールアドレスへ送信してください。\n【メールアドレス】kanhozen@pref.hiroshima.lg.jp",
-    "contact": "広島県環境県民局環境保全課\n電話 082-513-2918(ダイヤルイン)\nメールアドレス kanhozen@pref.hiroshima.lg.jp\nこのページに関するお問い合わせ先\n環境保全課\n〒730-8511"
-   }
+   "title": "食品の安全に関する基本方針及び推進プラン",
+   "url": "https://www.pref.hiroshima.lg.jp/soshiki/58/fpp.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08"
   },
   "https://www.pref.hiroshima.lg.jp/soshiki/69/syokunou-ikenbosyu.html": {
    "id": "b162aa2f48",
@@ -16082,6 +16437,34 @@
     "contact": ""
    }
   },
+  "https://www.pref.hiroshima.lg.jp/site/hiroshimanomorizukuri/suishinhoushinan.html": {
+   "id": "de81827de2",
+   "pref": "広島県",
+   "title": "ひろしまの森づくり事業に関する推進方針(案)​",
+   "url": "https://www.pref.hiroshima.lg.jp/site/hiroshimanomorizukuri/suishinhoushinan.html",
+   "start": "2026-12-07",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "detail": {
+    "files": [
+     {
+      "name": "ひろしまの森づくり事業に関する推進方針（案） (PDFファイル)(2.81MB)",
+      "url": "https://www.pref.hiroshima.lg.jp/uploaded/life/1156545_9858865_misc.pdf"
+     },
+     {
+      "name": "パブコメ実施方針 (PDFファイル)(73KB)",
+      "url": "https://www.pref.hiroshima.lg.jp/uploaded/life/1156545_9860364_misc.pdf"
+     },
+     {
+      "name": "御意見記入用紙 (Wordファイル)(22KB)",
+      "url": "https://www.pref.hiroshima.lg.jp/uploaded/life/1156545_9858864_misc.docx"
+     }
+    ],
+    "howto": "",
+    "contact": "広島県農林水産局森林保全課 森づくり推進グループ 電話:082-513-3694\nこのページに関するお問い合わせ先\n森林保全課\n〒730-8511\n広島市中区基町10番52号\n代表"
+   }
+  },
   "https://www.pref.hiroshima.lg.jp/soshiki/105/kenminikenboshukekka.html": {
    "id": "7bc4eec661",
    "pref": "広島県",
@@ -16091,70 +16474,6 @@
    "deadline": null,
    "checked": "2026-12-07",
    "first_seen": "2026-09-28"
-  },
-  "https://www.pref.hiroshima.lg.jp/soshiki/93/kensetsusangyovision2026-pabukome.html": {
-   "id": "c4a5f5ef24",
-   "pref": "広島県",
-   "title": "広島県建設産業ビジョン2026(案)​",
-   "url": "https://www.pref.hiroshima.lg.jp/soshiki/93/kensetsusangyovision2026-pabukome.html",
-   "start": "2026-10-19",
-   "deadline": "2026-11-19",
-   "checked": "2026-11-19",
-   "first_seen": "2026-10-20",
-   "detail": {
-    "files": [
-     {
-      "name": "御意見記入用紙（Wordファイル） (Wordファイル)(20KB)",
-      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/683850.docx"
-     },
-     {
-      "name": "御意見記入用紙（PDFファイル） (PDFファイル)(100KB)",
-      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/683851.pdf"
-     },
-     {
-      "name": "広島県建設産業ビジョン2026（案）【概要版】 (PDFファイル)(985KB)",
-      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/685707.pdf"
-     },
-     {
-      "name": "広島県建設産業ビジョン2026（案） (PDFファイル)(1.88MB)",
-      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/685708.pdf"
-     },
-     {
-      "name": "広島県建設産業ビジョン2026（案）【資料編】 (PDFファイル)(3.45MB)",
-      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/685709.pdf"
-     }
-    ],
-    "howto": "別紙「御意見記入用紙」を次のいずれかの方法で提出してください。\nなお、御意見を正確に把握するため、電話での受付はしておりませんので、御了承ください。\n御意見記入用紙(Wordファイル) (Wordファイル)(20KB)\n御意見記入用紙(PDFファイル) (PDFファイル)(100KB)\n(1)電子申請の場合\n次の記入フォームから送信してください。\n【広島県電子申請システム】\n​https://apply.e-tumo.jp/pref-hiroshima-u/offer/offerList_detail?tempSeq=32153\n(2)郵送の場合\n郵送先:〒730-8511 広島市中区基町10-52 広島県土木建築局建設産業課建設業グループ\n(3)電子メールの場合\nメールアドレス:dokensetsu@pref.hiroshima.lg.jp",
-    "contact": ""
-   }
-  },
-  "https://www.pref.hiroshima.lg.jp/site/taishin-madoguchi/taisoku4-pc.html": {
-   "id": "ee3efac0a2",
-   "pref": "広島県",
-   "title": "広島県耐震改修促進計画【第4期計画】(案)",
-   "url": "https://www.pref.hiroshima.lg.jp/site/taishin-madoguchi/taisoku4-pc.html",
-   "start": "2026-10-19",
-   "deadline": "2026-11-18",
-   "checked": "2026-11-17",
-   "first_seen": "2026-10-20",
-   "detail": {
-    "files": [
-     {
-      "name": "広島県耐震改修促進計画【第４期計画】（案） (PDFファイル)(1.9MB)",
-      "url": "https://www.pref.hiroshima.lg.jp/uploaded/life/1150300_9834201_misc.pdf"
-     },
-     {
-      "name": "【参考】広島県耐震改修促進計画【第４期計画】（案）概要版 (PDFファイル)(234KB)",
-      "url": "https://www.pref.hiroshima.lg.jp/uploaded/life/1150300_9827350_misc.pdf"
-     },
-     {
-      "name": "意見記入用紙 (PDFファイル)(71KB)",
-      "url": "https://www.pref.hiroshima.lg.jp/uploaded/life/1150300_9827363_misc.pdf"
-     }
-    ],
-    "howto": "(1)ホームページからの直接入力\n次の記入フォーム(電子申請システム)にアクセスの上、必要事項を御記入の上、提出してください。\n御意見入力フォームはこちらから\nスマートフォン等からは下の二次元コードからアクセスいただけます。\n(2) 郵送又はファックス\n意見記入用紙へ、必要事項を御記入の上、以下のあて先へ提出してください。\n【郵送】※令和8年11月18日(水曜)当日消印有効\n〒730-8511\n広島市中区基町10-52\n広島県土木建築局 建築課まで\n【ファックス】\n082−223−2397",
-    "contact": ""
-   }
   },
   "https://www.pref.yamaguchi.lg.jp/soshiki/94/367189.html": {
    "id": "23523b84ee",
@@ -16373,7 +16692,7 @@
    "url": "https://www.pref.tokushima.lg.jp/public_comment/7308704/7308705/7318019/",
    "start": "2026-12-01",
    "deadline": "2027-01-04",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-01",
    "detail": {
     "files": [
@@ -16583,6 +16902,21 @@
    "deadline": null,
    "checked": "2026-12-06",
    "first_seen": "2026-11-30"
+  },
+  "https://www.pref.kagawa.lg.jp/rosei/fukushi/topics/jyoseikatsuyakupublic.html": {
+   "id": "dc43306cfe",
+   "pref": "香川県",
+   "title": "第3次かがわ働く女性活躍推進計画(素案)についてパブリック・コメント(意見公募)を実施します",
+   "url": "https://www.pref.kagawa.lg.jp/rosei/fukushi/topics/jyoseikatsuyakupublic.html",
+   "start": "2026-12-15",
+   "deadline": "2027-01-14",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "detail": {
+    "files": [],
+    "howto": "1案についての意見は、下記の提出先へ郵送(令和9年1月14日消印有効)、持参、FAX、電子メールで提出してください。電話による受付はしません。\n2意見を記載する様式は任意ですが、氏名、住所、電話番号を明記してください。意見の内容以外は公表しません。\n3意見は、日本語による文書(電子文書を含みます。)で提出してください。\n4意見が大部になる場合には、要約を添付してください。",
+    "contact": "商工労働部労働政策課\n電話:087-832-3370\nFAX:087-806-0211\n労働福祉\n第3次かがわ働く女性活躍推進計画(素案)についてパブリック・コメント(意見公募)を実施します\n第3次かがわ働く女性活躍推進計画(素案)についてパブリック・コメント(意見公募)を実施する予定です\n各種ハラスメントの対策について\n誰もが働きやすい職場環境づくり助成金について(10月30日受付終了)"
+   }
   },
   "https://www.pref.kagawa.lg.jp/shogaifukushi/sogo/keikaku/8thshogaishaplan_publiccomment.html": {
    "id": "3660a03bec",
@@ -16823,7 +17157,7 @@
    "url": "https://www.pref.kagawa.lg.jp/kenkyoui/kokokyoiku/koko/kaikaku/pubcom.html",
    "start": "2026-11-24",
    "deadline": "2026-12-24",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-24",
    "detail": {
     "files": [
@@ -16855,7 +17189,7 @@
    "url": "https://www.pref.kagawa.lg.jp/kenkyoui/kyoisomu/plan/kihon/public_comment.html",
    "start": "2026-11-24",
    "deadline": "2026-12-24",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-24",
    "detail": {
     "files": [
@@ -16875,7 +17209,7 @@
    "url": "https://www.pref.ehime.jp/page/159882.html",
    "start": "2026-09-29",
    "deadline": "2026-10-28",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-21"
   },
   "https://www.pref.ehime.jp/page/155694.html": {
@@ -17015,6 +17349,70 @@
    "deadline": null,
    "checked": "2026-12-06",
    "first_seen": "2026-11-24"
+  },
+  "https://www.pref.kochi.lg.jp/doc/2026120300200/": {
+   "id": "44d5b6fc0b",
+   "pref": "高知県",
+   "title": "「第14次高知県鳥獣保護管理事業計画(案)」及び「高知県第二種特定鳥獣(ニホンジカ・イノシシ・ニホンザル)管理計画(案)」について(意見公募期間:令和8年12月8日から令和9年1月6日まで)",
+   "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/",
+   "start": "2026-12-08",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "detail": {
+    "files": [
+     {
+      "name": "第14次高知県鳥獣保護管理事業計画（案）の概要[PDF：54.9KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245152059_1.pdf"
+     },
+     {
+      "name": "第14次高知県鳥獣保護管理事業計画（案）[PDF：1.02MB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245152234_1.pdf"
+     },
+     {
+      "name": "高知県第二種特定鳥獣（ニホンジカ）管理計画（案）の概要[PDF：344KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245152611_1.pdf"
+     },
+     {
+      "name": "高知県第二種特定鳥獣（ニホンジカ）管理計画（案）[PDF：3.77MB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245153243_1.pdf"
+     },
+     {
+      "name": "高知県第二種特定鳥獣（イノシシ）管理計画（案）の概要[PDF：444KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245153435_1.pdf"
+     },
+     {
+      "name": "高知県第二種特定鳥獣（イノシシ）管理計画（案）[PDF：2.58MB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245153838_1.pdf"
+     },
+     {
+      "name": "高知県第二種特定鳥獣（ニホンザル）管理計画（案）の概要[PDF：323KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245154242_1.pdf"
+     },
+     {
+      "name": "高知県第二種特定鳥獣（ニホンザル）管理計画（案）[PDF：12.5MB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245154535_1.pdf"
+     },
+     {
+      "name": "意見提出様式（第14次高知県鳥獣保護管理事業計画案）[DOC：14KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_2026124515474_1.doc"
+     },
+     {
+      "name": "意見提出様式（高知県第二種特定鳥獣（ニホンジカ）管理計画案）[DOC：14KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245154817_1.doc"
+     },
+     {
+      "name": "意見提出様式（高知県第二種特定鳥獣（イノシシ）管理計画案）[DOC：14KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_2026124515498_1.doc"
+     },
+     {
+      "name": "意見提出様式（高知県第二種特定鳥獣（ニホンザル）管理計画案）[DOC：14KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245155024_1.doc"
+     }
+    ],
+    "howto": "次のいずれかの方法で提出してください。\n・ 電子メール:080601@ken.pref.kochi.lg.jp\n※件名を「鳥獣関係計画案に対する意見」にして、送付してください。\n・ 郵送:〒780-8570 高知市丸ノ内1-2-20 高知県総合企画部中山間地域対策課鳥獣対策室\n・ FAX:088-823-9258",
+    "contact": ""
+   }
   },
   "https://www.pref.kochi.lg.jp/doc/2026112700124/": {
    "id": "631c462226",
@@ -17445,7 +17843,7 @@
    "url": "https://www.pref.fukuoka.lg.jp/contents/zikisougoukeikaku-public.html",
    "start": "2026-12-01",
    "deadline": "2026-12-14",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-01",
    "detail": {
     "files": [
@@ -17469,7 +17867,7 @@
    "url": "https://www.pref.fukuoka.lg.jp/contents/syokuhin-anzen-keikaku3.html",
    "start": "2026-12-01",
    "deadline": "2026-12-10",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-01",
    "detail": {
     "files": [
@@ -17996,7 +18394,7 @@
    "url": "https://www.pref.kumamoto.jp/soshiki/54/87654.html",
    "start": "2027-05-01",
    "deadline": "2027-05-30",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-29"
   },
   "https://www.pref.kumamoto.jp/soshiki/54/94639.html#3c2133d2d7": {
@@ -18006,7 +18404,7 @@
    "url": "https://www.pref.kumamoto.jp/soshiki/54/94639.html",
    "start": "2027-04-30",
    "deadline": "2027-05-29",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-29"
   },
   "https://www.pref.kumamoto.jp/soshiki/85/270939.html": {
@@ -18088,7 +18486,7 @@
    "url": "https://www.pref.miyazaki.lg.jp/choju/press/2026/11/20261109102321.html",
    "start": null,
    "deadline": "2026-12-16",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-17",
    "detail": {
     "files": [
@@ -18172,7 +18570,7 @@
    "url": "https://www.pref.kagoshima.jp/ab02/kohokocho/public/boshu.html",
    "start": "2026-10-09",
    "deadline": "2026-11-09",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-30"
   },
   "https://www.pref.kagoshima.jp/ab02/kohokocho/public/boshu.html#d770440eb5": {
@@ -18182,7 +18580,7 @@
    "url": "https://www.pref.kagoshima.jp/ab02/kohokocho/public/boshu.html",
    "start": "2026-10-09",
    "deadline": "2026-11-10",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-30"
   },
   "https://www.pref.kagoshima.jp/ah07/kasen/ryuuikisuigaitaisaku.html#2bf1fb14fc": {
@@ -18192,7 +18590,7 @@
    "url": "https://www.pref.kagoshima.jp/ah07/kasen/ryuuikisuigaitaisaku.html",
    "start": "2026-11-09",
    "deadline": "2026-12-09",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-07"
   },
   "https://www.pref.kagoshima.jp/ab16/lgbt.html#1b67c0aaa4": {
@@ -18202,8 +18600,28 @@
    "url": "https://www.pref.kagoshima.jp/ab16/lgbt.html",
    "start": "2026-12-01",
    "deadline": "2027-01-04",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-30"
+  },
+  "https://www.pref.kagoshima.jp/ah07/kasen/koutsukigawaseibikeikaku.html#bfa846b3bb": {
+   "id": "0448fb15ae",
+   "pref": "鹿児島県",
+   "title": "甲突川水系河川整備計画(案)",
+   "url": "https://www.pref.kagoshima.jp/ah07/kasen/koutsukigawaseibikeikaku.html",
+   "start": "2026-12-08",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08"
+  },
+  "https://www.pref.kagoshima.jp/ah07/kasen/ogawaseibikeikaku.html#93b15c5129": {
+   "id": "5896aaf567",
+   "pref": "鹿児島県",
+   "title": "雄川水系河川整備計画(変更案)",
+   "url": "https://www.pref.kagoshima.jp/ah07/kasen/ogawaseibikeikaku.html",
+   "start": "2026-12-08",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08"
   },
   "https://www.pref.kagoshima.jp/ah07/kasen/ryuuikisuigaitaisaku.html": {
    "id": "06836c6aa5",
@@ -18212,7 +18630,7 @@
    "url": "https://www.pref.kagoshima.jp/ah07/kasen/ryuuikisuigaitaisaku.html",
    "start": "2026-11-09",
    "deadline": "2026-12-09",
-   "checked": "2026-12-05",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-07",
    "detail": {
     "files": [
@@ -18381,6 +18799,62 @@
     "contact": "総務部男女共同参画局人権同和対策課\n2:ふつう"
    }
   },
+  "https://www.pref.kagoshima.jp/ah07/kasen/koutsukigawaseibikeikaku.html": {
+   "id": "c4077e8d86",
+   "pref": "鹿児島県",
+   "title": "甲突川水系河川整備計画(案)",
+   "url": "https://www.pref.kagoshima.jp/ah07/kasen/koutsukigawaseibikeikaku.html",
+   "start": "2026-12-08",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "detail": {
+    "files": [
+     {
+      "name": "甲突川水系河川整備計画（案）",
+      "url": "https://www.pref.kagoshima.jp/ah07/kasen/documents/132024_20261125190138-1.pdf"
+     },
+     {
+      "name": "意見提出用紙（WORD：21KB）",
+      "url": "https://www.pref.kagoshima.jp/ah07/kasen/documents/132024_20261125190309-1.docx"
+     },
+     {
+      "name": "意見提出用紙",
+      "url": "https://www.pref.kagoshima.jp/ah07/kasen/documents/132024_20261125190338-1.pdf"
+     }
+    ],
+    "howto": "(1)郵送又はFAX,(2)電子メール,(3)電子申請システムのいずれかの方法により提出してください。\n※御意見の内容を確認させていただく場合がありますので,住所,氏名及び連絡先(電話番号,メールアドレス等)を必ず明記くださいますようお願いします。\n※御意見の内容を正確に把握するため,電話,窓口での口頭による御意見はお受けしておりませんので,あらかじめ御了承ください。\n意見提出用紙(WORD:21KB)\n意見提出用紙(PDF:179KB)\n(1)郵送又はFAXの場合\n「意見提出用紙」を県ホームページよりダウンロード又は上記閲覧場所で入手の上,必要事項を御記入いただき,以下に記載のあて先に郵送又はFAXしてください。\n〒890-8577\n鹿児島県鹿児島市鴨池新町10番1号\n鹿児島県土木部河川課治水係\n電話:099-286-3593\nFAX:099-286-5625",
+    "contact": "土木部河川課\n電話番号:099-286-3596\n2:ふつう"
+   }
+  },
+  "https://www.pref.kagoshima.jp/ah07/kasen/ogawaseibikeikaku.html": {
+   "id": "137536fe00",
+   "pref": "鹿児島県",
+   "title": "雄川水系河川整備計画(変更案)",
+   "url": "https://www.pref.kagoshima.jp/ah07/kasen/ogawaseibikeikaku.html",
+   "start": "2026-12-08",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "detail": {
+    "files": [
+     {
+      "name": "雄川水系河川整備計画（変更案）",
+      "url": "https://www.pref.kagoshima.jp/ah07/kasen/documents/132025_20261125200605-1.pdf"
+     },
+     {
+      "name": "意見提出用紙（WORD：21KB）",
+      "url": "https://www.pref.kagoshima.jp/ah07/kasen/documents/132025_20261125200439-1.docx"
+     },
+     {
+      "name": "意見提出用紙",
+      "url": "https://www.pref.kagoshima.jp/ah07/kasen/documents/132025_20261125200503-1.pdf"
+     }
+    ],
+    "howto": "(1)郵送又はFAX,(2)電子メール,(3)電子申請システムのいずれかの方法により提出してください。\n※御意見の内容を確認させていただく場合がありますので,住所,氏名及び連絡先(電話番号,メールアドレス等)を必ず明記くださいますようお願いします。\n※御意見の内容を正確に把握するため,電話,窓口での口頭による御意見はお受けしておりませんので,あらかじめ御了承ください。\n意見提出用紙(WORD:21KB)\n意見提出用紙(PDF:180KB)\n(1)郵送又はFAXの場合\n「意見提出用紙」を県ホームページよりダウンロード又は上記閲覧場所で入手の上,必要事項を御記入いただき,以下に記載のあて先に郵送又はFAXしてください。\n〒890-8577\n鹿児島県鹿児島市鴨池新町10番1号\n鹿児島県土木部河川課治水係\n電話:099-286-3593\nFAX:099-286-5625",
+    "contact": "土木部河川課\n電話番号:099-286-3596\n2:ふつう"
+   }
+  },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041966.html#d65a88df22": {
    "id": "2846d27f52",
    "pref": "沖縄県",
@@ -18388,7 +18862,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041966.html",
    "start": "2026-11-16",
    "deadline": "2026-12-15",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-16"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041941.html#a9974aa8a1": {
@@ -18398,7 +18872,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041941.html",
    "start": "2026-11-19",
    "deadline": "2026-12-18",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-19"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042165.html#e388cb10ab": {
@@ -18408,7 +18882,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042165.html",
    "start": "2026-11-26",
    "deadline": "2026-12-25",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-26"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042044.html#76bdb1f20a": {
@@ -18418,7 +18892,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042044.html",
    "start": "2026-11-30",
    "deadline": "2027-01-04",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-11-30"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042083.html#e50c6d4a13": {
@@ -18428,7 +18902,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042083.html",
    "start": "2026-12-04",
    "deadline": "2027-01-04",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-04"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042098.html#3ee9da73b5": {
@@ -18438,7 +18912,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042098.html",
    "start": "2026-12-02",
    "deadline": "2027-01-05",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-03"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042211.html#a304496d0e": {
@@ -18448,7 +18922,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042211.html",
    "start": "2026-12-07",
    "deadline": "2027-01-06",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-12-07"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1040827.html#8bceb8212b": {
@@ -18458,7 +18932,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1040827.html",
    "start": "2026-08-25",
    "deadline": "2026-09-25",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041365.html#f534df1a14": {
@@ -18468,7 +18942,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041365.html",
    "start": "2026-09-10",
    "deadline": "2026-09-30",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041564.html#21ffa7eecd": {
@@ -18478,7 +18952,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041564.html",
    "start": "2026-09-30",
    "deadline": "2026-10-23",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-10-01"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041219.html#3ab514b6e0": {
@@ -18488,7 +18962,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041219.html",
    "start": "2026-09-07",
    "deadline": "2026-10-07",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041153.html#3c75aa536f": {
@@ -18498,7 +18972,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041153.html",
    "start": "2026-09-04",
    "deadline": "2026-10-09",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1040871.html#1e65296491": {
@@ -18508,7 +18982,7 @@
    "url": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1040871.html",
    "start": "2026-08-14",
    "deadline": "2026-09-14",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "first_seen": "2026-09-28"
   },
   "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1041966.html": {

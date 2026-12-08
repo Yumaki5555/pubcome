@@ -1,18 +1,7 @@
 {
- "updated": "2026-12-08T08:07+09:00",
+ "updated": "2026-12-08T16:25+09:00",
  "source": "list",
  "items": [
-  {
-   "id": "620340000",
-   "title": "「経済産業省特定業種石油等消費統計調査票の様式を定める件の一部を改正する告示（案）」に対する意見募集について",
-   "category": "統計",
-   "ministry": "資源エネルギー庁",
-   "published": "2026-08-10T23:59:00+09:00",
-   "deadline": "2026-09-09T13:00:00+09:00",
-   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=620340000&Mode=0",
-   "first_seen": "2026-09-28",
-   "tags": []
-  },
   {
    "id": "155261225",
    "title": "「無人航空機の飛行に関する許可・承認の審査要領（カテゴリーII飛行）」の一部改正（案）に関する意見募集について",
@@ -14447,6 +14436,95 @@
     "other_files": [],
     "note": "",
     "contact": "厚生労働省健康・生活衛生局食品監視安全課（03-5253-1111）"
+   }
+  },
+  {
+   "id": "495260291",
+   "title": "介護保険法施行規則等の一部を改正する省令案に関する御意見の募集について",
+   "category": "社会福祉",
+   "ministry": "厚生労働省",
+   "published": "2026-12-08T23:59:00+09:00",
+   "deadline": "2027-01-07T00:00:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260291&Mode=0",
+   "first_seen": "2026-12-08",
+   "tags": [
+    "社会保障"
+   ],
+   "detail": {
+    "rule_name": "介護保険法施行規則等の一部を改正する省令",
+    "law": "介護保険法第69条の33第１項、第69条の33の２第１項、第69条の34第４項、第69条の40第１項及び第２項並びに第115条の46第６項、介護保険法施行令及び地方自治法施行令の一部を改正する政令による改正後の介護保険法施行令第35条の16第１項第２号ハ及びニ、第35条の17第１項第２号ロ並びに第37条の15第１項、社会保険労務士法（昭和43年法律第89号）第２条第１項第１号の３",
+    "guide_files": [
+     {
+      "name": "意見公募要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325173"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "概要",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325174"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "厚生労働省老健局認知症施策・地域介護推進課（03-5253-1111）"
+   }
+  },
+  {
+   "id": "495260292",
+   "title": "厚生労働大臣が定める介護支援専門員等に係る研修の基準及び介護保険法施行令第三十七条の十五第二項に規定する厚生労働大臣が定める基準の一部を改正する告示案に関する御意見の募集について",
+   "category": "社会福祉",
+   "ministry": "厚生労働省",
+   "published": "2026-12-08T23:59:00+09:00",
+   "deadline": "2027-01-07T00:00:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260292&Mode=0",
+   "first_seen": "2026-12-08",
+   "tags": [
+    "社会保障"
+   ],
+   "detail": {
+    "rule_name": "厚生労働大臣が定める介護支援専門員等に係る研修の基準及び介護保険法施行令第三十七条の十五第二項に規定する厚生労働大臣が定める基準の一部を改正する告示",
+    "law": "介護保険法施行令（平成10年政令第412号）第37条の15第２項、介護保険法施行規則等の一部を改正する省令による改正後の介護保険法施行規則第113条の43第１項から第３項まで",
+    "guide_files": [
+     {
+      "name": "意見公募要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325175"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "概要",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325176"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "厚生労働省老健局認知症施策・地域介護推進課（03-5253-1111）"
+   }
+  },
+  {
+   "id": "225026074",
+   "title": "「自己資本比率規制（第１の柱・第３の柱）に関する告示」等の一部改正（案）の公表について",
+   "category": "金融、保険",
+   "ministry": "金融庁",
+   "published": "2026-12-08T23:59:00+09:00",
+   "deadline": "2027-01-08T15:00:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=225026074&Mode=0",
+   "first_seen": "2026-12-08",
+   "tags": [],
+   "detail": {
+    "rule_name": "「銀行法第十四条の二の規定に基づき、銀行がその保有する資産等に照らし自己資本の充実の状況が適当であるかどうかを判断するための基準」等",
+    "law": "銀行法（昭和五十六年法律第五十九号）第十四条の二 等\n信用金庫法（昭和二十六年法律第二百三十八号）\n農林中央金庫法（大正十二年法律第四十二号）\n株式会社商工組合中央金庫法（平成十九年法律第七十四号）\n金融商品取引業等に関する内閣府令（平成十九年内閣府令第五十二号）",
+    "guide_files": [
+     {
+      "name": "意見公募要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325167"
+     }
+    ],
+    "draft_files": [],
+    "other_files": [],
+    "note": "",
+    "contact": "金融庁 Tel：03-3506-6000（代表）\n銀行・証券監督局総務課健全性基準室（内線2358）"
    }
   },
   {
