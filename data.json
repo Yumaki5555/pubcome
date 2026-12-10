@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:07+09:00",
+ "updated": "2026-12-10T19:09+09:00",
  "source": "list",
  "items": [
   {
@@ -13355,6 +13355,41 @@
    }
   },
   {
+   "id": "595320133",
+   "title": "J－クレジット制度文書の改定案に対する意見の募集について",
+   "category": "環境保全",
+   "ministry": "経済産業省",
+   "published": "2026-12-10T23:59:00+09:00",
+   "deadline": "2026-12-24T18:00:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320133&Mode=0",
+   "first_seen": "2026-12-10",
+   "tags": [],
+   "detail": {
+    "rule_name": "ー",
+    "law": "ー",
+    "guide_files": [
+     {
+      "name": "01_意見公募要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325418"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "02_改定案概要資料",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325419"
+     }
+    ],
+    "other_files": [
+     {
+      "name": "A_改定案概要資料",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325420"
+     }
+    ],
+    "note": "",
+    "contact": "経済産業省GXグループ環境政策課GX推進企画室"
+   }
+  },
+  {
    "id": "300080359",
    "title": "「特定個人情報保護評価書（全項目評価書）（案）」に関する意見公募",
    "category": "民事",
@@ -14650,6 +14685,36 @@
     ],
     "note": "",
     "contact": "厚生労働省医薬局医薬品審査管理課\n電話：０３－５２５３－１１１１（内線２７３８）"
+   }
+  },
+  {
+   "id": "155260732",
+   "title": "特定個人情報保護評価書（全項目評価書）（案）に対する意見募集について",
+   "category": "建築、住宅",
+   "ministry": "国土交通省",
+   "published": "2026-12-10T23:59:00+09:00",
+   "deadline": "2027-01-09T09:30:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260732&Mode=0",
+   "first_seen": "2026-12-10",
+   "tags": [],
+   "detail": {
+    "rule_name": "特定個人情報保護評価書（全項目評価書）（案）",
+    "law": "行政手続における特定の個人を識別するための番号の利用等に関する法律第28条第１項",
+    "guide_files": [
+     {
+      "name": "意見公募要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325387"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "特定個人情報保護評価書（全項目評価書）（案）",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325388"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "国土交通省住宅局建築指導課"
    }
   },
   {
