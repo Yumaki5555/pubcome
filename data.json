@@ -1,42 +1,7 @@
 {
- "updated": "2026-12-11T20:23+09:00",
+ "updated": "2026-12-12T08:07+09:00",
  "source": "list",
  "items": [
-  {
-   "id": "620340004",
-   "title": "再生可能エネルギー電気の利用の促進に関する特別措置法施行規則の改正案に対する意見公募について",
-   "category": "工業",
-   "ministry": "資源エネルギー庁",
-   "published": "2026-08-14T23:59:00+09:00",
-   "deadline": "2026-09-12T23:59:00+09:00",
-   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=620340004&Mode=0",
-   "first_seen": "2026-09-28",
-   "tags": []
-  },
-  {
-   "id": "620340005",
-   "title": "事業計画策定ガイドライン（風力発電）の改正案に対する意見公募について",
-   "category": "工業",
-   "ministry": "資源エネルギー庁",
-   "published": "2026-08-14T23:59:00+09:00",
-   "deadline": "2026-09-12T23:59:00+09:00",
-   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=620340005&Mode=0",
-   "first_seen": "2026-09-28",
-   "tags": []
-  },
-  {
-   "id": "495260132",
-   "title": "健康保険法等の一部を改正する法律の一部の施行に伴う関係省令の整備に関する省令案に関する御意見の募集について",
-   "category": "社会保険",
-   "ministry": "厚生労働省",
-   "published": "2026-08-13T23:59:00+09:00",
-   "deadline": "2026-09-12T23:59:00+09:00",
-   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260132&Mode=0",
-   "first_seen": "2026-09-28",
-   "tags": [
-    "社会保障"
-   ]
-  },
   {
    "id": "155260926",
    "title": "「旅客自動車運送事業運輸規則及び国土交通省の所管する法令に係る民間事業者等が行う書面の保存等における情報通信の技術の利用に関する法律施行規則の一部を改正する省令案」に関する意見募集について",
@@ -14888,6 +14853,70 @@
    }
   },
   {
+   "id": "495260288",
+   "title": "指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令案に関する意見募集について",
+   "category": "社会福祉",
+   "ministry": "厚生労働省",
+   "published": "2026-12-11T23:59:00+09:00",
+   "deadline": "2027-01-10T23:59:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260288&Mode=0",
+   "first_seen": "2026-12-12",
+   "tags": [
+    "社会保障"
+   ],
+   "detail": {
+    "rule_name": "指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令",
+    "law": "・ 介護保険法第74条第３項、第78条の４第３項、第81条第３項、第88条第３項、第97条第４項、第111条第４項、第115条の４第３項、第115条の14第３項及び第115条の24第３項等\n・ 準用医療法第14条の４\n・ 社会福祉法（昭和26年法律第45号）第65条第２項\n・ 老人福祉法（昭和38年法律第133号）第17条第２項及び第29条の18第２項等",
+    "guide_files": [
+     {
+      "name": "意見募集要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325548"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "改正案概要",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325549"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "厚生労働省老健局老人保健課"
+   }
+  },
+  {
+   "id": "495260299",
+   "title": "指定登録施設介護支援等の事業の人員及び運営並びに指定登録施設介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準（仮称）案に関する御意見の募集について",
+   "category": "社会福祉",
+   "ministry": "厚生労働省",
+   "published": "2026-12-11T23:59:00+09:00",
+   "deadline": "2027-01-10T23:59:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260299&Mode=0",
+   "first_seen": "2026-12-12",
+   "tags": [
+    "社会保障"
+   ],
+   "detail": {
+    "rule_name": "指定登録施設介護支援等の事業の人員及び運営並びに指定登録施設介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準（仮称）",
+    "law": "社会福祉法等の一部を改正する法律（令和８年法律第51号）第４条の規定による改正後の介護保険法（平成９年法律第123号）第47条の３第２項及び第３項、第59条の３第２項及び第３項、第85条の５第３項並びに第115条の31の４第３項",
+    "guide_files": [
+     {
+      "name": "募集要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325550"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "概要",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325551"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "厚生労働省老健局認知症施策・地域介護推進課"
+   }
+  },
+  {
    "id": "495260301",
    "title": "高齢者の医療の確保に関する法律による保険者の前期高齢者交付金等の額の算定等に関する省令の一部を改正する省令案に関する意見募集について",
    "category": "社会保険",
@@ -15285,6 +15314,41 @@
     "other_files": [],
     "note": "",
     "contact": "経済産業省商務情報政策局情報経済課情報技術利用促進室（Tel:03-3501-1511）"
+   }
+  },
+  {
+   "id": "300080361",
+   "title": "「譲渡担保契約及び所有権留保契約に関する法律及び譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備等に関する政令案」に関する意見募集について",
+   "category": "民事",
+   "ministry": "法務省",
+   "published": "2026-12-12T23:59:00+09:00",
+   "deadline": "2027-01-12T23:59:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=300080361&Mode=0",
+   "first_seen": "2026-12-12",
+   "tags": [],
+   "detail": {
+    "rule_name": "譲渡担保契約及び所有権留保契約に関する法律及び譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備等に関する政令",
+    "law": "動産及び債権の譲渡の対抗要件に関する民法の特例等に関する法律（平成１０年法律第１０４号）第１１条第２項第２号又は第３号（同法第１３条の２第１項及び第１４条第１項において準用する場合を含む。）、第２１条第１項及び第２２条\n農業協同組合法（昭和２２年法律第１３２号）第７０条の３第５項\n預金保険法（昭和４６年法律第３４号）第１３３条の２第７項、附則第１５条の２第３項\n森林組合法（昭和５３年法律第３６号）第８８条の５第１項、第１０８条の７、第１０８条の１５\n日本銀行法（平成９年法律第８９号）第６２条\n投資信託及び投資法人に関する法律（昭和２６年法律第１９８号）第１６４条第４項",
+    "guide_files": [
+     {
+      "name": "意見募集要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325491"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "政令案",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325492"
+     }
+    ],
+    "other_files": [
+     {
+      "name": "改正概要",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325493"
+     }
+    ],
+    "note": "",
+    "contact": "法務省民事局商事課\n03-3580-4111（内線2377）"
    }
   },
   {
