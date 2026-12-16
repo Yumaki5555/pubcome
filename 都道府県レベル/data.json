@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:57+09:00",
+ "updated": "2026-12-16T18:44+09:00",
  "status": {
   "北海道": {
    "url": "https://www.pref.hokkaido.lg.jp/public.html",
@@ -22,7 +22,7 @@
   "宮城県": {
    "url": "https://www.pref.miyagi.jp/soshiki/kohou/publiccmentitiran.html",
    "error": null,
-   "open": 10,
+   "open": 12,
    "checked": "2026-12-16"
   },
   "秋田県": {
@@ -124,7 +124,7 @@
   "岐阜県": {
    "url": "https://www.pref.gifu.lg.jp/page/203.html",
    "error": null,
-   "open": 11,
+   "open": 12,
    "checked": "2026-12-16"
   },
   "静岡県": {
@@ -148,13 +148,13 @@
   "滋賀県": {
    "url": "https://www.pref.shiga.lg.jp/bj00/10105.html",
    "error": null,
-   "open": 0,
+   "open": 3,
    "checked": "2026-12-16"
   },
   "京都府": {
    "url": "https://www.pref.kyoto.jp/comment/",
    "error": null,
-   "open": 3,
+   "open": 13,
    "checked": "2026-12-16"
   },
   "大阪府": {
@@ -208,7 +208,7 @@
   "山口県": {
    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/21/13213.html",
    "error": null,
-   "open": 0,
+   "open": 22,
    "checked": "2026-12-16"
   },
   "徳島県": {
@@ -238,7 +238,7 @@
   "福岡県": {
    "url": "https://www.pref.fukuoka.lg.jp/life/8/72/259/",
    "error": null,
-   "open": 3,
+   "open": 4,
    "checked": "2026-12-16"
   },
   "佐賀県": {
@@ -268,7 +268,7 @@
   "宮崎県": {
    "url": "https://www.pref.miyazaki.lg.jp/kense/koho/p-comment/index.html",
    "error": null,
-   "open": 7,
+   "open": 8,
    "checked": "2026-12-16"
   },
   "鹿児島県": {
@@ -3214,6 +3214,35 @@
    }
   },
   {
+   "id": "70de1c7bad",
+   "pref": "福岡県",
+   "title": "「福岡県ケアラー支援条例案」に対する意見公募について",
+   "url": "https://www.pref.fukuoka.lg.jp/contents/fukusi-carer-kobo.html",
+   "start": null,
+   "deadline": "2027-01-04",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "福岡県ケアラー支援条例案 [PDFファイル／170KB]",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/305895.pdf"
+     },
+     {
+      "name": "意見書様式 [PDFファイル／61KB]",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/306014.pdf"
+     },
+     {
+      "name": "意見書様式 [Wordファイル／14KB]",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/306015.docx"
+     }
+    ],
+    "howto": "意見欄に必要事項(氏名及び住所(法人の又は団体の場合は、名称、代表者の氏名及び主たる事務所の所在地)並びに連絡先(電話番号または電子メールアドレス)を明記の上、意見提出期限までに、下記提出先に郵送、ファクシミリ又は電子メールにより提出してください。\nなお、ご意見を正確に把握する必要があるため、電話によるご意見はお受けしておりません。\n意見書の様式は、次のとおりです。\n意見書様式 [PDFファイル/61KB]\n意見書様式 [Wordファイル/14KB]",
+    "contact": ""
+   },
+   "tags": []
+  },
+  {
    "id": "99429d51a9",
    "pref": "福島県",
    "title": "第12次福島県職業能力開発計画(案)について",
@@ -3677,6 +3706,223 @@
     "contact": "総務部人権・同和政策課\n電話:087-832-3201\nFAX:087-831-3680\n計画等\n香川県人権教育・啓発に関する基本計画(改正素案)についてパブリック・コメント(意見公募)を実施します(お知らせ)\n香川県人権教育・啓発に関する基本計画(改正素案)についてパブリック・コメント(意見公募)を実施します\n香川県人権・同和政策協議会(第31回)\n新型コロナウイルス感染症に関連した人権への配慮について"
    },
    "tags": []
+  },
+  {
+   "id": "5627219f9f",
+   "pref": "京都府",
+   "title": "「京都府住宅宿泊事業の適切な実施の確保等に関する条例の一部改正」(骨子案)について",
+   "url": "https://www.pref.kyoto.jp/seikatsu/news/r8minpakuiken.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "tags": [
+    "民泊"
+   ],
+   "detail": {
+    "files": [
+     {
+      "name": "御意見記入用紙（ワード：26KB）",
+      "url": "https://www.pref.kyoto.jp/seikatsu/news/documents/goikenkinyuyoushi.docx"
+     },
+     {
+      "name": "募集案内",
+      "url": "https://www.pref.kyoto.jp/seikatsu/news/documents/boshuannai.pdf"
+     },
+     {
+      "name": "京都府住宅宿泊事業の適切な実施の確保等に関する条例の一部改正（骨子案）",
+      "url": "https://www.pref.kyoto.jp/seikatsu/news/documents/kaiseikosshi.pdf"
+     },
+     {
+      "name": "現行条例別表",
+      "url": "https://www.pref.kyoto.jp/seikatsu/news/documents/beppyou.pdf"
+     },
+     {
+      "name": "京都府住宅宿泊事業の適切な実施の確保等に関する条例",
+      "url": "https://www.pref.kyoto.jp/seikatsu/news/documents/jyourei.pdf"
+     },
+     {
+      "name": "京都府住宅宿泊事業の適切な実施の確保等に関する条例施行規則",
+      "url": "https://www.pref.kyoto.jp/seikatsu/news/documents/kisoku.pdf"
+     },
+     {
+      "name": "京都府住宅宿泊事業の適切な実施の確保等に関する条例及び同施行規則に係る運用要領（ガイドライン）",
+      "url": "https://www.pref.kyoto.jp/seikatsu/news/documents/gaid210302.pdf"
+     }
+    ],
+    "howto": "「条例改正について」と明記の上、郵便、ファックス、電子メール、意見提出フォーム(京都府・市町村共同電子申請システム)のいずれかの方法で「京都府文化生活部生活衛生課・生活営業係」宛てにお送りください。\n提出された御意見の内容を確認させていただく場合がありますので、差し支えなければ、氏名、住所、電話番号をも御記入願います。(提出された方への問合せのみに使用し、公表はいたしません。)\n恐れ入りますが、電話による御意見提出は御遠慮いただきますようお願いします。\n(注)様式は問いません。必要に応じて、御意見記入用紙(ワード:26KB)をお使いください。\n郵送\n〒602-8570(専用郵便番号のため住所記載不要)\n京都府文化生活部生活衛生課・生活営業係\nファックス\nファックス番号:075-414-4780\n電子メール\nアドレス:seikatsu@pref.kyoto.lg.jp\n意見提出フォーム(京都府・市町村共同電子申請システム)",
+    "contact": "文化生活部生活衛生課\n京都市上京区下立売通新町西入薮ノ内町\n電話番号:075-414-4761\nファックス:075-414-4780\nseikatsu@pref.kyoto.lg.jp"
+   }
+  },
+  {
+   "id": "291bb82f42",
+   "pref": "京都府",
+   "title": "「京都府保健医療計画の中間見直し」(中間案)について",
+   "url": "https://www.pref.kyoto.jp/hofukuki/pabukome/pabukome2026.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "保健医療計画の中間見直し（中間案）概要",
+      "url": "https://www.pref.kyoto.jp/hofukuki/pabukome/documents/tyuukan_an_gaiyou.pdf"
+     },
+     {
+      "name": "保健医療計画の中間見直し（中間案）本文",
+      "url": "https://www.pref.kyoto.jp/hofukuki/pabukome/documents/tyuukan_an_syousai.pdf"
+     },
+     {
+      "name": "パブリックコメント意見様式（ワード：26KB）",
+      "url": "https://www.pref.kyoto.jp/hofukuki/pabukome/documents/iken_yousiki.docx"
+     }
+    ],
+    "howto": "",
+    "contact": "健康福祉部健康福祉総務課\n京都市上京区下立売通新町西入薮ノ内町\n電話番号:075-414-4554\nファックス:075-414-4694\nkenfukuso@pref.kyoto.lg.jp"
+   }
+  },
+  {
+   "id": "83f53e3dcb",
+   "pref": "京都府",
+   "title": "「一時保護委託者の登録等の基準に関する条例(仮称)」骨子案について",
+   "url": "https://www.pref.kyoto.jp/kateishien/news/r8ichizihogoitaku.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "御意見記入用紙",
+      "url": "https://www.pref.kyoto.jp/kateishien/news/documents/ikenkinyuyoshipdf.pdf"
+     },
+     {
+      "name": "御意見記入用紙（Word）（ワード：19KB）",
+      "url": "https://www.pref.kyoto.jp/kateishien/news/documents/ikenkinyuyoshiword.docx"
+     },
+     {
+      "name": "「一時保護委託者の登録等の基準に関する条例（仮称）」骨子案について",
+      "url": "https://www.pref.kyoto.jp/kateishien/news/documents/ichizihogokosshian.pdf"
+     },
+     {
+      "name": "「一時保護委託者の登録等の基準に関する条例（仮称）」骨子案",
+      "url": "https://www.pref.kyoto.jp/kateishien/news/documents/ichizihogokosshiandeta.pdf"
+     },
+     {
+      "name": "「一時保護委託者の登録等に関する基準（令和8年内閣府令第16号）」",
+      "url": "https://www.pref.kyoto.jp/kateishien/news/documents/ichizihogokunikizyun.pdf"
+     }
+    ],
+    "howto": "",
+    "contact": "健康福祉部家庭・青少年支援課\n京都市上京区下立売通新町西入薮ノ内町\n電話番号:075-414-4582\nファックス:075-414-4792\nkateishien@pref.kyoto.lg.jp"
+   }
+  },
+  {
+   "id": "c62b315740",
+   "pref": "京都府",
+   "title": "「京都府障害者・障害児総合計画」(中間案)について",
+   "url": "https://www.pref.kyoto.jp/shogaishien/news/r8-shogaikeikaku.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "tags": [
+    "社会保障"
+   ],
+   "detail": {
+    "files": [
+     {
+      "name": "ご意見記入用紙（ワード：18KB）",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/01goikenkinyuuyoushi.docx"
+     },
+     {
+      "name": "京都府障害者・障害児総合計画(中間案)の検討状況について",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/02kentoujokyo.pdf"
+     },
+     {
+      "name": "京都府障害者・障害児総合計画(中間案)の概要",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/03gaiyou.pdf"
+     },
+     {
+      "name": "京都府障害者・障害児総合計画(中間案)",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/04tyuukanann.pdf"
+     },
+     {
+      "name": "きょうとふしょうがいしゃ・しょうがいじそうごうけいかく(ちゅうかんあん)のけんとうじょうきょうについて",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/05kentojokyohurigana_1.pdf"
+     },
+     {
+      "name": "きょうとふしょうがいしゃ・しょうがいじそうごうけいかく(ちゅうかんあん)のがいよう",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/06gaiyouhurigana_1.pdf"
+     },
+     {
+      "name": "きょうとふしょうがいしゃ・しょうがいじそうごうけいかく(ちゅうかんあん)",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/07tyuukannannhurigana.pdf"
+     },
+     {
+      "name": "京都府障害者・障害児総合計画(中間案)の検討状況について",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/08kentoujokyoyomiage.pdf"
+     },
+     {
+      "name": "京都府障害者・障害児総合計画(中間案)の検討状況について（ワード：15KB）",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/09kentoujokyoyomiage.docx"
+     },
+     {
+      "name": "京都府障害者・障害児総合計画(中間案)の概要",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/10gaiyoyomiage.pdf"
+     },
+     {
+      "name": "京都府障害者・障害児総合計画(中間案)の概要（ワード：20KB）",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/11gaiyoyomiage.docx"
+     },
+     {
+      "name": "京都府障害者・障害児総合計画(中間案)",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/12tyuukanannyomiage.pdf"
+     },
+     {
+      "name": "京都府障害者・障害児総合計画(中間案)（ワード：94KB）",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/13tyuukanannyomiage.docx"
+     }
+    ],
+    "howto": "〇京都府電子申請サービスによる提出\nhttps://apply.e-tumo.jp/pref-kyoto-u/offer/offerList_detail?tempSeq=3847(外部リンク)\n〇E-mailによる提出\nshogaishien@pref.kyoto.lg.jp\n〇郵便による提出\n〒602-8570(住所の記載は不要です)\n京都府健康福祉部障害者支援課\n〇FAXによる提出\n075-414-4597\n〇電話による意見提出は、御遠慮いただきますようお願いします。\nご意見をお書きいただく様式は自由ですが、よろしければご利用ください。\nご意見記入用紙(ワード:18KB)",
+    "contact": "健康福祉部障害者支援課\n京都市上京区下立売通新町西入薮ノ内町\n電話番号:075-414-4611\nファックス:075-414-4597\nshogaishien@pref.kyoto.lg.jp"
+   }
+  },
+  {
+   "id": "ff3dfe513e",
+   "pref": "京都府",
+   "title": "「京都府依存症等対策推進計画」(中間案)について",
+   "url": "https://www.pref.kyoto.jp/shogaishien/news/izonsyou/r8/ikenbosyu.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "御意見記入用紙（ワード：33KB）",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/izonsyou/r8/documents/goikenkinyuuyousi.doc"
+     },
+     {
+      "name": "〇京都府依存症等対策推進計画（中間案）の検討状況について",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/izonsyou/r8/documents/kentoujoukyou.pdf"
+     },
+     {
+      "name": "〇京都府依存症等対策推進計画（中間案）の概要",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/izonsyou/r8/documents/gaiyou.pdf"
+     },
+     {
+      "name": "〇京都府依存症等対策推進計画（中間案）",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/izonsyou/r8/documents/izonsyoutyuukanan.pdf"
+     }
+    ],
+    "howto": "〇京都府電子申請サービスによる提出\nhttps://apply.e-tumo.jp/pref-kyoto-u/offer/offerList_detail?tempSeq=3848(外部リンク)\n〇E-mailによる提出\nshogaishien@pref.kyoto.lg.jp\n〇郵便による提出\n〒602-8570(住所の記載は不要です。)\n健康福祉部障害者支援課\n〇FAXによる提出\n075-414-4597\n〇電話による意見提出は、御遠慮いただきますようお願いします。\n御意見をお書きいただく様式は自由ですが、よろしければ御利用ください。\n御意見記入用紙(ワード:33KB)",
+    "contact": "健康福祉部障害者支援課\n京都市上京区下立売通新町西入薮ノ内町\n電話番号:075-414-4732\nファックス:075-414-4597\nshogaishien@pref.kyoto.lg.jp"
+   }
   },
   {
    "id": "f108afa7c4",
@@ -6985,6 +7231,39 @@
    "tags": []
   },
   {
+   "id": "e1a3f5093a",
+   "pref": "岐阜県",
+   "title": "岐阜県消防広域化推進計画(改訂案)",
+   "url": "https://www.pref.gifu.lg.jp/page/528353.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-14",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "・岐阜県消防広域化推進計画(改訂案) [PDFファイル／1.69MB]",
+      "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/527035.pdf"
+     },
+     {
+      "name": "・概要版 [PDFファイル／898KB]",
+      "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/527036.pdf"
+     },
+     {
+      "name": "意見提出用紙 [Wordファイル／31KB]",
+      "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/524968.doc"
+     },
+     {
+      "name": "意見提出用紙 [PDFファイル／81KB]",
+      "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/524969.pdf"
+     }
+    ],
+    "howto": "LoGoフォーム(下記URL)又は郵送、FAX、電子メールのいずれかの方法で提出してください。\nURL:https://logoform.jp/f/tuPJh<外部リンク><外部リンク>\n​郵送、FAX、電子メールの場合は、「意見提出用紙」に、住所、氏名(団体、企業の場合はその名称及び氏名)、連絡先を明記し、以下「送付先」へ提出してください。",
+    "contact": "岐阜県危機管理部消防課企画係\n受付時間:午前8時30分から午後5時15分(土日祝日、年末年始(12月29日から1月3日)を除く)\n電話番号:058-272-1122(直通)\nFAX:058-278-2549\n<外部リンク>\nこのページの内容に関するお問い合わせ先"
+   },
+   "tags": []
+  },
+  {
    "id": "30b2d5128e",
    "pref": "岐阜県",
    "title": "第3期岐阜県ギャンブル等依存症対策推進計画(案)",
@@ -7501,6 +7780,346 @@
    }
   },
   {
+   "id": "110ac9322e",
+   "pref": "宮崎県",
+   "title": "第8期宮崎県障がい福祉計画(第4期宮崎県障がい児福祉計画)(素案)の意見公募(パブリック・コメント)について",
+   "url": "https://www.pref.miyazaki.lg.jp/shogaifukushi/press/2026/12/20261209145821.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "第8期宮崎県障がい福祉計画(第4期宮崎県障がい児福祉計画)(素案)の概要版",
+      "url": "https://www.pref.miyazaki.lg.jp/documents/114858/114858_20261211154821-1.pdf"
+     },
+     {
+      "name": "第8期宮崎県障がい福祉計画(第4期宮崎県障がい児福祉計画)(素案)",
+      "url": "https://www.pref.miyazaki.lg.jp/documents/114858/114858_20261211154836-1.pdf"
+     },
+     {
+      "name": "「第8期宮崎県障がい福祉計画(第4期宮崎県障がい児福祉計画)(素案)」に対する御意見記入用紙（ワード：46KB）",
+      "url": "https://www.pref.miyazaki.lg.jp/documents/114858/114858_20261211154915-1.doc"
+     },
+     {
+      "name": "「第8期宮崎県障がい福祉計画(第4期宮崎県障がい児福祉計画)(素案)」に対する御意見記入用紙",
+      "url": "https://www.pref.miyazaki.lg.jp/documents/114858/114858_20261211154927-1.pdf"
+     }
+    ],
+    "howto": "所定の「御意見記入用紙」に必要事項を記入の上、以下のいずれかの方法により「宮崎県福祉保健部障がい福祉課」宛てに御提出ください。\n<郵送>〒880-8501(住所は記入不要)宮崎県福祉保健部障がい福祉課\n<ファクス>0985-26-7340\n<メールアドレス>shogaifukushi@pref.miyazaki.lg.jp(障がい福祉課代表アドレス)\n「第8期宮崎県障がい福祉計画(第4期宮崎県障がい児福祉計画)(素案)」に対する御意見記入用紙(ワード:46KB)\n「第8期宮崎県障がい福祉計画(第4期宮崎県障がい児福祉計画)(素案)」に対する御意見記入用紙(PDF:146KB)",
+    "contact": "所属:障がい福祉課\n担当者名:馬場\n電話:0985-26-7068\nファクス:0985-26-7340\nメールアドレス:shogaifukushi@pref.miyazaki.lg.jp\nサイトのご利用について"
+   },
+   "tags": [
+    "社会保障"
+   ]
+  },
+  {
+   "id": "cb3a1bf3e4",
+   "pref": "山口県",
+   "title": "やまぐち未来躍進プラン(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/19/370762.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "やまぐち未来躍進プラン≪素案の概要≫",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/257859.pdf"
+     },
+     {
+      "name": "やまぐち未来躍進プラン（素案）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/257860.pdf"
+     }
+    ],
+    "howto": "(1)提出先\n〒753-8501 山口市滝町1-1 山口県総合企画部政策企画課政策班",
+    "contact": ""
+   }
+  },
+  {
+   "id": "1ea5f80a9e",
+   "pref": "山口県",
+   "title": "山口県消費者基本計画 第5次改定版(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/35/371093.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "「山口県消費者基本計画 第5次改定版（素案）」（概要）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/life/371093_717685_misc.pdf"
+     },
+     {
+      "name": "「山口県消費者基本計画 第5次改定版（素案）」（全文）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/life/371093_717686_misc.pdf"
+     }
+    ],
+    "howto": "(1) 提出先\n〒753-8501 山口県山口市滝町1-1\n山口県環境生活部県民生活課消費生活センター消費者政策班\n電話 083-933-2608",
+    "contact": ""
+   }
+  },
+  {
+   "id": "10366dd42a",
+   "pref": "山口県",
+   "title": "山口県県民活動促進基本計画 第5次改定版(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/35/372741.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "「山口県県民活動促進基本計画 第5次改定版（素案）」（概要）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/life/372741_722122_misc.pdf"
+     },
+     {
+      "name": "「山口県県民活動促進基本計画 第5次改定版（素案）」（全文）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/life/372741_722123_misc.pdf"
+     }
+    ],
+    "howto": "(1) 提出先\n〒753-8501 山口県山口市滝町1-1\n山口県環境生活部県民生活課県民活動推進班\n電話 083-933-2614",
+    "contact": ""
+   }
+  },
+  {
+   "id": "a02a8d21d0",
+   "pref": "山口県",
+   "title": "山口県環境影響評価条例及び同条例施行規則の一部改正案",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/38/367870.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "山口県環境影響評価条例及び同条例施行規則の一部改正について（概要）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/257440.pdf"
+     },
+     {
+      "name": "山口県環境影響評価条例の一部改正案（全文）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258002.pdf"
+     },
+     {
+      "name": "山口県環境影響評価条例施行規則の一部改正案（全文）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258661.pdf"
+     }
+    ],
+    "howto": "(1)提出先\n〒753-8501 山口市滝町1-1\n山口県 環境生活部 環境政策課 環境アセスメント班\n電話 083-933-2933",
+    "contact": ""
+   }
+  },
+  {
+   "id": "e6bfe5f86c",
+   "pref": "山口県",
+   "title": "山口県食の安心・安全推進基本計画(第4次改定版)(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/39/370793.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "「山口県食の安心・安全推進基本計画（第4次改定版）」（素案）（概要）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/257910.pdf"
+     },
+     {
+      "name": "「山口県食の安心・安全推進基本計画（第4次改定版）」（素案）（全文）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/257912.pdf"
+     }
+    ],
+    "howto": "(1)提出先\n〒753-8501 山口市滝町1-1\n山口県環境生活部生活衛生課 食の安心・安全推進班\n電話 083-933-2974",
+    "contact": ""
+   }
+  },
+  {
+   "id": "98946d01ef",
+   "pref": "山口県",
+   "title": "第14次鳥獣保護管理事業計画(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/41/132821.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "第14次鳥獣保護管理事業計画（素案）（概要）.pdf",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258261.pdf"
+     },
+     {
+      "name": "第14次鳥獣保護管理事業計画（素案）（全文）.pdf",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258267.pdf"
+     },
+     {
+      "name": "第6期第二種特定鳥獣（ニホンジカ）管理計画（素案）（概要）.pdf",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258262.pdf"
+     },
+     {
+      "name": "第6期第二種特定鳥獣（ニホンジカ）管理計画（素案）（全文）.pdf",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258269.pdf"
+     },
+     {
+      "name": "第6期第二種特定鳥獣（イノシシ）管理計画（素案）（概要）.pdf",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258263.pdf"
+     },
+     {
+      "name": "第6期第二種特定鳥獣（イノシシ）管理計画（素案）（全文）.pdf",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258270.pdf"
+     },
+     {
+      "name": "第4期第二種特定鳥獣（ニホンザル）管理計画（素案）（概要）.pdf",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258265.pdf"
+     },
+     {
+      "name": "第4期第二種特定鳥獣（ニホンザル）管理計画（素案）（全文）.pdf",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258271.pdf"
+     },
+     {
+      "name": "第6期第二種特定鳥獣（ツキノワグマ）管理計画（素案）（概要）.pdf",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258474.pdf"
+     },
+     {
+      "name": "第6期第二種特定鳥獣（ツキノワグマ）管理計画（素案）（全文）.pdf",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258272.pdf"
+     }
+    ],
+    "howto": "(1) 提出先\n〒753-0501 山口市滝町1-1\n山口県環境生活部自然保護課 自然・野生生物保護班\n電話 083-933-3050",
+    "contact": "自然保護課\nTel:083-933-3050\nFax:083-933-3069\nMail:a15600@pref.yamaguchi.lg.jp\n<外部リンク>\n見つからないときは"
+   }
+  },
+  {
+   "id": "573815b1ce",
+   "pref": "山口県",
+   "title": "第6期第二種特定鳥獣(二ホンジカ)管理計画(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/41/132821.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "tags": []
+  },
+  {
+   "id": "c620cc5817",
+   "pref": "山口県",
+   "title": "第6期第二種特定鳥獣(イノシシ)管理計画(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/41/132821.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "tags": []
+  },
+  {
+   "id": "af727e99e8",
+   "pref": "山口県",
+   "title": "第4期第二種特定鳥獣(ニホンザル)管理計画(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/41/132821.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "tags": []
+  },
+  {
+   "id": "f35256e0e3",
+   "pref": "山口県",
+   "title": "第6期第二種特定鳥獣(ツキノワグマ)管理計画(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/41/132821.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "tags": []
+  },
+  {
+   "id": "f04d7d4227",
+   "pref": "山口県",
+   "title": "やまぐち産業イノベーション戦略(第3次改定版)素案",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/82/368174.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "やまぐち産業イノベーション戦略（第3次改定版）素案（概要）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/life/368174_711878_misc.pdf"
+     },
+     {
+      "name": "やまぐち産業イノベーション戦略（第3次改定版）素案（本文）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/life/368174_711879_misc.pdf"
+     }
+    ],
+    "howto": "(1) 提出先\n〒753-8501 山口市滝町1番1号\n山口県産業労働部産業政策課\n電話 083-933-3166",
+    "contact": ""
+   }
+  },
+  {
+   "id": "589b41e740",
+   "pref": "山口県",
+   "title": "やまぐち産業労働プラン(第1次改定版)素案",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/82/370893.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "やまぐち産業労働プラン（第1次改定版）素案（概要）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/life/370893_717112_misc.pdf"
+     },
+     {
+      "name": "やまぐち産業労働プラン（第1次改定版）素案（全文）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/life/370893_717113_misc.pdf"
+     }
+    ],
+    "howto": "(1) 提出先\n〒753-8501 山口市滝町1番1号\n山口県産業労働部産業政策課\n電話 083-933-3166",
+    "contact": ""
+   }
+  },
+  {
+   "id": "9480ecc992",
+   "pref": "山口県",
+   "title": "やまぐちGX推進戦略(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/254/372950.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "やまぐちGX推進戦略（素案）（概要）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/257865.pdf"
+     },
+     {
+      "name": "やまぐちGX推進戦略（素案）（本文）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/257866.pdf"
+     }
+    ],
+    "howto": "(1) 提出先\n〒753-8501 山口市滝町1-1\n山口県産業労働部産業脱炭素化推進室\n電話 083-933-2474",
+    "contact": ""
+   }
+  },
+  {
    "id": "5dcea3352e",
    "pref": "岐阜県",
    "title": "第2期岐阜県デジタル・トランスフォーメーション推進計画(案)",
@@ -7794,6 +8413,64 @@
    "tags": []
   },
   {
+   "id": "f98da35b09",
+   "pref": "滋賀県",
+   "title": "第9期琵琶湖に係る湖沼水質保全計画(原案)のご意見募集ページ",
+   "url": "https://www.pref.shiga.lg.jp/dk00/press-release/35357.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "第9期琵琶湖に係る湖沼水質保全計画（原案）",
+      "url": "https://www.pref.shiga.lg.jp/documents/35357/20261210132457.pdf"
+     },
+     {
+      "name": "第9期琵琶湖に係る湖沼水質保全計画（原案）の概要",
+      "url": "https://www.pref.shiga.lg.jp/documents/35357/20261210132524.pdf"
+     }
+    ],
+    "howto": "",
+    "contact": ""
+   },
+   "tags": []
+  },
+  {
+   "id": "78c8145d8f",
+   "pref": "滋賀県",
+   "title": "第六次滋賀県廃棄物処理計画(原案)のご意見募集ページ",
+   "url": "https://www.pref.shiga.lg.jp/df00/press-release/35472.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "第六次滋賀県廃棄物処理計画（原案）",
+      "url": "https://www.pref.shiga.lg.jp/documents/35472/20261207153806.pdf"
+     },
+     {
+      "name": "第二次滋賀県食品ロス削減推進計画（原案）",
+      "url": "https://www.pref.shiga.lg.jp/documents/35472/20261207153836.pdf"
+     },
+     {
+      "name": "Excel版（XLSX：23KB）",
+      "url": "https://www.pref.shiga.lg.jp/documents/35472/20261208094622.xlsx"
+     },
+     {
+      "name": "PDF版",
+      "url": "https://www.pref.shiga.lg.jp/documents/35472/20261208094642.pdf"
+     }
+    ],
+    "howto": "",
+    "contact": ""
+   },
+   "tags": []
+  },
+  {
    "id": "742f963860",
    "pref": "秋田県",
    "title": "秋田県地域防災計画(素案)",
@@ -7827,6 +8504,35 @@
     ],
     "howto": "郵送、FAX、電子メールのいずれかの方法で提出ください。\n(3)ご意見の送付先\n・郵送による場合(令和9年1月15日消印有効)\n〒310-8555 水戸市笠原町978-6 茨城県土木部都市局建築指導課 企画Gあて\n・FAXによる場合(令和9年1月15日必着)\nFAX:029-301-4739 茨城県土木部都市局建築指導課 企画Gあて\n・電子メールによる場合(令和9年1月15日必着)\nE-mail:kenshi2@pref.ibaraki.lg.jp 茨城県土木部建築指導課企画Gあて\n※件名に 「茨城県耐震改修促進計画(案)への意見」と記載してください。",
     "contact": "〒310-8555 水戸市笠原町978-6\n茨城県土木部都市局建築指導課 企画G担当\n電話番号:029-301-4716 FAX:029-301-4739\nE-mail:kenshi2@pref.ibaraki.lg.jp\n都市局建築指導課\n県央建築指導室\n令和8年度秋季建築物防災週間の実施について\n県央建築指導室の電子申請及びキャッシュレスの手続きについて"
+   }
+  },
+  {
+   "id": "d903d3de77",
+   "pref": "宮城県",
+   "title": "宮城県自転車活用推進計画(中間案)",
+   "url": "https://www.pref.miyagi.jp/soshiki/road/zitennsixaykatuyousuisinnkeikaku.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-16",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "「宮城県自転車活用推進計画（中間案）」概要版",
+      "url": "https://www.pref.miyagi.jp/documents/68020/gaiyouban.pdf"
+     },
+     {
+      "name": "「宮城県自転車活用推進計画（中間案）」本編",
+      "url": "https://www.pref.miyagi.jp/documents/68020/honnpen.pdf"
+     },
+     {
+      "name": "参考様式（ワード：24KB）",
+      "url": "https://www.pref.miyagi.jp/documents/68020/yoshiki.docx"
+     }
+    ],
+    "howto": "",
+    "contact": "道路課企画調査班\n宮城県仙台市青葉区本町3丁目8番1号\n電話番号:022-211-3162\nファックス番号:022-211-3198\n2:ふつう"
    }
   },
   {
@@ -8077,6 +8783,7 @@
   "e342ed3154": "b7a15b2b3f",
   "d49cae5cf7": "2979cada9e",
   "b715515695": "124937cd3f",
+  "f737d1eaf4": "f98da35b09",
   "c63123d68e": "a920ac5a70"
  },
  "pages": {
@@ -8811,58 +9518,6 @@
     "contact": "経済部AI・DX推進局次世代半導体戦略室\n〒060-8588札幌市中央区北3条西6丁目\n電話:\n011-206-6189\nFax:\n011-232-1105\nお問い合わせフォーム\n2026年2月20日"
    }
   },
-  "https://www.pref.hokkaido.lg.jp/kz/kkd/241087.html": {
-   "id": "701869cd53",
-   "pref": "北海道",
-   "title": "次期北海道観光のくにづくり行動計画に係る道民意見提出手続について",
-   "url": "https://www.pref.hokkaido.lg.jp/kz/kkd/241087.html",
-   "start": "2026-11-27",
-   "deadline": "2026-12-28",
-   "checked": "2026-12-14",
-   "first_seen": "2026-09-28",
-   "detail": {
-    "files": [
-     {
-      "name": "道民意見募集結果",
-      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/7/8/9/2/2/1/_/%E5%88%A5%E7%B4%992%20%E5%88%A5%E8%A8%98%E7%AC%AC2%E5%8F%B7%E6%A7%98%E5%BC%8F.pdf"
-     },
-     {
-      "name": "道民意見募集結果(こどもの意見)",
-      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/7/9/1/0/6/3/_/%E5%88%A5%E7%B4%99%E6%A7%98%E5%BC%8F2%20%E3%80%90%E8%A6%B3%E5%85%89%E5%B1%80%E3%80%91%E9%81%93%E6%B0%91%E6%84%8F%E8%A6%8B%E6%8F%90%E5%87%BA%E6%89%8B%E7%B6%9A%E3%81%AE%E6%84%8F%E8%A6%8B%E5%8B%9F%E9%9B%86%E7%B5%90%E6%9E%9C(%E3%81%93%E3%81%A9%E3%82%82%E3%81%AE%E6%84%8F%E8%A6%8B).pdf"
-     },
-     {
-      "name": "意見募集要領",
-      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/7/8/9/2/2/3/_/01.%E6%84%8F%E8%A6%8B%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%98(%E4%BF%AE%E6%AD%A3).pdf"
-     },
-     {
-      "name": "次期北海道観光のくにづくり行動計画 素案",
-      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/7/8/9/2/2/6/_/%E6%AC%A1%E6%9C%9F%E5%8C%97%E6%B5%B7%E9%81%93%E8%A6%B3%E5%85%89%E3%81%AE%E3%81%8F%E3%81%AB%E3%81%A5%E3%81%8F%E3%82%8A%E8%A1%8C%E5%8B%95%E8%A8%88%E7%94%BB%20%E7%B4%A0%E6%A1%88.pdf"
-     },
-     {
-      "name": "次期北海道観光のくにづくり行動計画 素案(概要版)",
-      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/7/8/9/2/2/5/_/%E6%AC%A1%E6%9C%9F%E5%8C%97%E6%B5%B7%E9%81%93%E8%A6%B3%E5%85%89%E3%81%AE%E3%81%8F%E3%81%AB%E3%81%A5%E3%81%8F%E3%82%8A%E8%A1%8C%E5%8B%95%E8%A8%88%E7%94%BB%20%E7%B4%A0%E6%A1%88(%E6%A6%82%E8%A6%81%E7%89%88).pdf"
-     },
-     {
-      "name": "【参考】北海道観光のくにづくり条例",
-      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/7/8/9/2/2/4/_/12.%E5%8C%97%E6%B5%B7%E9%81%93%E8%A6%B3%E5%85%89%E3%81%AE%E3%81%8F%E3%81%AB%E3%81%A5%E3%81%8F%E3%82%8A%E6%9D%A1%E4%BE%8B.pdf"
-     },
-     {
-      "name": "北海道観光のにづくり行動計画(やさしい版)",
-      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/7/8/9/2/2/7/_/%E3%81%8F%E3%81%AB%E3%81%A5%E3%81%8F%E3%82%8A%E8%A1%8C%E5%8B%95%E8%A8%88%E7%94%BB(%E5%84%AA%E3%81%97%E3%81%84%E7%89%88).pdf"
-     },
-     {
-      "name": "提出様式(word)",
-      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/7/8/9/2/2/8/_/02.%E6%8F%90%E5%87%BA%E6%A7%98%E5%BC%8F(word).docx"
-     },
-     {
-      "name": "提出様式",
-      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/7/8/9/2/2/9/_/02.%E6%8F%90%E5%87%BA%E6%A7%98%E5%BC%8F(word).pdf"
-     }
-    ],
-    "howto": "",
-    "contact": "経済部観光局観光振興課観光企画\n〒060-8588札幌市中央区北3条西6丁目\n電話:\n011-206-6596\nFax:\n011-232-4120\nお問い合わせフォーム\n観光局観光振興課メニュー"
-   }
-  },
   "https://www.pref.hokkaido.lg.jp/kz/gxs/116726.html": {
    "id": "b33763f3f6",
    "pref": "北海道",
@@ -9043,6 +9698,36 @@
    "checked": "2026-12-16",
    "first_seen": "2026-10-20"
   },
+  "https://www.pref.hokkaido.lg.jp/sm/gms/a0001/b0001/": {
+   "id": "2f542a8c04",
+   "pref": "北海道",
+   "title": "行政基本条例",
+   "url": "https://www.pref.hokkaido.lg.jp/sm/gms/a0001/b0001/",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-16",
+   "first_seen": "2026-10-20"
+  },
+  "https://www.pref.hokkaido.lg.jp/sm/gms/a0002/b0001/": {
+   "id": "0df0c09bda",
+   "pref": "北海道",
+   "title": "行財政運営方針",
+   "url": "https://www.pref.hokkaido.lg.jp/sm/gms/a0002/b0001/",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-16",
+   "first_seen": "2026-10-20"
+  },
+  "https://www.pref.hokkaido.lg.jp/sm/gms/a0002/b0006/": {
+   "id": "d881796fe9",
+   "pref": "北海道",
+   "title": "押印・書面規制・対面規制の見直し",
+   "url": "https://www.pref.hokkaido.lg.jp/sm/gms/a0002/b0006/",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-16",
+   "first_seen": "2026-11-16"
+  },
   "https://www.pref.hokkaido.lg.jp/kn/tki/258428.html": {
    "id": "6929b79180",
    "pref": "北海道",
@@ -9133,36 +9818,6 @@
     "contact": "水産林務部林務局森林計画課\n〒060-8588札幌市中央区北3条西6丁目\n電話:\n011-204-5494\nFax:\n011-232-1295\nお問い合わせフォーム\n2026年10月27日"
    }
   },
-  "https://www.pref.hokkaido.lg.jp/sm/gms/a0001/b0001/": {
-   "id": "2f542a8c04",
-   "pref": "北海道",
-   "title": "行政基本条例",
-   "url": "https://www.pref.hokkaido.lg.jp/sm/gms/a0001/b0001/",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-16",
-   "first_seen": "2026-10-20"
-  },
-  "https://www.pref.hokkaido.lg.jp/sm/gms/a0002/b0001/": {
-   "id": "0df0c09bda",
-   "pref": "北海道",
-   "title": "行財政運営方針",
-   "url": "https://www.pref.hokkaido.lg.jp/sm/gms/a0002/b0001/",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-16",
-   "first_seen": "2026-10-20"
-  },
-  "https://www.pref.hokkaido.lg.jp/sm/gms/a0002/b0006/": {
-   "id": "d881796fe9",
-   "pref": "北海道",
-   "title": "押印・書面規制・対面規制の見直し",
-   "url": "https://www.pref.hokkaido.lg.jp/sm/gms/a0002/b0006/",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-16",
-   "first_seen": "2026-11-16"
-  },
   "https://www.pref.hokkaido.lg.jp/category/d006/c017/s032/": {
    "id": "da31335acd",
    "pref": "北海道",
@@ -9242,6 +9897,58 @@
    "deadline": null,
    "checked": "2026-12-16",
    "first_seen": "2026-10-20"
+  },
+  "https://www.pref.hokkaido.lg.jp/kz/kkd/241087.html": {
+   "id": "701869cd53",
+   "pref": "北海道",
+   "title": "次期北海道観光のくにづくり行動計画に係る道民意見提出手続について",
+   "url": "https://www.pref.hokkaido.lg.jp/kz/kkd/241087.html",
+   "start": "2026-11-27",
+   "deadline": "2026-12-28",
+   "checked": "2026-12-14",
+   "first_seen": "2026-09-28",
+   "detail": {
+    "files": [
+     {
+      "name": "道民意見募集結果",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/7/8/9/2/2/1/_/%E5%88%A5%E7%B4%992%20%E5%88%A5%E8%A8%98%E7%AC%AC2%E5%8F%B7%E6%A7%98%E5%BC%8F.pdf"
+     },
+     {
+      "name": "道民意見募集結果(こどもの意見)",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/7/9/1/0/6/3/_/%E5%88%A5%E7%B4%99%E6%A7%98%E5%BC%8F2%20%E3%80%90%E8%A6%B3%E5%85%89%E5%B1%80%E3%80%91%E9%81%93%E6%B0%91%E6%84%8F%E8%A6%8B%E6%8F%90%E5%87%BA%E6%89%8B%E7%B6%9A%E3%81%AE%E6%84%8F%E8%A6%8B%E5%8B%9F%E9%9B%86%E7%B5%90%E6%9E%9C(%E3%81%93%E3%81%A9%E3%82%82%E3%81%AE%E6%84%8F%E8%A6%8B).pdf"
+     },
+     {
+      "name": "意見募集要領",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/7/8/9/2/2/3/_/01.%E6%84%8F%E8%A6%8B%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%98(%E4%BF%AE%E6%AD%A3).pdf"
+     },
+     {
+      "name": "次期北海道観光のくにづくり行動計画 素案",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/7/8/9/2/2/6/_/%E6%AC%A1%E6%9C%9F%E5%8C%97%E6%B5%B7%E9%81%93%E8%A6%B3%E5%85%89%E3%81%AE%E3%81%8F%E3%81%AB%E3%81%A5%E3%81%8F%E3%82%8A%E8%A1%8C%E5%8B%95%E8%A8%88%E7%94%BB%20%E7%B4%A0%E6%A1%88.pdf"
+     },
+     {
+      "name": "次期北海道観光のくにづくり行動計画 素案(概要版)",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/7/8/9/2/2/5/_/%E6%AC%A1%E6%9C%9F%E5%8C%97%E6%B5%B7%E9%81%93%E8%A6%B3%E5%85%89%E3%81%AE%E3%81%8F%E3%81%AB%E3%81%A5%E3%81%8F%E3%82%8A%E8%A1%8C%E5%8B%95%E8%A8%88%E7%94%BB%20%E7%B4%A0%E6%A1%88(%E6%A6%82%E8%A6%81%E7%89%88).pdf"
+     },
+     {
+      "name": "【参考】北海道観光のくにづくり条例",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/7/8/9/2/2/4/_/12.%E5%8C%97%E6%B5%B7%E9%81%93%E8%A6%B3%E5%85%89%E3%81%AE%E3%81%8F%E3%81%AB%E3%81%A5%E3%81%8F%E3%82%8A%E6%9D%A1%E4%BE%8B.pdf"
+     },
+     {
+      "name": "北海道観光のにづくり行動計画(やさしい版)",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/7/8/9/2/2/7/_/%E3%81%8F%E3%81%AB%E3%81%A5%E3%81%8F%E3%82%8A%E8%A1%8C%E5%8B%95%E8%A8%88%E7%94%BB(%E5%84%AA%E3%81%97%E3%81%84%E7%89%88).pdf"
+     },
+     {
+      "name": "提出様式(word)",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/7/8/9/2/2/8/_/02.%E6%8F%90%E5%87%BA%E6%A7%98%E5%BC%8F(word).docx"
+     },
+     {
+      "name": "提出様式",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/7/8/9/2/2/9/_/02.%E6%8F%90%E5%87%BA%E6%A7%98%E5%BC%8F(word).pdf"
+     }
+    ],
+    "howto": "",
+    "contact": "経済部観光局観光振興課観光企画\n〒060-8588札幌市中央区北3条西6丁目\n電話:\n011-206-6596\nFax:\n011-232-4120\nお問い合わせフォーム\n観光局観光振興課メニュー"
+   }
   },
   "https://www.pref.aomori.lg.jp/soshiki/kotsu/seikatsu/shohi-keikaku_public-comment.html": {
    "id": "337e31b10e",
@@ -11057,6 +11764,16 @@
    "checked": "2026-12-16",
    "first_seen": "2026-12-15"
   },
+  "https://www.pref.miyagi.jp/soshiki/road/zitennsixaykatuyousuisinnkeikaku.html#d663a971aa": {
+   "id": "d903d3de77",
+   "pref": "宮城県",
+   "title": "宮城県自転車活用推進計画(中間案)",
+   "url": "https://www.pref.miyagi.jp/soshiki/road/zitennsixaykatuyousuisinnkeikaku.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-16",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
   "https://www.pref.miyagi.jp/site/myu/pc2026.html#cbc799199f": {
    "id": "ea32e0578b",
    "pref": "宮城県",
@@ -11263,6 +11980,34 @@
     ],
     "howto": "郵便、ファクシミリ、電子メールにより御提出ください。(電話による意見等の提出はできません。)\n回答様式1~2のいずれかを精神保健推進室宛てに御提出ください。\n以下の内容を必ず記載してください。記載のない場合は、御意見として考慮することができません。\n個人の場合:氏名、住所、電話番号\n団体・企業の場合:名称、代表者の氏名、住所、電話番号\n意見等の提出は日本語に限ります。\n6意見等の募集期間\n令和8年12月15日(火曜)から令和9年1月15日(金曜)まで\n(郵便については当日消印有効です)\n7今後の予定\n皆様から頂いた御意見等とそれに対する宮城県の考え方につきましては、令和9年3月に計画の成案と併せて上記「資料の公表場所」と同じ場所で公表する予定です。なお、皆様から頂いた御意見等に対する県の考え方については、皆様個々人に返信することはありません。\n8その他",
     "contact": "精神保健推進室精神保健推進第二班\n宮城県仙台市青葉区本町3丁目8番1号 7階\n電話番号:022-211-2543\nファックス番号:022-211-2597\n2:ふつう"
+   }
+  },
+  "https://www.pref.miyagi.jp/soshiki/road/zitennsixaykatuyousuisinnkeikaku.html": {
+   "id": "b6fb21783c",
+   "pref": "宮城県",
+   "title": "宮城県自転車活用推進計画(中間案)",
+   "url": "https://www.pref.miyagi.jp/soshiki/road/zitennsixaykatuyousuisinnkeikaku.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-16",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "「宮城県自転車活用推進計画（中間案）」概要版",
+      "url": "https://www.pref.miyagi.jp/documents/68020/gaiyouban.pdf"
+     },
+     {
+      "name": "「宮城県自転車活用推進計画（中間案）」本編",
+      "url": "https://www.pref.miyagi.jp/documents/68020/honnpen.pdf"
+     },
+     {
+      "name": "参考様式（ワード：24KB）",
+      "url": "https://www.pref.miyagi.jp/documents/68020/yoshiki.docx"
+     }
+    ],
+    "howto": "",
+    "contact": "道路課企画調査班\n宮城県仙台市青葉区本町3丁目8番1号\n電話番号:022-211-3162\nファックス番号:022-211-3198\n2:ふつう"
    }
   },
   "https://www.pref.miyagi.jp/soshiki/kankyo-s/sennryaku-kaitei-public-comment.html": {
@@ -18464,6 +19209,72 @@
    "checked": "2026-12-15",
    "first_seen": "2026-11-23"
   },
+  "https://www.pref.ishikawa.lg.jp/syoko/kenkoukeiei.html": {
+   "id": "47104fe057",
+   "pref": "石川県",
+   "title": "「コロナ時代だからこそ取り組む健康経営」講演会について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/kenkoukeiei.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/keieijizokusienkin/puropozaru.html": {
+   "id": "377f3bd200",
+   "pref": "石川県",
+   "title": "「石川県経営持続支援金及び石川県版家賃支援給付金管理運営事業」業務委託先の公募について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/keieijizokusienkin/puropozaru.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkei_shisatsu.html": {
+   "id": "819d1c786e",
+   "pref": "石川県",
+   "title": "岐阜県IoT活用先進企業視察ツアーの参加者募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkei_shisatsu.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkeiseminer.html": {
+   "id": "7f927c1d3d",
+   "pref": "石川県",
+   "title": "AI・IoT導入セミナー・交流会(岐阜県・石川県企業交流会)参加企業の募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkeiseminer.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/iot/ai-iot_h30-2.html": {
+   "id": "1c6360353e",
+   "pref": "石川県",
+   "title": "AI・IoTを活用した業務効率化・省力化支援事業(2次公募)について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/iot/ai-iot_h30-2.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/jouhou/shouryokuka_ai_iot.html": {
+   "id": "57c7e7cf24",
+   "pref": "石川県",
+   "title": "AI・IoTを活用した業務効率化・省力化支援事業について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/jouhou/shouryokuka_ai_iot.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "list": true
+  },
   "https://www.pref.ishikawa.lg.jp/syoko/fund/index.html": {
    "id": "0eab93ab52",
    "pref": "石川県",
@@ -18473,6 +19284,17 @@
    "deadline": null,
    "checked": "2026-12-14",
    "first_seen": "2026-12-14"
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/hitozukurikoubo2ji.html": {
+   "id": "197bffcbe1",
+   "pref": "石川県",
+   "title": "石川県民間提案型地域人づくり事業(処遇改善プロセス)の2次募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/hitozukurikoubo2ji.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "list": true
   },
   "https://www.pref.fukui.lg.jp/doc/kouho/pabukome/publicjissi2.html": {
    "id": "68b09f22a6",
@@ -18778,6 +19600,16 @@
     "contact": "All Rights Reserved."
    }
   },
+  "https://www.pref.nagano.lg.jp/zaisei/kensei/soshiki/yosan/r09/youkyugaiyou.html": {
+   "id": "81c32127b3",
+   "pref": "長野県",
+   "title": "令和9年度当初予算の要求概要について",
+   "url": "https://www.pref.nagano.lg.jp/zaisei/kensei/soshiki/yosan/r09/youkyugaiyou.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
   "https://www.pref.nagano.lg.jp/koho/kensei/koho/public/r08pabukome7.html": {
    "id": "b820823678",
    "pref": "長野県",
@@ -18813,6 +19645,17 @@
    "deadline": null,
    "checked": "2026-12-16",
    "first_seen": "2026-11-27",
+   "list": true
+  },
+  "https://www.pref.nagano.lg.jp/koho/kensei/koho/public/r08pabukome15.html": {
+   "id": "89fe2c8127",
+   "pref": "長野県",
+   "title": "第2次長野県犯罪被害者等支援推進計画(案)について",
+   "url": "https://www.pref.nagano.lg.jp/koho/kensei/koho/public/r08pabukome15.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
    "list": true
   },
   "https://www.pref.nagano.lg.jp/koho/kensei/koho/public/r08pabukome14.html": {
@@ -19410,6 +20253,38 @@
     ],
     "howto": "インターネットフォーム(下記URL)又は郵送・FAX・電子メールのいずれかの方法で提出してください。\n回答フォームURL(LoGoフォーム<外部リンク>)\n郵送、FAX、電子メールの場合は、「意見提出要旨(ワード [Wordファイル/20KB]、PDF [PDFファイル/98KB])」に、住所、氏名(団体、企業等の方はその名称及び担当者名)、連絡先を明記し、以下へ送付してください。\n【宛先】\n岐阜県総合企画部未来創成局デジタル戦略推進課 行\n・郵送:〒500-8570(専用郵便番号のため住所の記載は不要)\n・FAX:058-278-2596\n・電子メール:c11178@pref.gifu.lg.jp\n【留意事項】\n・件名を『「第2期岐阜県DX計画(案)」に対する意見』としてください。(郵送の場合は封筒に記入)\n・「意見提出用紙」は、閲覧場所においても入手できます。\n・連絡先は、提出いただいたご意見の内容に不明な点があった場合等の確認のために使用します。",
     "contact": "岐阜県総合企画部未来創成局デジタル戦略推進課政策調整係\n受付時間:午前8時30分から午後5時15分(土日祝日及び年末年始を除く)\n電話番号:058-272-8153(直通)\nF A X:058-278-2596\n<外部リンク>\nこのページの内容に関するお問い合わせ先"
+   }
+  },
+  "https://www.pref.gifu.lg.jp/page/528353.html": {
+   "id": "e1a3f5093a",
+   "pref": "岐阜県",
+   "title": "岐阜県消防広域化推進計画(改訂案)",
+   "url": "https://www.pref.gifu.lg.jp/page/528353.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-14",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "・岐阜県消防広域化推進計画(改訂案) [PDFファイル／1.69MB]",
+      "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/527035.pdf"
+     },
+     {
+      "name": "・概要版 [PDFファイル／898KB]",
+      "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/527036.pdf"
+     },
+     {
+      "name": "意見提出用紙 [Wordファイル／31KB]",
+      "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/524968.doc"
+     },
+     {
+      "name": "意見提出用紙 [PDFファイル／81KB]",
+      "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/524969.pdf"
+     }
+    ],
+    "howto": "LoGoフォーム(下記URL)又は郵送、FAX、電子メールのいずれかの方法で提出してください。\nURL:https://logoform.jp/f/tuPJh<外部リンク><外部リンク>\n​郵送、FAX、電子メールの場合は、「意見提出用紙」に、住所、氏名(団体、企業の場合はその名称及び氏名)、連絡先を明記し、以下「送付先」へ提出してください。",
+    "contact": "岐阜県危機管理部消防課企画係\n受付時間:午前8時30分から午後5時15分(土日祝日、年末年始(12月29日から1月3日)を除く)\n電話番号:058-272-1122(直通)\nFAX:058-278-2549\n<外部リンク>\nこのページの内容に関するお問い合わせ先"
    }
   },
   "https://www.pref.gifu.lg.jp/page/531034.html": {
@@ -21391,10 +22266,20 @@
    "pref": "滋賀県",
    "title": "意見・情報の募集期間",
    "url": "https://www.pref.shiga.lg.jp/bj00/10105.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-10-24"
+  },
+  "https://www.pref.shiga.lg.jp/bj00/10105.html#f91eeaee09": {
+   "id": "73fa1f15fc",
+   "pref": "滋賀県",
+   "title": "次期「滋賀県行政経営方針」(素案)",
+   "url": "https://www.pref.shiga.lg.jp/bj00/10105.html",
    "start": "2026-10-23",
    "deadline": "2026-11-22",
    "checked": "2026-12-16",
-   "first_seen": "2026-10-24"
+   "first_seen": "2026-12-16"
   },
   "https://www.pref.shiga.lg.jp/menu/14923.html": {
    "id": "0c1f62784c",
@@ -21406,47 +22291,61 @@
    "checked": "2026-12-16",
    "first_seen": "2026-09-28"
   },
-  "https://www.pref.shiga.lg.jp/bj00/34077.html": {
-   "id": "8886dccafd",
+  "https://www.pref.shiga.lg.jp/dk00/press-release/35357.html": {
+   "id": "f98da35b09",
    "pref": "滋賀県",
-   "title": "次期「滋賀県行政経営方針」(素案)のご意見募集ページはこちら",
-   "url": "https://www.pref.shiga.lg.jp/bj00/34077.html",
-   "start": "2026-10-23",
-   "deadline": "2026-11-22",
-   "checked": "2026-11-22",
-   "first_seen": "2026-10-24",
+   "title": "第9期琵琶湖に係る湖沼水質保全計画(原案)のご意見募集ページ",
+   "url": "https://www.pref.shiga.lg.jp/dk00/press-release/35357.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
    "detail": {
     "files": [
      {
-      "name": "滋賀県行政経営方針2030（素案）の概要",
-      "url": "https://www.pref.shiga.lg.jp/documents/34077/20261022095807.pdf"
+      "name": "第9期琵琶湖に係る湖沼水質保全計画（原案）",
+      "url": "https://www.pref.shiga.lg.jp/documents/35357/20261210132457.pdf"
      },
      {
-      "name": "滋賀県行政経営方針2030（素案）",
-      "url": "https://www.pref.shiga.lg.jp/documents/34077/20261022095856.pdf"
-     },
-     {
-      "name": "附属機関（滋賀県行政経営改革委員会）における調査審議の概要",
-      "url": "https://www.pref.shiga.lg.jp/documents/34077/20261022100020.pdf"
-     },
-     {
-      "name": "参考様式（DOCX：21KB）",
-      "url": "https://www.pref.shiga.lg.jp/documents/34077/20261022101507.docx"
+      "name": "第9期琵琶湖に係る湖沼水質保全計画（原案）の概要",
+      "url": "https://www.pref.shiga.lg.jp/documents/35357/20261210132524.pdf"
      }
     ],
     "howto": "",
     "contact": ""
    }
   },
-  "https://www.pref.shiga.lg.jp/ec00/34446.html": {
-   "id": "b49207f4a2",
+  "https://www.pref.shiga.lg.jp/df00/press-release/35472.html": {
+   "id": "78c8145d8f",
    "pref": "滋賀県",
-   "title": "滋賀県障害者差別のない共生社会づくり条例の一部を改正する条例",
-   "url": "https://www.pref.shiga.lg.jp/ec00/34446.html",
-   "start": null,
-   "deadline": null,
+   "title": "第六次滋賀県廃棄物処理計画(原案)のご意見募集ページ",
+   "url": "https://www.pref.shiga.lg.jp/df00/press-release/35472.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
    "checked": "2026-12-16",
-   "first_seen": "2026-10-28"
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "第六次滋賀県廃棄物処理計画（原案）",
+      "url": "https://www.pref.shiga.lg.jp/documents/35472/20261207153806.pdf"
+     },
+     {
+      "name": "第二次滋賀県食品ロス削減推進計画（原案）",
+      "url": "https://www.pref.shiga.lg.jp/documents/35472/20261207153836.pdf"
+     },
+     {
+      "name": "Excel版（XLSX：23KB）",
+      "url": "https://www.pref.shiga.lg.jp/documents/35472/20261208094622.xlsx"
+     },
+     {
+      "name": "PDF版",
+      "url": "https://www.pref.shiga.lg.jp/documents/35472/20261208094642.pdf"
+     }
+    ],
+    "howto": "",
+    "contact": ""
+   }
   },
   "https://www.pref.shiga.lg.jp/ha03/32258.html": {
    "id": "16385c3061",
@@ -21478,6 +22377,56 @@
    "checked": "2026-12-16",
    "first_seen": "2026-12-15"
   },
+  "https://www.pref.kyoto.jp/kateishien/news/r8ichizihogoitaku.html#ac1f58296b": {
+   "id": "83f53e3dcb",
+   "pref": "京都府",
+   "title": "「一時保護委託者の登録等の基準に関する条例(仮称)」骨子案について",
+   "url": "https://www.pref.kyoto.jp/kateishien/news/r8ichizihogoitaku.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  "https://www.pref.kyoto.jp/seikatsu/news/r8minpakuiken.html#90bebd8aca": {
+   "id": "5627219f9f",
+   "pref": "京都府",
+   "title": "「京都府住宅宿泊事業の適切な実施の確保等に関する条例の一部改正」(骨子案)について",
+   "url": "https://www.pref.kyoto.jp/seikatsu/news/r8minpakuiken.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  "https://www.pref.kyoto.jp/hofukuki/pabukome/pabukome2026.html#b5fa409482": {
+   "id": "291bb82f42",
+   "pref": "京都府",
+   "title": "「京都府保健医療計画の中間見直し」(中間案)について",
+   "url": "https://www.pref.kyoto.jp/hofukuki/pabukome/pabukome2026.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  "https://www.pref.kyoto.jp/shogaishien/news/r8-shogaikeikaku.html#67e718a40d": {
+   "id": "c62b315740",
+   "pref": "京都府",
+   "title": "「京都府障害者・障害児総合計画」(中間案)について",
+   "url": "https://www.pref.kyoto.jp/shogaishien/news/r8-shogaikeikaku.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  "https://www.pref.kyoto.jp/shogaishien/news/izonsyou/r8/ikenbosyu.html#12ecea0fd5": {
+   "id": "ff3dfe513e",
+   "pref": "京都府",
+   "title": "「京都府依存症等対策推進計画」(中間案)について",
+   "url": "https://www.pref.kyoto.jp/shogaishien/news/izonsyou/r8/ikenbosyu.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
   "https://www.pref.kyoto.jp/kaigo/news/11ji.html": {
    "id": "65b3600862",
    "pref": "京都府",
@@ -21508,6 +22457,214 @@
     ],
     "howto": "(1)電子メールによる提出\nアドレス:koreishien@pref.kyoto.lg.jp\n(2)郵送による提出\n宛先:〒602-8570(住所記載不要)\n京都府健康福祉部高齢者支援課 介護計画・企画係\n(3)ファクシミリによる提出\n送信先:075-414-4572\n御意見記入用紙(Word版)(ワード:34KB)\n御意見記入用紙(PDF版)(PDF:66KB)\n※電話による意見提出は、御遠慮いただきますようお願いいたします。\n※提出された御意見の内容を確認させていただく場合がありますので、差し支えなければ、氏名、住所、電話番号も御記入願います(個人等に係る情報は、公表いたしません)。\n(4)意見提出フォームによる提出",
     "contact": "健康福祉部高齢者支援課\n京都市上京区下立売通新町西入薮ノ内町\n電話番号:075-414-4567\nファックス:075-414-4572\nkoreishien@pref.kyoto.lg.jp"
+   }
+  },
+  "https://www.pref.kyoto.jp/kateishien/news/r8ichizihogoitaku.html": {
+   "id": "de23d7f2d5",
+   "pref": "京都府",
+   "title": "「一時保護委託者の登録等の基準に関する条例(仮称)」骨子案について",
+   "url": "https://www.pref.kyoto.jp/kateishien/news/r8ichizihogoitaku.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "御意見記入用紙",
+      "url": "https://www.pref.kyoto.jp/kateishien/news/documents/ikenkinyuyoshipdf.pdf"
+     },
+     {
+      "name": "御意見記入用紙（Word）（ワード：19KB）",
+      "url": "https://www.pref.kyoto.jp/kateishien/news/documents/ikenkinyuyoshiword.docx"
+     },
+     {
+      "name": "「一時保護委託者の登録等の基準に関する条例（仮称）」骨子案について",
+      "url": "https://www.pref.kyoto.jp/kateishien/news/documents/ichizihogokosshian.pdf"
+     },
+     {
+      "name": "「一時保護委託者の登録等の基準に関する条例（仮称）」骨子案",
+      "url": "https://www.pref.kyoto.jp/kateishien/news/documents/ichizihogokosshiandeta.pdf"
+     },
+     {
+      "name": "「一時保護委託者の登録等に関する基準（令和8年内閣府令第16号）」",
+      "url": "https://www.pref.kyoto.jp/kateishien/news/documents/ichizihogokunikizyun.pdf"
+     }
+    ],
+    "howto": "",
+    "contact": "健康福祉部家庭・青少年支援課\n京都市上京区下立売通新町西入薮ノ内町\n電話番号:075-414-4582\nファックス:075-414-4792\nkateishien@pref.kyoto.lg.jp"
+   }
+  },
+  "https://www.pref.kyoto.jp/seikatsu/news/r8minpakuiken.html": {
+   "id": "4453cc730c",
+   "pref": "京都府",
+   "title": "「京都府住宅宿泊事業の適切な実施の確保等に関する条例の一部改正」(骨子案)について",
+   "url": "https://www.pref.kyoto.jp/seikatsu/news/r8minpakuiken.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "御意見記入用紙（ワード：26KB）",
+      "url": "https://www.pref.kyoto.jp/seikatsu/news/documents/goikenkinyuyoushi.docx"
+     },
+     {
+      "name": "募集案内",
+      "url": "https://www.pref.kyoto.jp/seikatsu/news/documents/boshuannai.pdf"
+     },
+     {
+      "name": "京都府住宅宿泊事業の適切な実施の確保等に関する条例の一部改正（骨子案）",
+      "url": "https://www.pref.kyoto.jp/seikatsu/news/documents/kaiseikosshi.pdf"
+     },
+     {
+      "name": "現行条例別表",
+      "url": "https://www.pref.kyoto.jp/seikatsu/news/documents/beppyou.pdf"
+     },
+     {
+      "name": "京都府住宅宿泊事業の適切な実施の確保等に関する条例",
+      "url": "https://www.pref.kyoto.jp/seikatsu/news/documents/jyourei.pdf"
+     },
+     {
+      "name": "京都府住宅宿泊事業の適切な実施の確保等に関する条例施行規則",
+      "url": "https://www.pref.kyoto.jp/seikatsu/news/documents/kisoku.pdf"
+     },
+     {
+      "name": "京都府住宅宿泊事業の適切な実施の確保等に関する条例及び同施行規則に係る運用要領（ガイドライン）",
+      "url": "https://www.pref.kyoto.jp/seikatsu/news/documents/gaid210302.pdf"
+     }
+    ],
+    "howto": "「条例改正について」と明記の上、郵便、ファックス、電子メール、意見提出フォーム(京都府・市町村共同電子申請システム)のいずれかの方法で「京都府文化生活部生活衛生課・生活営業係」宛てにお送りください。\n提出された御意見の内容を確認させていただく場合がありますので、差し支えなければ、氏名、住所、電話番号をも御記入願います。(提出された方への問合せのみに使用し、公表はいたしません。)\n恐れ入りますが、電話による御意見提出は御遠慮いただきますようお願いします。\n(注)様式は問いません。必要に応じて、御意見記入用紙(ワード:26KB)をお使いください。\n郵送\n〒602-8570(専用郵便番号のため住所記載不要)\n京都府文化生活部生活衛生課・生活営業係\nファックス\nファックス番号:075-414-4780\n電子メール\nアドレス:seikatsu@pref.kyoto.lg.jp\n意見提出フォーム(京都府・市町村共同電子申請システム)",
+    "contact": "文化生活部生活衛生課\n京都市上京区下立売通新町西入薮ノ内町\n電話番号:075-414-4761\nファックス:075-414-4780\nseikatsu@pref.kyoto.lg.jp"
+   }
+  },
+  "https://www.pref.kyoto.jp/hofukuki/pabukome/pabukome2026.html": {
+   "id": "023dfb8fc3",
+   "pref": "京都府",
+   "title": "「京都府保健医療計画の中間見直し」(中間案)について",
+   "url": "https://www.pref.kyoto.jp/hofukuki/pabukome/pabukome2026.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "保健医療計画の中間見直し（中間案）概要",
+      "url": "https://www.pref.kyoto.jp/hofukuki/pabukome/documents/tyuukan_an_gaiyou.pdf"
+     },
+     {
+      "name": "保健医療計画の中間見直し（中間案）本文",
+      "url": "https://www.pref.kyoto.jp/hofukuki/pabukome/documents/tyuukan_an_syousai.pdf"
+     },
+     {
+      "name": "パブリックコメント意見様式（ワード：26KB）",
+      "url": "https://www.pref.kyoto.jp/hofukuki/pabukome/documents/iken_yousiki.docx"
+     }
+    ],
+    "howto": "",
+    "contact": "健康福祉部健康福祉総務課\n京都市上京区下立売通新町西入薮ノ内町\n電話番号:075-414-4554\nファックス:075-414-4694\nkenfukuso@pref.kyoto.lg.jp"
+   }
+  },
+  "https://www.pref.kyoto.jp/shogaishien/news/r8-shogaikeikaku.html": {
+   "id": "fda154a154",
+   "pref": "京都府",
+   "title": "「京都府障害者・障害児総合計画」(中間案)について",
+   "url": "https://www.pref.kyoto.jp/shogaishien/news/r8-shogaikeikaku.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "ご意見記入用紙（ワード：18KB）",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/01goikenkinyuuyoushi.docx"
+     },
+     {
+      "name": "京都府障害者・障害児総合計画(中間案)の検討状況について",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/02kentoujokyo.pdf"
+     },
+     {
+      "name": "京都府障害者・障害児総合計画(中間案)の概要",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/03gaiyou.pdf"
+     },
+     {
+      "name": "京都府障害者・障害児総合計画(中間案)",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/04tyuukanann.pdf"
+     },
+     {
+      "name": "きょうとふしょうがいしゃ・しょうがいじそうごうけいかく(ちゅうかんあん)のけんとうじょうきょうについて",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/05kentojokyohurigana_1.pdf"
+     },
+     {
+      "name": "きょうとふしょうがいしゃ・しょうがいじそうごうけいかく(ちゅうかんあん)のがいよう",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/06gaiyouhurigana_1.pdf"
+     },
+     {
+      "name": "きょうとふしょうがいしゃ・しょうがいじそうごうけいかく(ちゅうかんあん)",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/07tyuukannannhurigana.pdf"
+     },
+     {
+      "name": "京都府障害者・障害児総合計画(中間案)の検討状況について",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/08kentoujokyoyomiage.pdf"
+     },
+     {
+      "name": "京都府障害者・障害児総合計画(中間案)の検討状況について（ワード：15KB）",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/09kentoujokyoyomiage.docx"
+     },
+     {
+      "name": "京都府障害者・障害児総合計画(中間案)の概要",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/10gaiyoyomiage.pdf"
+     },
+     {
+      "name": "京都府障害者・障害児総合計画(中間案)の概要（ワード：20KB）",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/11gaiyoyomiage.docx"
+     },
+     {
+      "name": "京都府障害者・障害児総合計画(中間案)",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/12tyuukanannyomiage.pdf"
+     },
+     {
+      "name": "京都府障害者・障害児総合計画(中間案)（ワード：94KB）",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/documents/13tyuukanannyomiage.docx"
+     }
+    ],
+    "howto": "〇京都府電子申請サービスによる提出\nhttps://apply.e-tumo.jp/pref-kyoto-u/offer/offerList_detail?tempSeq=3847(外部リンク)\n〇E-mailによる提出\nshogaishien@pref.kyoto.lg.jp\n〇郵便による提出\n〒602-8570(住所の記載は不要です)\n京都府健康福祉部障害者支援課\n〇FAXによる提出\n075-414-4597\n〇電話による意見提出は、御遠慮いただきますようお願いします。\nご意見をお書きいただく様式は自由ですが、よろしければご利用ください。\nご意見記入用紙(ワード:18KB)",
+    "contact": "健康福祉部障害者支援課\n京都市上京区下立売通新町西入薮ノ内町\n電話番号:075-414-4611\nファックス:075-414-4597\nshogaishien@pref.kyoto.lg.jp"
+   }
+  },
+  "https://www.pref.kyoto.jp/shogaishien/news/izonsyou/r8/ikenbosyu.html": {
+   "id": "d8599dfc75",
+   "pref": "京都府",
+   "title": "「京都府依存症等対策推進計画」(中間案)について",
+   "url": "https://www.pref.kyoto.jp/shogaishien/news/izonsyou/r8/ikenbosyu.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "御意見記入用紙（ワード：33KB）",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/izonsyou/r8/documents/goikenkinyuuyousi.doc"
+     },
+     {
+      "name": "〇京都府依存症等対策推進計画（中間案）の検討状況について",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/izonsyou/r8/documents/kentoujoukyou.pdf"
+     },
+     {
+      "name": "〇京都府依存症等対策推進計画（中間案）の概要",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/izonsyou/r8/documents/gaiyou.pdf"
+     },
+     {
+      "name": "〇京都府依存症等対策推進計画（中間案）",
+      "url": "https://www.pref.kyoto.jp/shogaishien/news/izonsyou/r8/documents/izonsyoutyuukanan.pdf"
+     }
+    ],
+    "howto": "〇京都府電子申請サービスによる提出\nhttps://apply.e-tumo.jp/pref-kyoto-u/offer/offerList_detail?tempSeq=3848(外部リンク)\n〇E-mailによる提出\nshogaishien@pref.kyoto.lg.jp\n〇郵便による提出\n〒602-8570(住所の記載は不要です。)\n健康福祉部障害者支援課\n〇FAXによる提出\n075-414-4597\n〇電話による意見提出は、御遠慮いただきますようお願いします。\n御意見をお書きいただく様式は自由ですが、よろしければ御利用ください。\n御意見記入用紙(ワード:33KB)",
+    "contact": "健康福祉部障害者支援課\n京都市上京区下立売通新町西入薮ノ内町\n電話番号:075-414-4732\nファックス:075-414-4597\nshogaishien@pref.kyoto.lg.jp"
    }
   },
   "https://www.pref.kyoto.jp/keikaku/r8publiccoment02.html#569741e7ef": {
@@ -23100,6 +24257,388 @@
    "checked": "2026-12-16",
    "first_seen": "2026-09-28"
   },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/19/370762.html#565a12597e": {
+   "id": "cb3a1bf3e4",
+   "pref": "山口県",
+   "title": "やまぐち未来躍進プラン(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/19/370762.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/35/371093.html#bf3a43a42a": {
+   "id": "1ea5f80a9e",
+   "pref": "山口県",
+   "title": "山口県消費者基本計画 第5次改定版(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/35/371093.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/35/372741.html#a394d3f917": {
+   "id": "10366dd42a",
+   "pref": "山口県",
+   "title": "山口県県民活動促進基本計画 第5次改定版(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/35/372741.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/38/367870.html#71cad222ff": {
+   "id": "a02a8d21d0",
+   "pref": "山口県",
+   "title": "山口県環境影響評価条例及び同条例施行規則の一部改正案",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/38/367870.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/39/370793.html#9a741683ca": {
+   "id": "e6bfe5f86c",
+   "pref": "山口県",
+   "title": "山口県食の安心・安全推進基本計画(第4次改定版)(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/39/370793.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/41/132821.html#344fe3f5b2": {
+   "id": "98946d01ef",
+   "pref": "山口県",
+   "title": "第14次鳥獣保護管理事業計画(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/41/132821.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/41/132821.html#b74342750d": {
+   "id": "573815b1ce",
+   "pref": "山口県",
+   "title": "第6期第二種特定鳥獣(二ホンジカ)管理計画(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/41/132821.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/41/132821.html#ad6e93dbda": {
+   "id": "c620cc5817",
+   "pref": "山口県",
+   "title": "第6期第二種特定鳥獣(イノシシ)管理計画(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/41/132821.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/41/132821.html#f22fdf98b0": {
+   "id": "af727e99e8",
+   "pref": "山口県",
+   "title": "第4期第二種特定鳥獣(ニホンザル)管理計画(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/41/132821.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/41/132821.html#3ddeea337f": {
+   "id": "f35256e0e3",
+   "pref": "山口県",
+   "title": "第6期第二種特定鳥獣(ツキノワグマ)管理計画(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/41/132821.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/82/368174.html#ebdabf2d2e": {
+   "id": "f04d7d4227",
+   "pref": "山口県",
+   "title": "やまぐち産業イノベーション戦略(第3次改定版)素案",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/82/368174.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/82/370893.html#15f17777e7": {
+   "id": "589b41e740",
+   "pref": "山口県",
+   "title": "やまぐち産業労働プラン(第1次改定版)素案",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/82/370893.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/254/372950.html#aecdeeb8ab": {
+   "id": "9480ecc992",
+   "pref": "山口県",
+   "title": "やまぐちGX推進戦略(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/254/372950.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/19/370762.html": {
+   "id": "9098d19c7d",
+   "pref": "山口県",
+   "title": "やまぐち未来躍進プラン(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/19/370762.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "やまぐち未来躍進プラン≪素案の概要≫",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/257859.pdf"
+     },
+     {
+      "name": "やまぐち未来躍進プラン（素案）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/257860.pdf"
+     }
+    ],
+    "howto": "(1)提出先\n〒753-8501 山口市滝町1-1 山口県総合企画部政策企画課政策班",
+    "contact": ""
+   }
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/35/371093.html": {
+   "id": "7b5077cd05",
+   "pref": "山口県",
+   "title": "山口県消費者基本計画 第5次改定版(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/35/371093.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "「山口県消費者基本計画 第5次改定版（素案）」（概要）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/life/371093_717685_misc.pdf"
+     },
+     {
+      "name": "「山口県消費者基本計画 第5次改定版（素案）」（全文）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/life/371093_717686_misc.pdf"
+     }
+    ],
+    "howto": "(1) 提出先\n〒753-8501 山口県山口市滝町1-1\n山口県環境生活部県民生活課消費生活センター消費者政策班\n電話 083-933-2608",
+    "contact": ""
+   }
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/35/372741.html": {
+   "id": "1d15c01c00",
+   "pref": "山口県",
+   "title": "山口県県民活動促進基本計画 第5次改定版(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/35/372741.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "「山口県県民活動促進基本計画 第5次改定版（素案）」（概要）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/life/372741_722122_misc.pdf"
+     },
+     {
+      "name": "「山口県県民活動促進基本計画 第5次改定版（素案）」（全文）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/life/372741_722123_misc.pdf"
+     }
+    ],
+    "howto": "(1) 提出先\n〒753-8501 山口県山口市滝町1-1\n山口県環境生活部県民生活課県民活動推進班\n電話 083-933-2614",
+    "contact": ""
+   }
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/38/367870.html": {
+   "id": "07df9b256c",
+   "pref": "山口県",
+   "title": "山口県環境影響評価条例及び同条例施行規則の一部改正案",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/38/367870.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "山口県環境影響評価条例及び同条例施行規則の一部改正について（概要）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/257440.pdf"
+     },
+     {
+      "name": "山口県環境影響評価条例の一部改正案（全文）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258002.pdf"
+     },
+     {
+      "name": "山口県環境影響評価条例施行規則の一部改正案（全文）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258661.pdf"
+     }
+    ],
+    "howto": "(1)提出先\n〒753-8501 山口市滝町1-1\n山口県 環境生活部 環境政策課 環境アセスメント班\n電話 083-933-2933",
+    "contact": ""
+   }
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/39/370793.html": {
+   "id": "482890746e",
+   "pref": "山口県",
+   "title": "山口県食の安心・安全推進基本計画(第4次改定版)(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/39/370793.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "「山口県食の安心・安全推進基本計画（第4次改定版）」（素案）（概要）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/257910.pdf"
+     },
+     {
+      "name": "「山口県食の安心・安全推進基本計画（第4次改定版）」（素案）（全文）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/257912.pdf"
+     }
+    ],
+    "howto": "(1)提出先\n〒753-8501 山口市滝町1-1\n山口県環境生活部生活衛生課 食の安心・安全推進班\n電話 083-933-2974",
+    "contact": ""
+   }
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/41/132821.html": {
+   "id": "93005e6fc5",
+   "pref": "山口県",
+   "title": "第14次鳥獣保護管理事業計画(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/41/132821.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "第14次鳥獣保護管理事業計画（素案）（概要）.pdf",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258261.pdf"
+     },
+     {
+      "name": "第14次鳥獣保護管理事業計画（素案）（全文）.pdf",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258267.pdf"
+     },
+     {
+      "name": "第6期第二種特定鳥獣（ニホンジカ）管理計画（素案）（概要）.pdf",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258262.pdf"
+     },
+     {
+      "name": "第6期第二種特定鳥獣（ニホンジカ）管理計画（素案）（全文）.pdf",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258269.pdf"
+     },
+     {
+      "name": "第6期第二種特定鳥獣（イノシシ）管理計画（素案）（概要）.pdf",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258263.pdf"
+     },
+     {
+      "name": "第6期第二種特定鳥獣（イノシシ）管理計画（素案）（全文）.pdf",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258270.pdf"
+     },
+     {
+      "name": "第4期第二種特定鳥獣（ニホンザル）管理計画（素案）（概要）.pdf",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258265.pdf"
+     },
+     {
+      "name": "第4期第二種特定鳥獣（ニホンザル）管理計画（素案）（全文）.pdf",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258271.pdf"
+     },
+     {
+      "name": "第6期第二種特定鳥獣（ツキノワグマ）管理計画（素案）（概要）.pdf",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258474.pdf"
+     },
+     {
+      "name": "第6期第二種特定鳥獣（ツキノワグマ）管理計画（素案）（全文）.pdf",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/258272.pdf"
+     }
+    ],
+    "howto": "(1) 提出先\n〒753-0501 山口市滝町1-1\n山口県環境生活部自然保護課 自然・野生生物保護班\n電話 083-933-3050",
+    "contact": "自然保護課\nTel:083-933-3050\nFax:083-933-3069\nMail:a15600@pref.yamaguchi.lg.jp\n<外部リンク>\n見つからないときは"
+   }
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/82/368174.html": {
+   "id": "85a8cb13fa",
+   "pref": "山口県",
+   "title": "やまぐち産業イノベーション戦略(第3次改定版)素案",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/82/368174.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "やまぐち産業イノベーション戦略（第3次改定版）素案（概要）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/life/368174_711878_misc.pdf"
+     },
+     {
+      "name": "やまぐち産業イノベーション戦略（第3次改定版）素案（本文）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/life/368174_711879_misc.pdf"
+     }
+    ],
+    "howto": "(1) 提出先\n〒753-8501 山口市滝町1番1号\n山口県産業労働部産業政策課\n電話 083-933-3166",
+    "contact": ""
+   }
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/82/370893.html": {
+   "id": "ce60cbb24d",
+   "pref": "山口県",
+   "title": "やまぐち産業労働プラン(第1次改定版)素案",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/82/370893.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "やまぐち産業労働プラン（第1次改定版）素案（概要）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/life/370893_717112_misc.pdf"
+     },
+     {
+      "name": "やまぐち産業労働プラン（第1次改定版）素案（全文）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/life/370893_717113_misc.pdf"
+     }
+    ],
+    "howto": "(1) 提出先\n〒753-8501 山口市滝町1番1号\n山口県産業労働部産業政策課\n電話 083-933-3166",
+    "contact": ""
+   }
+  },
+  "https://www.pref.yamaguchi.lg.jp/soshiki/254/372950.html": {
+   "id": "54960b5a65",
+   "pref": "山口県",
+   "title": "やまぐちGX推進戦略(素案)",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/254/372950.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "やまぐちGX推進戦略（素案）（概要）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/257865.pdf"
+     },
+     {
+      "name": "やまぐちGX推進戦略（素案）（本文）",
+      "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/257866.pdf"
+     }
+    ],
+    "howto": "(1) 提出先\n〒753-8501 山口市滝町1-1\n山口県産業労働部産業脱炭素化推進室\n電話 083-933-2474",
+    "contact": ""
+   }
+  },
   "https://www.pref.yamaguchi.lg.jp/soshiki/94/367189.html": {
    "id": "23523b84ee",
    "pref": "山口県",
@@ -24623,6 +26162,34 @@
    "checked": "2026-12-16",
    "first_seen": "2026-09-28"
   },
+  "https://www.pref.fukuoka.lg.jp/contents/fukusi-carer-kobo.html": {
+   "id": "70de1c7bad",
+   "pref": "福岡県",
+   "title": "「福岡県ケアラー支援条例案」に対する意見公募について",
+   "url": "https://www.pref.fukuoka.lg.jp/contents/fukusi-carer-kobo.html",
+   "start": null,
+   "deadline": "2027-01-04",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "福岡県ケアラー支援条例案 [PDFファイル／170KB]",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/305895.pdf"
+     },
+     {
+      "name": "意見書様式 [PDFファイル／61KB]",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/306014.pdf"
+     },
+     {
+      "name": "意見書様式 [Wordファイル／14KB]",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/306015.docx"
+     }
+    ],
+    "howto": "意見欄に必要事項(氏名及び住所(法人の又は団体の場合は、名称、代表者の氏名及び主たる事務所の所在地)並びに連絡先(電話番号または電子メールアドレス)を明記の上、意見提出期限までに、下記提出先に郵送、ファクシミリ又は電子メールにより提出してください。\nなお、ご意見を正確に把握する必要があるため、電話によるご意見はお受けしておりません。\n意見書の様式は、次のとおりです。\n意見書様式 [PDFファイル/61KB]\n意見書様式 [Wordファイル/14KB]",
+    "contact": ""
+   }
+  },
   "https://www.pref.fukuoka.lg.jp/contents/ikenkoubo.html": {
    "id": "db41f151eb",
    "pref": "福岡県",
@@ -25330,6 +26897,38 @@
    "deadline": null,
    "checked": "2026-12-16",
    "first_seen": "2026-09-28"
+  },
+  "https://www.pref.miyazaki.lg.jp/shogaifukushi/press/2026/12/20261209145821.html": {
+   "id": "110ac9322e",
+   "pref": "宮崎県",
+   "title": "第8期宮崎県障がい福祉計画(第4期宮崎県障がい児福祉計画)(素案)の意見公募(パブリック・コメント)について",
+   "url": "https://www.pref.miyazaki.lg.jp/shogaifukushi/press/2026/12/20261209145821.html",
+   "start": "2026-12-16",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "detail": {
+    "files": [
+     {
+      "name": "第8期宮崎県障がい福祉計画(第4期宮崎県障がい児福祉計画)(素案)の概要版",
+      "url": "https://www.pref.miyazaki.lg.jp/documents/114858/114858_20261211154821-1.pdf"
+     },
+     {
+      "name": "第8期宮崎県障がい福祉計画(第4期宮崎県障がい児福祉計画)(素案)",
+      "url": "https://www.pref.miyazaki.lg.jp/documents/114858/114858_20261211154836-1.pdf"
+     },
+     {
+      "name": "「第8期宮崎県障がい福祉計画(第4期宮崎県障がい児福祉計画)(素案)」に対する御意見記入用紙（ワード：46KB）",
+      "url": "https://www.pref.miyazaki.lg.jp/documents/114858/114858_20261211154915-1.doc"
+     },
+     {
+      "name": "「第8期宮崎県障がい福祉計画(第4期宮崎県障がい児福祉計画)(素案)」に対する御意見記入用紙",
+      "url": "https://www.pref.miyazaki.lg.jp/documents/114858/114858_20261211154927-1.pdf"
+     }
+    ],
+    "howto": "所定の「御意見記入用紙」に必要事項を記入の上、以下のいずれかの方法により「宮崎県福祉保健部障がい福祉課」宛てに御提出ください。\n<郵送>〒880-8501(住所は記入不要)宮崎県福祉保健部障がい福祉課\n<ファクス>0985-26-7340\n<メールアドレス>shogaifukushi@pref.miyazaki.lg.jp(障がい福祉課代表アドレス)\n「第8期宮崎県障がい福祉計画(第4期宮崎県障がい児福祉計画)(素案)」に対する御意見記入用紙(ワード:46KB)\n「第8期宮崎県障がい福祉計画(第4期宮崎県障がい児福祉計画)(素案)」に対する御意見記入用紙(PDF:146KB)",
+    "contact": "所属:障がい福祉課\n担当者名:馬場\n電話:0985-26-7068\nファクス:0985-26-7340\nメールアドレス:shogaifukushi@pref.miyazaki.lg.jp\nサイトのご利用について"
+   }
   },
   "https://www.pref.miyazaki.lg.jp/shizen/press/2026/12/20261208185528.html": {
    "id": "8862bdbb08",
