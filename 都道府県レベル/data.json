@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:15+09:00",
+ "updated": "2026-12-18T16:23+09:00",
  "status": {
   "北海道": {
    "url": "https://www.pref.hokkaido.lg.jp/public.html",
@@ -100,7 +100,7 @@
   "石川県": {
    "url": "https://www.pref.ishikawa.lg.jp/kensei/koho/publiccomment/index.html",
    "error": null,
-   "open": 2,
+   "open": 4,
    "checked": "2026-12-18"
   },
   "福井県": {
@@ -244,7 +244,7 @@
   "佐賀県": {
    "url": "https://www.pref.saga.lg.jp/list00726.html",
    "error": null,
-   "open": 0,
+   "open": 1,
    "checked": "2026-12-18"
   },
   "長崎県": {
@@ -1693,7 +1693,7 @@
    "start": "2026-12-04",
    "deadline": "2026-12-25",
    "checked": "2026-12-18",
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-18",
    "tags": [
     "社会保障"
    ],
@@ -2409,8 +2409,8 @@
    "url": "https://www.pref.kochi.lg.jp/doc/2026112500069/",
    "start": "2026-11-27",
    "deadline": "2026-12-28",
-   "checked": "2026-12-12",
-   "first_seen": "2026-11-28",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
    "detail": {
     "files": [
      {
@@ -2434,8 +2434,8 @@
    "url": "https://www.pref.kochi.lg.jp/doc/2026112500106/",
    "start": "2026-11-27",
    "deadline": "2026-12-28",
-   "checked": "2026-12-12",
-   "first_seen": "2026-11-28",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
    "detail": {
     "files": [
      {
@@ -3966,8 +3966,8 @@
    "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/",
    "start": "2026-12-08",
    "deadline": "2027-01-06",
-   "checked": "2026-12-15",
-   "first_seen": "2026-12-08",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
    "detail": {
     "files": [
      {
@@ -5365,7 +5365,7 @@
    "start": "2026-12-02",
    "deadline": "2027-01-08",
    "checked": "2026-12-18",
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-18",
    "detail": {
     "files": [
      {
@@ -8942,6 +8942,31 @@
    "tags": []
   },
   {
+   "id": "7dc7ed1a5e",
+   "pref": "佐賀県",
+   "title": "「第4次佐賀県食の安全・安心推進基本計画(案)」についての意見募集(募集期間:令和8年12月18日~令和9年1月18日)",
+   "url": "https://www.pref.saga.lg.jp/kiji00388843/index.html",
+   "start": "2026-12-18",
+   "deadline": "2027-01-18",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "detail": {
+    "files": [
+     {
+      "name": "「第4次佐賀県食の安全・安心推進基本計画」（案）",
+      "url": "https://www.pref.saga.lg.jp/kiji00388843/3_88843_407858_up_y2jtm447.pdf"
+     },
+     {
+      "name": "「第4次佐賀県食の安全・安心推進基本計画 詳細版」（案）",
+      "url": "https://www.pref.saga.lg.jp/kiji00388843/3_88843_407859_up_8bq1eo76.pdf"
+     }
+    ],
+    "howto": "(1) 郵送の場合(締切日必着)\n郵便番号 840-8570(住所の記載は不要です。)\n佐賀県 県民環境部 くらしの安全安心課 食育・計量担当\n(2) ファクシミリの場合\n0952-25-7327\n(3) 電子メールの場合\nkurashianzen@pref.saga.lg.jp",
+    "contact": ""
+   },
+   "tags": []
+  },
+  {
    "id": "d512e94ea8",
    "pref": "北海道",
    "title": "北海道環境影響評価条例施行規則の一部を改正する規則(素案)に係る道民意見(パブリックコメント)の募集について",
@@ -9175,6 +9200,39 @@
     ],
     "howto": "",
     "contact": "愛媛県 保健福祉部 社会福祉医療局 医療保険課 国保係\nTel:089-912-2435 Fax:089-912-2439\n資料(PDFファイル)"
+   }
+  },
+  {
+   "id": "5d8442e82c",
+   "pref": "石川県",
+   "title": "石川県歯と口腔の健康づくり推進条例の一部改正(案)",
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/kaikaku/hajoureikaisei/pubcomme.html",
+   "start": "2026-12-18",
+   "deadline": "2027-01-18",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "tags": [],
+   "detail": {
+    "files": [
+     {
+      "name": "石川県歯と口腔の健康づくり推進条例の一部を改正する条例（案）の概要",
+      "url": "https://www.pref.ishikawa.lg.jp/gikai/kaikaku/hajoureikaisei/documents/kaisei_pubcomme_gaiyou.pdf"
+     },
+     {
+      "name": "新旧対照表",
+      "url": "https://www.pref.ishikawa.lg.jp/gikai/kaikaku/hajoureikaisei/documents/kaisei_pubcomme_shinkyu.pdf"
+     },
+     {
+      "name": "Word様式（ワード：28KB）",
+      "url": "https://www.pref.ishikawa.lg.jp/gikai/kaikaku/hajoureikaisei/documents/iken-hajoureikaisei.docx"
+     },
+     {
+      "name": "PDF様式",
+      "url": "https://www.pref.ishikawa.lg.jp/gikai/kaikaku/hajoureikaisei/documents/iken-hajoureikaisei.pdf"
+     }
+    ],
+    "howto": "所定のご意見用紙に氏名、住所、ご意見等を記入のうえ、郵送、FAX、電子メールのいずれかの方法で提出してください。\nご意見用紙( Word様式(ワード:28KB) / PDF様式(PDF:75KB) )\nご意見を正確に承るため、電話や口頭によるご意見はお受けしておりません。\nまた、氏名、住所の記載がないものについても、お受けいたしかねますので、ご了承願います。",
+    "contact": "所属課:議会事務局\n石川県金沢市鞍月1丁目1番地\n電話番号:076-225-1036\nファクス番号:076-225-1037\n2:ふつう"
    }
   },
   {
@@ -19845,760 +19903,6 @@
     "contact": "所属課室:生活環境文化部県民生活課水雪土地対策係\n〒930-8501 富山市新総曲輪1-7 県庁南別館3階\n電話番号:076-444-3126\nファックス番号:076-444-3477"
    }
   },
-  "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/publicr8.html#bebcef6db4": {
-   "id": "67e110be71",
-   "pref": "石川県",
-   "title": "石川県国民健康保険運営方針(中間見直し案)",
-   "url": "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/publicr8.html",
-   "start": "2026-12-04",
-   "deadline": "2026-12-25",
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-04"
-  },
-  "https://www.pref.ishikawa.lg.jp/kenju/shisaku/taishin/taishinr8.html#47a1b038b3": {
-   "id": "86695cf904",
-   "pref": "石川県",
-   "title": "石川県耐震改修促進計画(案)",
-   "url": "https://www.pref.ishikawa.lg.jp/kenju/shisaku/taishin/taishinr8.html",
-   "start": "2026-10-20",
-   "deadline": "2026-11-10",
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-20"
-  },
-  "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/publicr8.html": {
-   "id": "3f1327d73b",
-   "pref": "石川県",
-   "title": "石川県国民健康保険運営方針(中間見直し案)",
-   "url": "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/publicr8.html",
-   "start": "2026-12-04",
-   "deadline": "2026-12-25",
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-04",
-   "detail": {
-    "files": [
-     {
-      "name": "概要",
-      "url": "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/documents/uneihoushin_an_gaiyour8.pdf"
-     },
-     {
-      "name": "運営方針（中間見直し案）",
-      "url": "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/documents/uneihoushin_anr8.pdf"
-     },
-     {
-      "name": "運営方針（中間見直し案）新旧対照表",
-      "url": "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/documents/uneihoushin_an_shinkyuur8.pdf"
-     },
-     {
-      "name": "ワード（ワード：22KB）",
-      "url": "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/documents/ikenyoushikir8.docx"
-     },
-     {
-      "name": "PDF",
-      "url": "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/documents/ikenyoushikir8.pdf"
-     }
-    ],
-    "howto": "",
-    "contact": "所属課:健康福祉部医療支援課\n電話番号:076-225-1432\nファクス番号:076-225-1434\n2:ふつう"
-   }
-  },
-  "https://www.pref.ishikawa.lg.jp/kenju/shisaku/taishin/taishinr8.html": {
-   "id": "2cc49cc891",
-   "pref": "石川県",
-   "title": "石川県耐震改修促進計画(案)",
-   "url": "https://www.pref.ishikawa.lg.jp/kenju/shisaku/taishin/taishinr8.html",
-   "start": "2026-10-20",
-   "deadline": "2026-11-10",
-   "checked": "2026-11-10",
-   "first_seen": "2026-10-20",
-   "detail": {
-    "files": [
-     {
-      "name": "「石川県耐震改修促進計画（案）」概要版",
-      "url": "https://www.pref.ishikawa.lg.jp/kenju/shisaku/taishin/documents/r8taisinkaisyuupabukomegaiyou2.pdf"
-     },
-     {
-      "name": "「石川県耐震改修促進計画（案）」",
-      "url": "https://www.pref.ishikawa.lg.jp/kenju/shisaku/taishin/documents/r8taisinkaisyuupabukomesiryou2.pdf"
-     },
-     {
-      "name": "ご意見用紙（ワード：21KB）",
-      "url": "https://www.pref.ishikawa.lg.jp/kenju/shisaku/taishin/documents/ikenyoushikitaisin2.docx"
-     },
-     {
-      "name": "ご意見用紙",
-      "url": "https://www.pref.ishikawa.lg.jp/kenju/shisaku/taishin/documents/ikenyoushikitaisin2.pdf"
-     }
-    ],
-    "howto": "ご意見用紙に、氏名、住所、ご意見等を記入のうえ、郵送、電子メール、FAXのいずれかの方法で提出してください。\n※なお、お電話や口頭によるご意見、氏名や住所等の記載がないものはお受けできませんのでご注意ください。\nご意見用紙(ワード:21KB)\nご意見用紙(PDF:94KB)",
-    "contact": "所属課:土木部建築住宅課\n石川県金沢市鞍月1丁目1番地\n電話番号:076-225-1778\nファクス番号:076-225-1779\n2:ふつう"
-   }
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/syokubunka/publiccomment2026.html": {
-   "id": "c911515945",
-   "pref": "石川県",
-   "title": "いしかわ食文化振興行動宣言(案)",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/syokubunka/publiccomment2026.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-09-28",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/johosei/digital/vision_pubkomments.html": {
-   "id": "c1d4e7ca08",
-   "pref": "石川県",
-   "title": "石川県DXビジョン(素案)",
-   "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/vision_pubkomments.html",
-   "start": "2026-09-07",
-   "deadline": "2026-10-09",
-   "checked": "2026-09-28",
-   "first_seen": "2026-09-28",
-   "detail": {
-    "files": [
-     {
-      "name": "（概要版）石川県DXビジョン",
-      "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/documents/overview_dx-vision.pdf"
-     },
-     {
-      "name": "石川県DXビジョン（素案）",
-      "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/documents/draft_dx-vision.pdf"
-     },
-     {
-      "name": "Word版（ワード：21KB）",
-      "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/documents/ikenyoushi.docx"
-     },
-     {
-      "name": "PDF版",
-      "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/documents/ikenyoushi.pdf"
-     }
-    ],
-    "howto": "",
-    "contact": "所属課:総務部デジタル推進監室\n石川県金沢市鞍月1丁目1番地\n電話番号:076-225-1320\n2:ふつう"
-   }
-  },
-  "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/bousaikeikaku/public_comment/20261013.html": {
-   "id": "c84f4e2a55",
-   "pref": "石川県",
-   "title": "石川県避難計画要綱(案)",
-   "url": "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/bousaikeikaku/public_comment/20261013.html",
-   "start": "2026-10-09",
-   "deadline": "2026-11-09",
-   "checked": "2026-11-09",
-   "first_seen": "2026-10-13",
-   "detail": {
-    "files": [
-     {
-      "name": "「石川県避難計画要綱」改定（案）の概要",
-      "url": "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/bousaikeikaku/public_comment/documents/1_gaiyo.pdf"
-     },
-     {
-      "name": "「石川県避難計画要綱 参考資料2 避難ルート」改定（案）",
-      "url": "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/bousaikeikaku/public_comment/documents/2_sankosiryo2.pdf"
-     },
-     {
-      "name": "「石川県避難計画要綱」 新旧対照表",
-      "url": "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/bousaikeikaku/public_comment/documents/3-1_keikakusinkyu.pdf"
-     },
-     {
-      "name": "「石川県避難計画要綱 参考資料2 避難ルート」 新旧対照表",
-      "url": "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/bousaikeikaku/public_comment/documents/3-2_sankosiryosinkyu.pdf"
-     },
-     {
-      "name": "意見書（ワード：19KB）",
-      "url": "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/bousaikeikaku/public_comment/documents/ikensho.docx"
-     }
-    ],
-    "howto": "",
-    "contact": "所属課:危機管理部防災対策課\n石川県金沢市鞍月1丁目1番地\n電話番号:076-225-1483\nファクス番号:076-225-1484\n2:ふつう"
-   }
-  },
-  "https://www.pref.ishikawa.lg.jp/bousai/jyorei.html": {
-   "id": "a24527bf30",
-   "pref": "石川県",
-   "title": "石川県防災・減災推進条例(案)",
-   "url": "https://www.pref.ishikawa.lg.jp/bousai/jyorei.html",
-   "start": "2026-11-04",
-   "deadline": "2026-11-20",
-   "checked": "2026-11-20",
-   "first_seen": "2026-11-05",
-   "detail": {
-    "files": [
-     {
-      "name": "「石川県防災・減災推進条例」（案）",
-      "url": "https://www.pref.ishikawa.lg.jp/bousai/documents/bousaigensaijyoreian.pdf"
-     },
-     {
-      "name": "意見書様式（ワード：22KB）",
-      "url": "https://www.pref.ishikawa.lg.jp/bousai/documents/ikensyo.docx"
-     },
-     {
-      "name": "意見書様式",
-      "url": "https://www.pref.ishikawa.lg.jp/bousai/documents/ikensyo.pdf"
-     }
-    ],
-    "howto": "意見書に下記事項をご記載のうえ、郵送、FAXまたは電子メールのいずれかの方法でご提出ください\n意見書様式(ワード:22KB)\n意見書様式(PDF:99KB)\n・個人でのご提出:氏名、住所、ご意見\n・法人、その他の団体からのご提出:名称、代表者氏名、所在地、ご意見\n※電話や口頭でのご意見、意見書に氏名、住所等の記載がないものはお受けできませんのでご注意ください。",
-    "contact": "所属課:危機管理部危機管理政策課\n石川県金沢市鞍月1丁目1番地\n電話番号:076-225-1482\nファクス番号:076-225-1484\n2:ふつう"
-   }
-  },
-  "https://www.pref.ishikawa.lg.jp/kouhou/index.html": {
-   "id": "62287d15c8",
-   "pref": "石川県",
-   "title": "知事室戦略広報課",
-   "url": "https://www.pref.ishikawa.lg.jp/kouhou/index.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-16",
-   "first_seen": "2026-09-28"
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/fund/seichoufund.html": {
-   "id": "e32e82e473",
-   "pref": "石川県",
-   "title": "成長戦略ファンドについて",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/fund/seichoufund.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/minato/puropo.html": {
-   "id": "a5406b3d9e",
-   "pref": "石川県",
-   "title": "金沢港 大野緑地の利活用検討支援業務委託に係る公募型プロポーザルの実施について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/minato/puropo.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_syoukibo_r8_proposal.html": {
-   "id": "1baed9ae2c",
-   "pref": "石川県",
-   "title": "石川県小規模事業者AI活用実践研修事業委託業者選定に係るプロポーザルの実施について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_syoukibo_r8_proposal.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/minato/puropo2.html": {
-   "id": "2b376d8ac1",
-   "pref": "石川県",
-   "title": "金沢港周辺(金石・大野地区)の未利用観光資源活用可能性調査業務委託に係る公募型プロポーザルの実施について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/minato/puropo2.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/kakuben/kakuben.html": {
-   "id": "8f5dae59f2",
-   "pref": "石川県",
-   "title": "「スタートアップビジネスプランコンテストいしかわ」について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/kakuben/kakuben.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/innovation/innovation_seminar.html": {
-   "id": "2ad645aace",
-   "pref": "石川県",
-   "title": "いしかわイノベーション創造ネットワーク事業「先進事例セミナー×交流会」及び「伴走支援型ワークショップ」の参加者募集について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/innovation/innovation_seminar.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-16",
-   "first_seen": "2026-10-16"
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/startup/koukyoutyoutatu-sekkei.html": {
-   "id": "fa3188f172",
-   "pref": "石川県",
-   "title": "スタートアップ連携による地域課題解決可能性調査事業に係る公募型プロポーザルの実施について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/startup/koukyoutyoutatu-sekkei.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/kagaryori_forum.html": {
-   "id": "e2cec1cc5f",
-   "pref": "石川県",
-   "title": "石川県・京都府連携事業 登録無形文化財フォーラム「加賀料理×京料理 伝統を未来へ」の開催について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/kagaryori_forum.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/startup/noto-su-koubo.html": {
-   "id": "639460bf38",
-   "pref": "石川県",
-   "title": "能登へのスタートアップ誘致調査事業における支援対象企業の募集について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/startup/noto-su-koubo.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/kurasuta/cluster_propo.html": {
-   "id": "cb222f3383",
-   "pref": "石川県",
-   "title": "石川県地域産業クラスター計画策定支援業務委託のプロポーザルの実施について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/kurasuta/cluster_propo.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/sangakurenkei/20190510.html": {
-   "id": "167ff859c9",
-   "pref": "石川県",
-   "title": "東大先端研ラボツアーの参加者募集について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/sangakurenkei/20190510.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-16",
-   "first_seen": "2026-10-16"
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/sangyo-kakushin-seminar.html": {
-   "id": "0b83445a3a",
-   "pref": "石川県",
-   "title": "石川県産業DX推進セミナーについて",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/sangyo-kakushin-seminar.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-16",
-   "first_seen": "2026-10-16"
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/startup/notokyoryokutai-recruit.html": {
-   "id": "5ed0302123",
-   "pref": "石川県",
-   "title": "地域おこし協力隊(起業伴走支援)の募集について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/startup/notokyoryokutai-recruit.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/chizai/seminar2025_1.html": {
-   "id": "420fc703ba",
-   "pref": "石川県",
-   "title": "石川県知的財産活用セミナー(令和8年2月2日)の開催について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/chizai/seminar2025_1.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-16",
-   "first_seen": "2026-10-16"
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/syoene/syoene_puropo.html": {
-   "id": "c891390616",
-   "pref": "石川県",
-   "title": "石川県省エネ設備等導入支援事業管理運営業務委託プロポーザルの実施について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/syoene/syoene_puropo.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/startup/notokigyo-kyoryokutaiprp.html": {
-   "id": "b5377442af",
-   "pref": "石川県",
-   "title": "地域おこし協力隊による能登での起業支援事業業務委託プロポーザルの実施について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/startup/notokigyo-kyoryokutaiprp.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/digital/brand_design_camp2025_seminar.html": {
-   "id": "66f4d41713",
-   "pref": "石川県",
-   "title": "「ブランドデザインキャンプ2025」導入セミナーの開催について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/brand_design_camp2025_seminar.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/digital/brand_design_camp2025_program.html": {
-   "id": "0a0993e43c",
-   "pref": "石川県",
-   "title": "「ブランドデザインキャンプ2025」プログラムの参加企業募集について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/brand_design_camp2025_program.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/chizai/benrishikai.html": {
-   "id": "974986ed54",
-   "pref": "石川県",
-   "title": "日本弁理士会主催 中小企業等向け支援事業について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/chizai/benrishikai.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-16",
-   "first_seen": "2026-10-16"
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/kagaryori.html": {
-   "id": "d55395b9ce",
-   "pref": "石川県",
-   "title": "加賀料理技術保存会事務局運営等支援業務委託に係る公募型プロポーザルの実施について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/kagaryori.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/chizai/model_event_250625.html": {
-   "id": "d7b49d07e3",
-   "pref": "石川県",
-   "title": "知的財産活用セミナー(6月25日)の開催について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/chizai/model_event_250625.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-16",
-   "first_seen": "2026-10-16"
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_design_camp2024_ci.html": {
-   "id": "360e1fefbd",
-   "pref": "石川県",
-   "title": "「デジタルデザインキャンプ2024」CIプログラムの募集開始について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_design_camp2024_ci.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_design_camp2024_dd.html": {
-   "id": "cd7e527141",
-   "pref": "石川県",
-   "title": "「デジタルデザインキャンプ2024」DDプログラムの募集開始について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_design_camp2024_dd.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/startup/kyoten.html": {
-   "id": "32d586d996",
-   "pref": "石川県",
-   "title": "石川県スタートアップ創出・交流拠点設置・運営等業務委託業者選定に係る公募型プロポーザルの実施について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/startup/kyoten.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/aeon/ishikawafair.html": {
-   "id": "9c8905092c",
-   "pref": "石川県",
-   "title": "イオンモール白山「石川うまいもんフェア」参加企業の募集について(締切:R6.7.19)",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/aeon/ishikawafair.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_dojo_gaikan_torikumi.html": {
-   "id": "d1e9ccc86a",
-   "pref": "石川県",
-   "title": "【開催中止】「デジタル化実践道場開講事業(生産計画最適化・外観検査)」取組報告会について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_dojo_gaikan_torikumi.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi20231201.html": {
-   "id": "f81e72b5d7",
-   "pref": "石川県",
-   "title": "石川県産業革新セミナー(12月1日)の開催について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi20231201.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/sangyoshinkoshishinpubcome.html": {
-   "id": "ea829b2aef",
-   "pref": "石川県",
-   "title": "「石川県産業振興指針素案」に対する意見募集について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/sangyoshinkoshishinpubcome.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/zero/documents/syunnran.html": {
-   "id": "5459a35d92",
-   "pref": "石川県",
-   "title": "ゼロカーボンビレッジ実証業務委託プロポーザルの実施について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/zero/documents/syunnran.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/gxsemi.html": {
-   "id": "50adeb13d8",
-   "pref": "石川県",
-   "title": "産業革新セミナーGXについて(第1回)",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/gxsemi.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-16",
-   "first_seen": "2026-10-16"
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi20230808.html": {
-   "id": "b2caad85d2",
-   "pref": "石川県",
-   "title": "石川県産業革新セミナー(8月8日)の開催について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi20230808.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/gx2.html": {
-   "id": "5086abe656",
-   "pref": "石川県",
-   "title": "石川県GX(省エネ・再エネ)設備導入支援事業2次募集の公募について(締切:令和5年9月15日)",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/gx2.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/sangyoukakushinsemina.html": {
-   "id": "20af961bf5",
-   "pref": "石川県",
-   "title": "「石川県産業革新セミナー(8月28日)」の開催について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/sangyoukakushinsemina.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi20230711.html": {
-   "id": "d5276163a8",
-   "pref": "石川県",
-   "title": "石川県産業革新セミナー(7月11日)の開催について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi20230711.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_dojo_zyuyou.html": {
-   "id": "bd107f1ce4",
-   "pref": "石川県",
-   "title": "「デジタル化実践道場(需要予測編)」の募集開始について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_dojo_zyuyou.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi2.html": {
-   "id": "665fb79bb6",
-   "pref": "石川県",
-   "title": "石川県産業革新セミナー(第二回)の開催について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi2.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi.html": {
-   "id": "b0a5483e65",
-   "pref": "石川県",
-   "title": "石川県産業革新セミナーの開催について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_dojo_zyuyou_torikumi.html": {
-   "id": "3346415d09",
-   "pref": "石川県",
-   "title": "「デジタル化実践道場開講事業(需要予測)」取組報告会について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_dojo_zyuyou_torikumi.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/syouene.html": {
-   "id": "fe20ba7660",
-   "pref": "石川県",
-   "title": "省エネ設備緊急支援事業費補助金(3次募集)の公募について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/syouene.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-10-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/fukugyou/seminar.html": {
-   "id": "389c57bba1",
-   "pref": "石川県",
-   "title": "石川県副業・兼業人材活用セミナーの募集について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/fukugyou/seminar.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-16",
-   "first_seen": "2026-10-16"
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/zero/zero.html": {
-   "id": "afade1f054",
-   "pref": "石川県",
-   "title": "「ゼロカーボンビレッジ構築計画立案業務」業務委託プロポーザルの実施について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/zero/zero.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-11-10",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/koubo/suisochousa.html": {
-   "id": "c3a4fde33f",
-   "pref": "石川県",
-   "title": "「石川県における民間主導による水素供給設備整備促進に向けた調査」業務委託プロポーザルの実施について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/koubo/suisochousa.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-04",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/healthcare/kyogikai/20211018.html": {
-   "id": "3ea3023952",
-   "pref": "石川県",
-   "title": "「石川県における水素導入・利活用等アクションプラン策定業務」業務委託プロポーザルの実施について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/healthcare/kyogikai/20211018.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-08",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/shouhinkikaku/bosyu.html": {
-   "id": "e0e0467c64",
-   "pref": "石川県",
-   "title": "石川県新商品企画事業「Session石川」の実施について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/shouhinkikaku/bosyu.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-11-23"
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/corona/setsubi/2020.html": {
-   "id": "23326f6e9e",
-   "pref": "石川県",
-   "title": "コロナ時代に適応する設備導入支援事業について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/corona/setsubi/2020.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-11-23"
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/corona/shinseihin/2020.html": {
-   "id": "8ab668ae57",
-   "pref": "石川県",
-   "title": "新たな需要を取り込む新技術・新製品開発支援事業について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/corona/shinseihin/2020.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-11-23"
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/kenkoukeiei.html": {
-   "id": "47104fe057",
-   "pref": "石川県",
-   "title": "「コロナ時代だからこそ取り組む健康経営」講演会について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/kenkoukeiei.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/keieijizokusienkin/puropozaru.html": {
-   "id": "377f3bd200",
-   "pref": "石川県",
-   "title": "「石川県経営持続支援金及び石川県版家賃支援給付金管理運営事業」業務委託先の公募について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/keieijizokusienkin/puropozaru.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkei_shisatsu.html": {
-   "id": "819d1c786e",
-   "pref": "石川県",
-   "title": "岐阜県IoT活用先進企業視察ツアーの参加者募集について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkei_shisatsu.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkeiseminer.html": {
-   "id": "7f927c1d3d",
-   "pref": "石川県",
-   "title": "AI・IoT導入セミナー・交流会(岐阜県・石川県企業交流会)参加企業の募集について",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkeiseminer.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-16",
-   "list": true
-  },
-  "https://www.pref.ishikawa.lg.jp/syoko/fund/index.html": {
-   "id": "0eab93ab52",
-   "pref": "石川県",
-   "title": "いしかわ産業化資源活用推進ファンドについて",
-   "url": "https://www.pref.ishikawa.lg.jp/syoko/fund/index.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-17",
-   "first_seen": "2026-12-14"
-  },
   "https://www.pref.fukui.lg.jp/doc/kouho/pabukome/publicjissi2.html": {
    "id": "68b09f22a6",
    "pref": "福井県",
@@ -27256,290 +26560,6 @@
     "contact": "愛媛県 保健福祉部 社会福祉医療局 医療保険課 国保係\nTel:089-912-2435 Fax:089-912-2439\n資料(PDFファイル)"
    }
   },
-  "https://www.pref.kochi.lg.jp/doc/kocho-pc-index/": {
-   "id": "8f276ae9e3",
-   "pref": "高知県",
-   "title": "意見公募手続(パブリックコメント)(県の計画、条例等に係るもの)",
-   "url": "https://www.pref.kochi.lg.jp/doc/kocho-pc-index/",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-16",
-   "first_seen": "2026-09-28"
-  },
-  "https://www.pref.kochi.lg.jp/doc/ikenkoubo-index/": {
-   "id": "c45d7470f9",
-   "pref": "高知県",
-   "title": "意見公募手続(パブリックコメント)(規則等に係るもの)",
-   "url": "https://www.pref.kochi.lg.jp/doc/ikenkoubo-index/",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-16",
-   "first_seen": "2026-09-28"
-  },
-  "https://www.police.pref.kochi.lg.jp/docs/2023110900112/": {
-   "id": "169c65bfcc",
-   "pref": "高知県",
-   "title": "意見公募手続(パブリックコメント)(公安委員会、警察本部に係るもの)",
-   "url": "https://www.police.pref.kochi.lg.jp/docs/2023110900112/",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-11-24"
-  },
-  "https://www.pref.kochi.lg.jp/doc/2026120300200/": {
-   "id": "44d5b6fc0b",
-   "pref": "高知県",
-   "title": "「第14次高知県鳥獣保護管理事業計画(案)」及び「高知県第二種特定鳥獣(ニホンジカ・イノシシ・ニホンザル)管理計画(案)」について(意見公募期間:令和8年12月8日から令和9年1月6日まで)",
-   "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/",
-   "start": "2026-12-08",
-   "deadline": "2027-01-06",
-   "checked": "2026-12-15",
-   "first_seen": "2026-12-08",
-   "detail": {
-    "files": [
-     {
-      "name": "第14次高知県鳥獣保護管理事業計画（案）の概要[PDF：54.9KB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245152059_1.pdf"
-     },
-     {
-      "name": "第14次高知県鳥獣保護管理事業計画（案）[PDF：1.02MB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245152234_1.pdf"
-     },
-     {
-      "name": "高知県第二種特定鳥獣（ニホンジカ）管理計画（案）の概要[PDF：344KB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245152611_1.pdf"
-     },
-     {
-      "name": "高知県第二種特定鳥獣（ニホンジカ）管理計画（案）[PDF：3.77MB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245153243_1.pdf"
-     },
-     {
-      "name": "高知県第二種特定鳥獣（イノシシ）管理計画（案）の概要[PDF：444KB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245153435_1.pdf"
-     },
-     {
-      "name": "高知県第二種特定鳥獣（イノシシ）管理計画（案）[PDF：2.58MB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245153838_1.pdf"
-     },
-     {
-      "name": "高知県第二種特定鳥獣（ニホンザル）管理計画（案）の概要[PDF：323KB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245154242_1.pdf"
-     },
-     {
-      "name": "高知県第二種特定鳥獣（ニホンザル）管理計画（案）[PDF：12.5MB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245154535_1.pdf"
-     },
-     {
-      "name": "意見提出様式（第14次高知県鳥獣保護管理事業計画案）[DOC：14KB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_2026124515474_1.doc"
-     },
-     {
-      "name": "意見提出様式（高知県第二種特定鳥獣（ニホンジカ）管理計画案）[DOC：14KB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245154817_1.doc"
-     },
-     {
-      "name": "意見提出様式（高知県第二種特定鳥獣（イノシシ）管理計画案）[DOC：14KB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_2026124515498_1.doc"
-     },
-     {
-      "name": "意見提出様式（高知県第二種特定鳥獣（ニホンザル）管理計画案）[DOC：14KB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245155024_1.doc"
-     }
-    ],
-    "howto": "次のいずれかの方法で提出してください。\n・ 電子メール:080601@ken.pref.kochi.lg.jp\n※件名を「鳥獣関係計画案に対する意見」にして、送付してください。\n・ 郵送:〒780-8570 高知市丸ノ内1-2-20 高知県総合企画部中山間地域対策課鳥獣対策室\n・ FAX:088-823-9258",
-    "contact": ""
-   }
-  },
-  "https://www.pref.kochi.lg.jp/doc/2026112700124/": {
-   "id": "631c462226",
-   "pref": "高知県",
-   "title": "第2期高知県文化芸術振興ビジョン(案)について(意見公募期間:令和8年12月2日から令和9年1月8日まで)",
-   "url": "https://www.pref.kochi.lg.jp/doc/2026112700124/",
-   "start": "2026-12-02",
-   "deadline": "2027-01-08",
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-04",
-   "detail": {
-    "files": [
-     {
-      "name": "第２期高知県文化芸術振興ビジョン（案）[PDF：1.81MB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026112700124/file_contents/file_202612239721_1.pdf"
-     },
-     {
-      "name": "意見書様式[DOCX：10.7KB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026112700124/file_contents/file_202612239753_1.docx"
-     }
-    ],
-    "howto": "次のいずれかの方法で提出してください。\n電子メール:140201@ken.pref.kochi.lg.jp\n郵送:〒780-8570 高知市丸ノ内1-2-20 高知県文化生活部文化振興課\nFAX:088-823-9296",
-    "contact": ""
-   }
-  },
-  "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/": {
-   "id": "ab714a0ba4",
-   "pref": "高知県",
-   "title": "てながえび類の採捕の禁止に係る内水面漁場管理委員会指示について(意見公募期間:令和8年10月26日から令和8年11月26日まで)",
-   "url": "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/",
-   "start": "2026-10-26",
-   "deadline": "2026-11-26",
-   "checked": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "detail": {
-    "files": [
-     {
-      "name": "【素案】てながえび類の採捕の禁止についての内水面漁場管理委員会指示[PDF]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/file_contents/file_202610191104940_1.pdf"
-     },
-     {
-      "name": "委員会指示の新旧対照表[PDF]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/file_contents/file_20261019110503_1.pdf"
-     },
-     {
-      "name": "令和7年度 テナガエビ生息状況調査等委託業務 報告書（概要版）[PDF]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/file_contents/file_20261019110520_1.pdf"
-     },
-     {
-      "name": "令和7年度 テナガエビ生息状況調査等委託業務 報告書[PDF：2.95MB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/file_contents/file_202610191105217_1.pdf"
-     },
-     {
-      "name": "意見書様式[DOCX：9.12KB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/file_contents/file_202610191111132_1.docx"
-     }
-    ],
-    "howto": "次のいずれかの方法で提出してください。\n・電子メール:040301@ken.pref.kochi.lg.jp\n・郵送:〒780-0850 高知市丸ノ内1-7-52 高知県内水面漁場管理委員会事務局\n・FAX:088-821-4527",
-    "contact": ""
-   }
-  },
-  "https://www.pref.kochi.lg.jp/doc/2026112500069/": {
-   "id": "adb467d314",
-   "pref": "高知県",
-   "title": "伊尾木川水系河川整備計画(案)について(意見公募期間:令和8年11月27日から令和8年12月28日まで)",
-   "url": "https://www.pref.kochi.lg.jp/doc/2026112500069/",
-   "start": "2026-11-27",
-   "deadline": "2026-12-28",
-   "checked": "2026-12-12",
-   "first_seen": "2026-11-28",
-   "detail": {
-    "files": [
-     {
-      "name": "伊尾木川水系河川整備計画（案）[PDF：1.75MB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026112500069/file_contents/file_202611253113246_1.pdf"
-     },
-     {
-      "name": "意見書[XLSX：13.1KB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026112500069/file_contents/file_202611253113325_1.xlsx"
-     }
-    ],
-    "howto": "次のいずれかの方法で提出してください。\n電子メール:170901@ken.pref.kochi.lg.jp\n郵送:〒780-8570 高知市丸ノ内1-2-20 高知県土木部河川課\nFAX:088-823-9129",
-    "contact": ""
-   }
-  },
-  "https://www.pref.kochi.lg.jp/doc/2026112500106/": {
-   "id": "75c3a312e6",
-   "pref": "高知県",
-   "title": "夜須川水系河川整備計画(案)について(意見公募期間:令和8年11月27日から令和8年12月28日まで)",
-   "url": "https://www.pref.kochi.lg.jp/doc/2026112500106/",
-   "start": "2026-11-27",
-   "deadline": "2026-12-28",
-   "checked": "2026-12-12",
-   "first_seen": "2026-11-28",
-   "detail": {
-    "files": [
-     {
-      "name": "夜須川水系河川整備計画（案）[PDF：1.76MB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026112500106/file_contents/file_202611253134123_1.pdf"
-     },
-     {
-      "name": "02_意見書[XLSX：13.3KB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026112500106/file_contents/file_202611253134147_1.xlsx"
-     }
-    ],
-    "howto": "次のいずれかの方法で提出してください。\n電子メール:170901@ken.pref.kochi.lg.jp\n郵送:〒780-8570 高知市丸ノ内1-2-20 高知県土木部河川課\nFAX:088-823-9129",
-    "contact": ""
-   }
-  },
-  "https://www.pref.kochi.lg.jp/doc/2026101400059-syuuryou/": {
-   "id": "84d77867a9",
-   "pref": "高知県",
-   "title": "第3期オーテピア高知図書館サービス計画(案)について(意見公募期間:令和8年10月15日から11月13日まで)",
-   "url": "https://www.pref.kochi.lg.jp/doc/2026101400059-syuuryou/",
-   "start": "2026-10-15",
-   "deadline": "2026-11-13",
-   "checked": "2026-11-16",
-   "first_seen": "2026-11-16",
-   "detail": {
-    "files": [
-     {
-      "name": "第３期オーテピア高知図書館サービス計画案[PDF：2.34MB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026101400059-syuuryou/file_contents/file_20261014152934_1.pdf"
-     },
-     {
-      "name": "（関連資料）第３期オーテピア高知図書館サービス計画（案）の概要[PDF：401KB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026101400059-syuuryou/file_contents/file_2026103611610_1.pdf"
-     },
-     {
-      "name": "意見書（様式）[DOCX：13.9KB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026101400059-syuuryou/file_contents/file_20261014153449_1.docx"
-     }
-    ],
-    "howto": "次のいずれかの方法で提出してください。\n電子メール:toiawase@library.kochi.jp\n郵送又は持参:〒780-0842 高知市追手筋2-1-1 オーテピア高知図書館 企画調整担当\nFAX:088-823-9352",
-    "contact": ""
-   }
-  },
-  "https://www.pref.kochi.lg.jp/doc/2026102700226/": {
-   "id": "9d347b64e7",
-   "pref": "高知県",
-   "title": "漁業関係法令の違反に対する処分基準の一部改正について",
-   "url": "https://www.pref.kochi.lg.jp/doc/2026102700226/",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-16",
-   "first_seen": "2026-10-28"
-  },
-  "https://www.pref.kochi.lg.jp/doc/2026081200069/": {
-   "id": "5213d96f73",
-   "pref": "高知県",
-   "title": "野市総合公園の都市計画公園区域の見直し(素案)(意見公募期間:令和8年10月1日から令和8年10月31日まで)",
-   "url": "https://www.pref.kochi.lg.jp/doc/2026081200069/",
-   "start": "2026-10-01",
-   "deadline": "2026-10-31",
-   "checked": "2026-11-10",
-   "first_seen": "2026-11-10",
-   "detail": {
-    "files": [
-     {
-      "name": "野市総合公園の都市公園計画区域の見直し（素案）[PDF：3.33MB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026081200069/file_contents/file_20268134125324_1.pdf"
-     },
-     {
-      "name": "意見書様式[DOCX：11.2KB]",
-      "url": "https://www.pref.kochi.lg.jp/doc/2026081200069/file_contents/file_20268134122133_1.docx"
-     }
-    ],
-    "howto": "次のいずれかの方法で提出してください。\n電子メール:171801@ken.pref.kochi.lg.jp\n郵送:〒780-8570 高知市丸ノ内1-2-20 高知県土木部公園上下水道課\nFAX:088-823-9036",
-    "contact": ""
-   }
-  },
-  "https://www.pref.kochi.lg.jp/doc/2026070600139/": {
-   "id": "fe655c88d1",
-   "pref": "高知県",
-   "title": "「高知県産業廃棄物処理指導要綱」の一部改正(案)について(意見公募期間:令和8年7月7日から令和8年8月5日まで)",
-   "url": "https://www.pref.kochi.lg.jp/doc/2026070600139/",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-16",
-   "first_seen": "2026-10-13"
-  },
-  "https://www.pref.kochi.lg.jp/doc/r7-gakkakaihen-ikenkoubo-end/": {
-   "id": "6b9aaa2917",
-   "pref": "高知県",
-   "title": "高知県立高等学校の分校並びに課程、学科及び科の設置に関する規則の一部を改正する規則について(意見公募期間:令和8年2月16日から3月17日まで)",
-   "url": "https://www.pref.kochi.lg.jp/doc/r7-gakkakaihen-ikenkoubo-end/",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-16",
-   "first_seen": "2026-09-28"
-  },
   "https://www.pref.fukuoka.lg.jp/contents/hogo-kaigo.html": {
    "id": "5a39a3b3c2",
    "pref": "福岡県",
@@ -28173,57 +27193,6 @@
    "deadline": null,
    "checked": "2026-12-16",
    "first_seen": "2026-09-28"
-  },
-  "https://www.pref.saga.lg.jp/kiji00388843/index.html": {
-   "id": "7dc7ed1a5e",
-   "pref": "佐賀県",
-   "title": "「第4次佐賀県食の安全・安心推進基本計画(案)」についての意見募集(募集期間:令和8年12月18日~令和9年1月18日)",
-   "url": "https://www.pref.saga.lg.jp/kiji00388843/index.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-18",
-   "list": true
-  },
-  "https://www.pref.saga.lg.jp/list04035.html": {
-   "id": "e48119eeee",
-   "pref": "佐賀県",
-   "title": "意見のご紹介",
-   "url": "https://www.pref.saga.lg.jp/list04035.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-16",
-   "first_seen": "2026-09-28"
-  },
-  "https://www.pref.saga.lg.jp/list00729.html": {
-   "id": "f8f83aebcf",
-   "pref": "佐賀県",
-   "title": "相談窓口案内",
-   "url": "https://www.pref.saga.lg.jp/list00729.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-16",
-   "first_seen": "2026-09-28"
-  },
-  "https://www.pref.saga.lg.jp/list04489.html": {
-   "id": "e066ad360a",
-   "pref": "佐賀県",
-   "title": "市町議会の意見書",
-   "url": "https://www.pref.saga.lg.jp/list04489.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-16",
-   "first_seen": "2026-09-28"
-  },
-  "https://www.pref.saga.lg.jp/kiji00319144/index.html": {
-   "id": "5c3efb32f0",
-   "pref": "佐賀県",
-   "title": "「佐賀県個人情報保護方針」",
-   "url": "https://www.pref.saga.lg.jp/kiji00319144/index.html",
-   "start": null,
-   "deadline": null,
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-18"
   },
   "https://www.pref.nagasaki.jp/public-comments/55687.html": {
    "id": "8a86e6a7e7",
@@ -30122,6 +29091,1114 @@
     "howto": "ご意見については、郵送、ファクス、電子メールにより受付けます。\n「意見提出用紙」に必要事項を記入の上、送信(送付)ください。\nご意見の受付は、募集期間最終日の10月9日(金曜日)17時までの到着分までさせていただきます。\n郵送の場合\n〒900-8570那覇市泉崎1-2-2 沖縄県保健医療介護部国民健康保険課\nファクスの場合\nファクス番号:098-866-2326\n電子メールの場合\n件名「沖縄県国民健康保険運営方針(第3期)見直し(素案)について」とし、「意見提出用紙」を添付の上、次のアドレスに送信ください。\n電子メール:aa030340@pref.okinawa.lg.jp\n意見を提出する際の留意点\n(1)「意見提出用紙」には、住所、氏名(団体・グループの場合はその名称)、連絡先を必ず記入してください。記入していない場合には、受付けできない場合がありますのでご注意ください。",
     "contact": "沖縄県 保健医療介護部 国民健康保険課\n〒900-8570 沖縄県那覇市泉崎1-2-2 行政棟3階(北側)\n電話:098-866-2304 ファクス:098-866-2326\nお問い合わせは専用フォームをご利用ください。"
    }
+  },
+  "https://www.pref.kochi.lg.jp/doc/kocho-pc-index/": {
+   "id": "8f276ae9e3",
+   "pref": "高知県",
+   "title": "意見公募手続(パブリックコメント)(県の計画、条例等に係るもの)",
+   "url": "https://www.pref.kochi.lg.jp/doc/kocho-pc-index/",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.kochi.lg.jp/doc/ikenkoubo-index/": {
+   "id": "c45d7470f9",
+   "pref": "高知県",
+   "title": "意見公募手続(パブリックコメント)(規則等に係るもの)",
+   "url": "https://www.pref.kochi.lg.jp/doc/ikenkoubo-index/",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.police.pref.kochi.lg.jp/docs/2023110900112/": {
+   "id": "169c65bfcc",
+   "pref": "高知県",
+   "title": "意見公募手続(パブリックコメント)(公安委員会、警察本部に係るもの)",
+   "url": "https://www.police.pref.kochi.lg.jp/docs/2023110900112/",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.kochi.lg.jp/doc/2026120300200/": {
+   "id": "44d5b6fc0b",
+   "pref": "高知県",
+   "title": "「第14次高知県鳥獣保護管理事業計画(案)」及び「高知県第二種特定鳥獣(ニホンジカ・イノシシ・ニホンザル)管理計画(案)」について(意見公募期間:令和8年12月8日から令和9年1月6日まで)",
+   "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/",
+   "start": "2026-12-08",
+   "deadline": "2027-01-06",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "detail": {
+    "files": [
+     {
+      "name": "第14次高知県鳥獣保護管理事業計画（案）の概要[PDF：54.9KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245152059_1.pdf"
+     },
+     {
+      "name": "第14次高知県鳥獣保護管理事業計画（案）[PDF：1.02MB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245152234_1.pdf"
+     },
+     {
+      "name": "高知県第二種特定鳥獣（ニホンジカ）管理計画（案）の概要[PDF：344KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245152611_1.pdf"
+     },
+     {
+      "name": "高知県第二種特定鳥獣（ニホンジカ）管理計画（案）[PDF：3.77MB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245153243_1.pdf"
+     },
+     {
+      "name": "高知県第二種特定鳥獣（イノシシ）管理計画（案）の概要[PDF：444KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245153435_1.pdf"
+     },
+     {
+      "name": "高知県第二種特定鳥獣（イノシシ）管理計画（案）[PDF：2.58MB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245153838_1.pdf"
+     },
+     {
+      "name": "高知県第二種特定鳥獣（ニホンザル）管理計画（案）の概要[PDF：323KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245154242_1.pdf"
+     },
+     {
+      "name": "高知県第二種特定鳥獣（ニホンザル）管理計画（案）[PDF：12.5MB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245154535_1.pdf"
+     },
+     {
+      "name": "意見提出様式（第14次高知県鳥獣保護管理事業計画案）[DOC：14KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_2026124515474_1.doc"
+     },
+     {
+      "name": "意見提出様式（高知県第二種特定鳥獣（ニホンジカ）管理計画案）[DOC：14KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245154817_1.doc"
+     },
+     {
+      "name": "意見提出様式（高知県第二種特定鳥獣（イノシシ）管理計画案）[DOC：14KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_2026124515498_1.doc"
+     },
+     {
+      "name": "意見提出様式（高知県第二種特定鳥獣（ニホンザル）管理計画案）[DOC：14KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026120300200/file_contents/file_20261245155024_1.doc"
+     }
+    ],
+    "howto": "次のいずれかの方法で提出してください。\n・ 電子メール:080601@ken.pref.kochi.lg.jp\n※件名を「鳥獣関係計画案に対する意見」にして、送付してください。\n・ 郵送:〒780-8570 高知市丸ノ内1-2-20 高知県総合企画部中山間地域対策課鳥獣対策室\n・ FAX:088-823-9258",
+    "contact": ""
+   }
+  },
+  "https://www.pref.kochi.lg.jp/doc/2026112700124/": {
+   "id": "631c462226",
+   "pref": "高知県",
+   "title": "第2期高知県文化芸術振興ビジョン(案)について(意見公募期間:令和8年12月2日から令和9年1月8日まで)",
+   "url": "https://www.pref.kochi.lg.jp/doc/2026112700124/",
+   "start": "2026-12-02",
+   "deadline": "2027-01-08",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "detail": {
+    "files": [
+     {
+      "name": "第２期高知県文化芸術振興ビジョン（案）[PDF：1.81MB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026112700124/file_contents/file_202612239721_1.pdf"
+     },
+     {
+      "name": "意見書様式[DOCX：10.7KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026112700124/file_contents/file_202612239753_1.docx"
+     }
+    ],
+    "howto": "次のいずれかの方法で提出してください。\n電子メール:140201@ken.pref.kochi.lg.jp\n郵送:〒780-8570 高知市丸ノ内1-2-20 高知県文化生活部文化振興課\nFAX:088-823-9296",
+    "contact": ""
+   }
+  },
+  "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/": {
+   "id": "ab714a0ba4",
+   "pref": "高知県",
+   "title": "てながえび類の採捕の禁止に係る内水面漁場管理委員会指示について(意見公募期間:令和8年10月26日から令和8年11月26日まで)",
+   "url": "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/",
+   "start": "2026-10-26",
+   "deadline": "2026-11-26",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "detail": {
+    "files": [
+     {
+      "name": "【素案】てながえび類の採捕の禁止についての内水面漁場管理委員会指示[PDF]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/file_contents/file_202610191104940_1.pdf"
+     },
+     {
+      "name": "委員会指示の新旧対照表[PDF]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/file_contents/file_20261019110503_1.pdf"
+     },
+     {
+      "name": "令和7年度 テナガエビ生息状況調査等委託業務 報告書（概要版）[PDF]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/file_contents/file_20261019110520_1.pdf"
+     },
+     {
+      "name": "令和7年度 テナガエビ生息状況調査等委託業務 報告書[PDF：2.95MB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/file_contents/file_202610191105217_1.pdf"
+     },
+     {
+      "name": "意見書様式[DOCX：9.12KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026112700247tenagaebi-syuuryou/file_contents/file_202610191111132_1.docx"
+     }
+    ],
+    "howto": "次のいずれかの方法で提出してください。\n・電子メール:040301@ken.pref.kochi.lg.jp\n・郵送:〒780-0850 高知市丸ノ内1-7-52 高知県内水面漁場管理委員会事務局\n・FAX:088-821-4527",
+    "contact": ""
+   }
+  },
+  "https://www.pref.kochi.lg.jp/doc/2026112500069/": {
+   "id": "adb467d314",
+   "pref": "高知県",
+   "title": "伊尾木川水系河川整備計画(案)について(意見公募期間:令和8年11月27日から令和8年12月28日まで)",
+   "url": "https://www.pref.kochi.lg.jp/doc/2026112500069/",
+   "start": "2026-11-27",
+   "deadline": "2026-12-28",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "detail": {
+    "files": [
+     {
+      "name": "伊尾木川水系河川整備計画（案）[PDF：1.75MB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026112500069/file_contents/file_202611253113246_1.pdf"
+     },
+     {
+      "name": "意見書[XLSX：13.1KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026112500069/file_contents/file_202611253113325_1.xlsx"
+     }
+    ],
+    "howto": "次のいずれかの方法で提出してください。\n電子メール:170901@ken.pref.kochi.lg.jp\n郵送:〒780-8570 高知市丸ノ内1-2-20 高知県土木部河川課\nFAX:088-823-9129",
+    "contact": ""
+   }
+  },
+  "https://www.pref.kochi.lg.jp/doc/2026112500106/": {
+   "id": "75c3a312e6",
+   "pref": "高知県",
+   "title": "夜須川水系河川整備計画(案)について(意見公募期間:令和8年11月27日から令和8年12月28日まで)",
+   "url": "https://www.pref.kochi.lg.jp/doc/2026112500106/",
+   "start": "2026-11-27",
+   "deadline": "2026-12-28",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "detail": {
+    "files": [
+     {
+      "name": "夜須川水系河川整備計画（案）[PDF：1.76MB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026112500106/file_contents/file_202611253134123_1.pdf"
+     },
+     {
+      "name": "02_意見書[XLSX：13.3KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026112500106/file_contents/file_202611253134147_1.xlsx"
+     }
+    ],
+    "howto": "次のいずれかの方法で提出してください。\n電子メール:170901@ken.pref.kochi.lg.jp\n郵送:〒780-8570 高知市丸ノ内1-2-20 高知県土木部河川課\nFAX:088-823-9129",
+    "contact": ""
+   }
+  },
+  "https://www.pref.kochi.lg.jp/doc/2026101400059-syuuryou/": {
+   "id": "84d77867a9",
+   "pref": "高知県",
+   "title": "第3期オーテピア高知図書館サービス計画(案)について(意見公募期間:令和8年10月15日から11月13日まで)",
+   "url": "https://www.pref.kochi.lg.jp/doc/2026101400059-syuuryou/",
+   "start": "2026-10-15",
+   "deadline": "2026-11-13",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "detail": {
+    "files": [
+     {
+      "name": "第３期オーテピア高知図書館サービス計画案[PDF：2.34MB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026101400059-syuuryou/file_contents/file_20261014152934_1.pdf"
+     },
+     {
+      "name": "（関連資料）第３期オーテピア高知図書館サービス計画（案）の概要[PDF：401KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026101400059-syuuryou/file_contents/file_2026103611610_1.pdf"
+     },
+     {
+      "name": "意見書（様式）[DOCX：13.9KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026101400059-syuuryou/file_contents/file_20261014153449_1.docx"
+     }
+    ],
+    "howto": "次のいずれかの方法で提出してください。\n電子メール:toiawase@library.kochi.jp\n郵送又は持参:〒780-0842 高知市追手筋2-1-1 オーテピア高知図書館 企画調整担当\nFAX:088-823-9352",
+    "contact": ""
+   }
+  },
+  "https://www.pref.kochi.lg.jp/doc/2026102700226/": {
+   "id": "9d347b64e7",
+   "pref": "高知県",
+   "title": "漁業関係法令の違反に対する処分基準の一部改正について",
+   "url": "https://www.pref.kochi.lg.jp/doc/2026102700226/",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.kochi.lg.jp/doc/2026081200069/": {
+   "id": "5213d96f73",
+   "pref": "高知県",
+   "title": "野市総合公園の都市計画公園区域の見直し(素案)(意見公募期間:令和8年10月1日から令和8年10月31日まで)",
+   "url": "https://www.pref.kochi.lg.jp/doc/2026081200069/",
+   "start": "2026-10-01",
+   "deadline": "2026-10-31",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "detail": {
+    "files": [
+     {
+      "name": "野市総合公園の都市公園計画区域の見直し（素案）[PDF：3.33MB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026081200069/file_contents/file_20268134125324_1.pdf"
+     },
+     {
+      "name": "意見書様式[DOCX：11.2KB]",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026081200069/file_contents/file_20268134122133_1.docx"
+     }
+    ],
+    "howto": "次のいずれかの方法で提出してください。\n電子メール:171801@ken.pref.kochi.lg.jp\n郵送:〒780-8570 高知市丸ノ内1-2-20 高知県土木部公園上下水道課\nFAX:088-823-9036",
+    "contact": ""
+   }
+  },
+  "https://www.pref.saga.lg.jp/kiji00388843/index.html": {
+   "id": "7dc7ed1a5e",
+   "pref": "佐賀県",
+   "title": "「第4次佐賀県食の安全・安心推進基本計画(案)」についての意見募集(募集期間:令和8年12月18日~令和9年1月18日)",
+   "url": "https://www.pref.saga.lg.jp/kiji00388843/index.html",
+   "start": "2026-12-18",
+   "deadline": "2027-01-18",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "detail": {
+    "files": [
+     {
+      "name": "「第4次佐賀県食の安全・安心推進基本計画」（案）",
+      "url": "https://www.pref.saga.lg.jp/kiji00388843/3_88843_407858_up_y2jtm447.pdf"
+     },
+     {
+      "name": "「第4次佐賀県食の安全・安心推進基本計画 詳細版」（案）",
+      "url": "https://www.pref.saga.lg.jp/kiji00388843/3_88843_407859_up_8bq1eo76.pdf"
+     }
+    ],
+    "howto": "(1) 郵送の場合(締切日必着)\n郵便番号 840-8570(住所の記載は不要です。)\n佐賀県 県民環境部 くらしの安全安心課 食育・計量担当\n(2) ファクシミリの場合\n0952-25-7327\n(3) 電子メールの場合\nkurashianzen@pref.saga.lg.jp",
+    "contact": ""
+   }
+  },
+  "https://www.pref.saga.lg.jp/list04035.html": {
+   "id": "e48119eeee",
+   "pref": "佐賀県",
+   "title": "意見のご紹介",
+   "url": "https://www.pref.saga.lg.jp/list04035.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.saga.lg.jp/list00729.html": {
+   "id": "f8f83aebcf",
+   "pref": "佐賀県",
+   "title": "相談窓口案内",
+   "url": "https://www.pref.saga.lg.jp/list00729.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.saga.lg.jp/list04489.html": {
+   "id": "e066ad360a",
+   "pref": "佐賀県",
+   "title": "市町議会の意見書",
+   "url": "https://www.pref.saga.lg.jp/list04489.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.ishikawa.lg.jp/gikai/kaikaku/hajoureikaisei/pubcomme.html#bfd9bf059c": {
+   "id": "5d8442e82c",
+   "pref": "石川県",
+   "title": "石川県歯と口腔の健康づくり推進条例の一部改正(案)",
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/kaikaku/hajoureikaisei/pubcomme.html",
+   "start": "2026-12-18",
+   "deadline": "2027-01-18",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/publicr8.html#bebcef6db4": {
+   "id": "67e110be71",
+   "pref": "石川県",
+   "title": "石川県国民健康保険運営方針(中間見直し案)",
+   "url": "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/publicr8.html",
+   "start": "2026-12-04",
+   "deadline": "2026-12-25",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.ishikawa.lg.jp/kenju/shisaku/taishin/taishinr8.html#47a1b038b3": {
+   "id": "86695cf904",
+   "pref": "石川県",
+   "title": "石川県耐震改修促進計画(案)",
+   "url": "https://www.pref.ishikawa.lg.jp/kenju/shisaku/taishin/taishinr8.html",
+   "start": "2026-10-20",
+   "deadline": "2026-11-10",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.ishikawa.lg.jp/gikai/kaikaku/hajoureikaisei/pubcomme.html": {
+   "id": "200e582a83",
+   "pref": "石川県",
+   "title": "石川県歯と口腔の健康づくり推進条例の一部改正(案)",
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/kaikaku/hajoureikaisei/pubcomme.html",
+   "start": "2026-12-18",
+   "deadline": "2027-01-18",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "detail": {
+    "files": [
+     {
+      "name": "石川県歯と口腔の健康づくり推進条例の一部を改正する条例（案）の概要",
+      "url": "https://www.pref.ishikawa.lg.jp/gikai/kaikaku/hajoureikaisei/documents/kaisei_pubcomme_gaiyou.pdf"
+     },
+     {
+      "name": "新旧対照表",
+      "url": "https://www.pref.ishikawa.lg.jp/gikai/kaikaku/hajoureikaisei/documents/kaisei_pubcomme_shinkyu.pdf"
+     },
+     {
+      "name": "Word様式（ワード：28KB）",
+      "url": "https://www.pref.ishikawa.lg.jp/gikai/kaikaku/hajoureikaisei/documents/iken-hajoureikaisei.docx"
+     },
+     {
+      "name": "PDF様式",
+      "url": "https://www.pref.ishikawa.lg.jp/gikai/kaikaku/hajoureikaisei/documents/iken-hajoureikaisei.pdf"
+     }
+    ],
+    "howto": "所定のご意見用紙に氏名、住所、ご意見等を記入のうえ、郵送、FAX、電子メールのいずれかの方法で提出してください。\nご意見用紙( Word様式(ワード:28KB) / PDF様式(PDF:75KB) )\nご意見を正確に承るため、電話や口頭によるご意見はお受けしておりません。\nまた、氏名、住所の記載がないものについても、お受けいたしかねますので、ご了承願います。",
+    "contact": "所属課:議会事務局\n石川県金沢市鞍月1丁目1番地\n電話番号:076-225-1036\nファクス番号:076-225-1037\n2:ふつう"
+   }
+  },
+  "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/publicr8.html": {
+   "id": "3f1327d73b",
+   "pref": "石川県",
+   "title": "石川県国民健康保険運営方針(中間見直し案)",
+   "url": "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/publicr8.html",
+   "start": "2026-12-04",
+   "deadline": "2026-12-25",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "detail": {
+    "files": [
+     {
+      "name": "概要",
+      "url": "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/documents/uneihoushin_an_gaiyour8.pdf"
+     },
+     {
+      "name": "運営方針（中間見直し案）",
+      "url": "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/documents/uneihoushin_anr8.pdf"
+     },
+     {
+      "name": "運営方針（中間見直し案）新旧対照表",
+      "url": "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/documents/uneihoushin_an_shinkyuur8.pdf"
+     },
+     {
+      "name": "ワード（ワード：22KB）",
+      "url": "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/documents/ikenyoushikir8.docx"
+     },
+     {
+      "name": "PDF",
+      "url": "https://www.pref.ishikawa.lg.jp/iryou/kokuho-kaikaku/documents/ikenyoushikir8.pdf"
+     }
+    ],
+    "howto": "",
+    "contact": "所属課:健康福祉部医療支援課\n電話番号:076-225-1432\nファクス番号:076-225-1434\n2:ふつう"
+   }
+  },
+  "https://www.pref.ishikawa.lg.jp/kenju/shisaku/taishin/taishinr8.html": {
+   "id": "2cc49cc891",
+   "pref": "石川県",
+   "title": "石川県耐震改修促進計画(案)",
+   "url": "https://www.pref.ishikawa.lg.jp/kenju/shisaku/taishin/taishinr8.html",
+   "start": "2026-10-20",
+   "deadline": "2026-11-10",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "detail": {
+    "files": [
+     {
+      "name": "「石川県耐震改修促進計画（案）」概要版",
+      "url": "https://www.pref.ishikawa.lg.jp/kenju/shisaku/taishin/documents/r8taisinkaisyuupabukomegaiyou2.pdf"
+     },
+     {
+      "name": "「石川県耐震改修促進計画（案）」",
+      "url": "https://www.pref.ishikawa.lg.jp/kenju/shisaku/taishin/documents/r8taisinkaisyuupabukomesiryou2.pdf"
+     },
+     {
+      "name": "ご意見用紙（ワード：21KB）",
+      "url": "https://www.pref.ishikawa.lg.jp/kenju/shisaku/taishin/documents/ikenyoushikitaisin2.docx"
+     },
+     {
+      "name": "ご意見用紙",
+      "url": "https://www.pref.ishikawa.lg.jp/kenju/shisaku/taishin/documents/ikenyoushikitaisin2.pdf"
+     }
+    ],
+    "howto": "ご意見用紙に、氏名、住所、ご意見等を記入のうえ、郵送、電子メール、FAXのいずれかの方法で提出してください。\n※なお、お電話や口頭によるご意見、氏名や住所等の記載がないものはお受けできませんのでご注意ください。\nご意見用紙(ワード:21KB)\nご意見用紙(PDF:94KB)",
+    "contact": "所属課:土木部建築住宅課\n石川県金沢市鞍月1丁目1番地\n電話番号:076-225-1778\nファクス番号:076-225-1779\n2:ふつう"
+   }
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/syokubunka/publiccomment2026.html": {
+   "id": "c911515945",
+   "pref": "石川県",
+   "title": "いしかわ食文化振興行動宣言(案)",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/syokubunka/publiccomment2026.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/johosei/digital/vision_pubkomments.html": {
+   "id": "c1d4e7ca08",
+   "pref": "石川県",
+   "title": "石川県DXビジョン(素案)",
+   "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/vision_pubkomments.html",
+   "start": "2026-09-07",
+   "deadline": "2026-10-09",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "detail": {
+    "files": [
+     {
+      "name": "意見募集結果",
+      "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/documents/dxvision_publiccommentresults.pdf"
+     },
+     {
+      "name": "（概要版）石川県DXビジョン",
+      "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/documents/overview_dx-vision.pdf"
+     },
+     {
+      "name": "石川県DXビジョン（素案）",
+      "url": "https://www.pref.ishikawa.lg.jp/johosei/digital/documents/draft_dx-vision.pdf"
+     }
+    ],
+    "howto": "",
+    "contact": "所属課:総務部デジタル推進監室\n石川県金沢市鞍月1丁目1番地\n電話番号:076-225-1320\n2:ふつう"
+   }
+  },
+  "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/bousaikeikaku/public_comment/20261013.html": {
+   "id": "c84f4e2a55",
+   "pref": "石川県",
+   "title": "石川県避難計画要綱(案)",
+   "url": "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/bousaikeikaku/public_comment/20261013.html",
+   "start": "2026-10-09",
+   "deadline": "2026-11-09",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "detail": {
+    "files": [
+     {
+      "name": "意見募集の結果",
+      "url": "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/bousaikeikaku/public_comment/documents/ikenbosyukekka1118.pdf"
+     },
+     {
+      "name": "「石川県避難計画要綱」改定（案）の概要",
+      "url": "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/bousaikeikaku/public_comment/documents/1_gaiyo.pdf"
+     },
+     {
+      "name": "「石川県避難計画要綱 参考資料2 避難ルート」改定（案）",
+      "url": "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/bousaikeikaku/public_comment/documents/2_sankosiryo2.pdf"
+     },
+     {
+      "name": "「石川県避難計画要綱」 新旧対照表",
+      "url": "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/bousaikeikaku/public_comment/documents/3-1_keikakusinkyu.pdf"
+     },
+     {
+      "name": "「石川県避難計画要綱 参考資料2 避難ルート」 新旧対照表",
+      "url": "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/bousaikeikaku/public_comment/documents/3-2_sankosiryosinkyu.pdf"
+     },
+     {
+      "name": "意見書（ワード：19KB）",
+      "url": "https://www.pref.ishikawa.lg.jp/bousai/bousai_g/bousaikeikaku/public_comment/documents/ikensho.docx"
+     }
+    ],
+    "howto": "",
+    "contact": "所属課:危機管理部防災対策課\n石川県金沢市鞍月1丁目1番地\n電話番号:076-225-1483\nファクス番号:076-225-1484\n2:ふつう"
+   }
+  },
+  "https://www.pref.ishikawa.lg.jp/bousai/jyorei.html": {
+   "id": "a24527bf30",
+   "pref": "石川県",
+   "title": "石川県防災・減災推進条例(案)",
+   "url": "https://www.pref.ishikawa.lg.jp/bousai/jyorei.html",
+   "start": "2026-11-04",
+   "deadline": "2026-11-20",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "detail": {
+    "files": [
+     {
+      "name": "意見募集結果",
+      "url": "https://www.pref.ishikawa.lg.jp/bousai/documents/jyoreiiken.pdf"
+     },
+     {
+      "name": "「石川県防災・減災推進条例」（案）",
+      "url": "https://www.pref.ishikawa.lg.jp/bousai/documents/bousaigensaijyoreian.pdf"
+     },
+     {
+      "name": "意見書様式（ワード：22KB）",
+      "url": "https://www.pref.ishikawa.lg.jp/bousai/documents/ikensyo.docx"
+     },
+     {
+      "name": "意見書様式",
+      "url": "https://www.pref.ishikawa.lg.jp/bousai/documents/ikensyo.pdf"
+     }
+    ],
+    "howto": "意見書に下記事項をご記載のうえ、郵送、FAXまたは電子メールのいずれかの方法でご提出ください\n意見書様式(ワード:22KB)\n意見書様式(PDF:99KB)\n・個人でのご提出:氏名、住所、ご意見\n・法人、その他の団体からのご提出:名称、代表者氏名、所在地、ご意見\n※電話や口頭でのご意見、意見書に氏名、住所等の記載がないものはお受けできませんのでご注意ください。",
+    "contact": "所属課:危機管理部危機管理政策課\n石川県金沢市鞍月1丁目1番地\n電話番号:076-225-1482\nファクス番号:076-225-1484\n2:ふつう"
+   }
+  },
+  "https://www.pref.ishikawa.lg.jp/kouhou/index.html": {
+   "id": "62287d15c8",
+   "pref": "石川県",
+   "title": "知事室戦略広報課",
+   "url": "https://www.pref.ishikawa.lg.jp/kouhou/index.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/fund/seichoufund.html": {
+   "id": "e32e82e473",
+   "pref": "石川県",
+   "title": "成長戦略ファンドについて",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/fund/seichoufund.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/minato/puropo.html": {
+   "id": "a5406b3d9e",
+   "pref": "石川県",
+   "title": "金沢港 大野緑地の利活用検討支援業務委託に係る公募型プロポーザルの実施について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/minato/puropo.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_syoukibo_r8_proposal.html": {
+   "id": "1baed9ae2c",
+   "pref": "石川県",
+   "title": "石川県小規模事業者AI活用実践研修事業委託業者選定に係るプロポーザルの実施について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_syoukibo_r8_proposal.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/minato/puropo2.html": {
+   "id": "2b376d8ac1",
+   "pref": "石川県",
+   "title": "金沢港周辺(金石・大野地区)の未利用観光資源活用可能性調査業務委託に係る公募型プロポーザルの実施について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/minato/puropo2.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/kakuben/kakuben.html": {
+   "id": "8f5dae59f2",
+   "pref": "石川県",
+   "title": "「スタートアップビジネスプランコンテストいしかわ」について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/kakuben/kakuben.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/innovation/innovation_seminar.html": {
+   "id": "2ad645aace",
+   "pref": "石川県",
+   "title": "いしかわイノベーション創造ネットワーク事業「先進事例セミナー×交流会」及び「伴走支援型ワークショップ」の参加者募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/innovation/innovation_seminar.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/startup/koukyoutyoutatu-sekkei.html": {
+   "id": "fa3188f172",
+   "pref": "石川県",
+   "title": "スタートアップ連携による地域課題解決可能性調査事業に係る公募型プロポーザルの実施について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/startup/koukyoutyoutatu-sekkei.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/kagaryori_forum.html": {
+   "id": "e2cec1cc5f",
+   "pref": "石川県",
+   "title": "石川県・京都府連携事業 登録無形文化財フォーラム「加賀料理×京料理 伝統を未来へ」の開催について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/kagaryori_forum.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/startup/noto-su-koubo.html": {
+   "id": "639460bf38",
+   "pref": "石川県",
+   "title": "能登へのスタートアップ誘致調査事業における支援対象企業の募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/startup/noto-su-koubo.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/kurasuta/cluster_propo.html": {
+   "id": "cb222f3383",
+   "pref": "石川県",
+   "title": "石川県地域産業クラスター計画策定支援業務委託のプロポーザルの実施について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/kurasuta/cluster_propo.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/sangakurenkei/20190510.html": {
+   "id": "167ff859c9",
+   "pref": "石川県",
+   "title": "東大先端研ラボツアーの参加者募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/sangakurenkei/20190510.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/sangyo-kakushin-seminar.html": {
+   "id": "0b83445a3a",
+   "pref": "石川県",
+   "title": "石川県産業DX推進セミナーについて",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/sangyo-kakushin-seminar.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/startup/notokyoryokutai-recruit.html": {
+   "id": "5ed0302123",
+   "pref": "石川県",
+   "title": "地域おこし協力隊(起業伴走支援)の募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/startup/notokyoryokutai-recruit.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/chizai/seminar2025_1.html": {
+   "id": "420fc703ba",
+   "pref": "石川県",
+   "title": "石川県知的財産活用セミナー(令和8年2月2日)の開催について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/chizai/seminar2025_1.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/syoene/syoene_puropo.html": {
+   "id": "c891390616",
+   "pref": "石川県",
+   "title": "石川県省エネ設備等導入支援事業管理運営業務委託プロポーザルの実施について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/syoene/syoene_puropo.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/startup/notokigyo-kyoryokutaiprp.html": {
+   "id": "b5377442af",
+   "pref": "石川県",
+   "title": "地域おこし協力隊による能登での起業支援事業業務委託プロポーザルの実施について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/startup/notokigyo-kyoryokutaiprp.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/digital/brand_design_camp2025_seminar.html": {
+   "id": "66f4d41713",
+   "pref": "石川県",
+   "title": "「ブランドデザインキャンプ2025」導入セミナーの開催について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/brand_design_camp2025_seminar.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/digital/brand_design_camp2025_program.html": {
+   "id": "0a0993e43c",
+   "pref": "石川県",
+   "title": "「ブランドデザインキャンプ2025」プログラムの参加企業募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/brand_design_camp2025_program.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/chizai/benrishikai.html": {
+   "id": "974986ed54",
+   "pref": "石川県",
+   "title": "日本弁理士会主催 中小企業等向け支援事業について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/chizai/benrishikai.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/kagaryori.html": {
+   "id": "d55395b9ce",
+   "pref": "石川県",
+   "title": "加賀料理技術保存会事務局運営等支援業務委託に係る公募型プロポーザルの実施について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/kagaryori.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/chizai/model_event_250625.html": {
+   "id": "d7b49d07e3",
+   "pref": "石川県",
+   "title": "知的財産活用セミナー(6月25日)の開催について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/chizai/model_event_250625.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_design_camp2024_ci.html": {
+   "id": "360e1fefbd",
+   "pref": "石川県",
+   "title": "「デジタルデザインキャンプ2024」CIプログラムの募集開始について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_design_camp2024_ci.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_design_camp2024_dd.html": {
+   "id": "cd7e527141",
+   "pref": "石川県",
+   "title": "「デジタルデザインキャンプ2024」DDプログラムの募集開始について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_design_camp2024_dd.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/startup/kyoten.html": {
+   "id": "32d586d996",
+   "pref": "石川県",
+   "title": "石川県スタートアップ創出・交流拠点設置・運営等業務委託業者選定に係る公募型プロポーザルの実施について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/startup/kyoten.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/aeon/ishikawafair.html": {
+   "id": "9c8905092c",
+   "pref": "石川県",
+   "title": "イオンモール白山「石川うまいもんフェア」参加企業の募集について(締切:R6.7.19)",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/aeon/ishikawafair.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_dojo_gaikan_torikumi.html": {
+   "id": "d1e9ccc86a",
+   "pref": "石川県",
+   "title": "【開催中止】「デジタル化実践道場開講事業(生産計画最適化・外観検査)」取組報告会について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_dojo_gaikan_torikumi.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi20231201.html": {
+   "id": "f81e72b5d7",
+   "pref": "石川県",
+   "title": "石川県産業革新セミナー(12月1日)の開催について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi20231201.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/sangyoshinkoshishinpubcome.html": {
+   "id": "ea829b2aef",
+   "pref": "石川県",
+   "title": "「石川県産業振興指針素案」に対する意見募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/sangyoshinkoshishinpubcome.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/zero/documents/syunnran.html": {
+   "id": "5459a35d92",
+   "pref": "石川県",
+   "title": "ゼロカーボンビレッジ実証業務委託プロポーザルの実施について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/zero/documents/syunnran.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/gxsemi.html": {
+   "id": "50adeb13d8",
+   "pref": "石川県",
+   "title": "産業革新セミナーGXについて(第1回)",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/gxsemi.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi20230808.html": {
+   "id": "b2caad85d2",
+   "pref": "石川県",
+   "title": "石川県産業革新セミナー(8月8日)の開催について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi20230808.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/gx2.html": {
+   "id": "5086abe656",
+   "pref": "石川県",
+   "title": "石川県GX(省エネ・再エネ)設備導入支援事業2次募集の公募について(締切:令和5年9月15日)",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/gx2.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/sangyoukakushinsemina.html": {
+   "id": "20af961bf5",
+   "pref": "石川県",
+   "title": "「石川県産業革新セミナー(8月28日)」の開催について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/sangyoukakushinsemina.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi20230711.html": {
+   "id": "d5276163a8",
+   "pref": "石川県",
+   "title": "石川県産業革新セミナー(7月11日)の開催について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi20230711.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_dojo_zyuyou.html": {
+   "id": "bd107f1ce4",
+   "pref": "石川県",
+   "title": "「デジタル化実践道場(需要予測編)」の募集開始について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_dojo_zyuyou.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi2.html": {
+   "id": "665fb79bb6",
+   "pref": "石川県",
+   "title": "石川県産業革新セミナー(第二回)の開催について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi2.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi.html": {
+   "id": "b0a5483e65",
+   "pref": "石川県",
+   "title": "石川県産業革新セミナーの開催について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_kakushinsemi.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_dojo_zyuyou_torikumi.html": {
+   "id": "3346415d09",
+   "pref": "石川県",
+   "title": "「デジタル化実践道場開講事業(需要予測)」取組報告会について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/digital/digital_dojo_zyuyou_torikumi.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/syouene.html": {
+   "id": "fe20ba7660",
+   "pref": "石川県",
+   "title": "省エネ設備緊急支援事業費補助金(3次募集)の公募について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/syouene.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/fukugyou/seminar.html": {
+   "id": "389c57bba1",
+   "pref": "石川県",
+   "title": "石川県副業・兼業人材活用セミナーの募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/fukugyou/seminar.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/zero/zero.html": {
+   "id": "afade1f054",
+   "pref": "石川県",
+   "title": "「ゼロカーボンビレッジ構築計画立案業務」業務委託プロポーザルの実施について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/zero/zero.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/koubo/suisochousa.html": {
+   "id": "c3a4fde33f",
+   "pref": "石川県",
+   "title": "「石川県における民間主導による水素供給設備整備促進に向けた調査」業務委託プロポーザルの実施について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/koubo/suisochousa.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/healthcare/kyogikai/20211018.html": {
+   "id": "3ea3023952",
+   "pref": "石川県",
+   "title": "「石川県における水素導入・利活用等アクションプラン策定業務」業務委託プロポーザルの実施について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/healthcare/kyogikai/20211018.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/shouhinkikaku/bosyu.html": {
+   "id": "e0e0467c64",
+   "pref": "石川県",
+   "title": "石川県新商品企画事業「Session石川」の実施について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/shouhinkikaku/bosyu.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/corona/setsubi/2020.html": {
+   "id": "23326f6e9e",
+   "pref": "石川県",
+   "title": "コロナ時代に適応する設備導入支援事業について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/corona/setsubi/2020.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/corona/shinseihin/2020.html": {
+   "id": "8ab668ae57",
+   "pref": "石川県",
+   "title": "新たな需要を取り込む新技術・新製品開発支援事業について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/corona/shinseihin/2020.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/kenkoukeiei.html": {
+   "id": "47104fe057",
+   "pref": "石川県",
+   "title": "「コロナ時代だからこそ取り組む健康経営」講演会について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/kenkoukeiei.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/keieijizokusienkin/puropozaru.html": {
+   "id": "377f3bd200",
+   "pref": "石川県",
+   "title": "「石川県経営持続支援金及び石川県版家賃支援給付金管理運営事業」業務委託先の公募について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/keieijizokusienkin/puropozaru.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkei_shisatsu.html": {
+   "id": "819d1c786e",
+   "pref": "石川県",
+   "title": "岐阜県IoT活用先進企業視察ツアーの参加者募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkei_shisatsu.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkeiseminer.html": {
+   "id": "7f927c1d3d",
+   "pref": "石川県",
+   "title": "AI・IoT導入セミナー・交流会(岐阜県・石川県企業交流会)参加企業の募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkeiseminer.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "list": true
   }
  }
 }

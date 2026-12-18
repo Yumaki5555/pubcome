@@ -764,7 +764,7 @@ LIST_JS = r"""
     if (LV !== 'city') return null;
     if (S.pref && !PREFS.includes(S.pref)) return { name: `「${S.pref}」`, why: notPref(S.pref) };
     const un = S.city && (D.unsupported || []).find(u => u.name === S.city);
-    if (un) return { name: S.city, head: `${S.city}の募集は自動では集められていません`, why:`${esc(S.city)}は集める対象（人口20万人以上の市）ですが、${esc(un.why)}。<a href="${esc(un.url)}" target="_blank" rel="noopener">${esc(S.city)}の公式ページ</a>でご確認ください。` };
+    if (un) return { name: S.city, head: `${S.city}の募集は自動では集められていません`, why:`${esc(S.city)}は集める対象ですが、${esc(un.why)}。<a href="${esc(un.url)}" target="_blank" rel="noopener">${esc(S.city)}の公式ページ</a>でご確認ください。` };
     if (S.city && !cityPref[S.city]) return { name: S.city, why: `市区町村版で集めているのは、${esc(D.scope)}の計${D.officials.length}か所だけです。${esc(S.city)}の意見募集は、公式ホームページでご確認ください。` };
     if (S.pref && !D.regions.some(([p]) => p === S.pref)) return { name: `${S.pref}の市区町村`, why: `${esc(S.pref)}には、市区町村版で集めている市区（${esc(D.scope)}）がありません。` };
     return null;
@@ -915,7 +915,7 @@ LIST_JS = r"""
     $('#result-h').textContent = conds.length ? `${hits.length}件 見つかりました（募集中 ${items.length}件のうち）` : `募集中の案件 ${items.length}件`;
     $('#active').innerHTML = conds.length ? `<span>しぼりこみ中：${conds.join('・')}</span><button type="button" class="btn outline" data-clear>条件をクリア</button>` : '';
     let rel = '';
-    if (LV === 'pref' && S.pref && (D.related || []).includes(S.pref)) rel = `<a href="../city/?pref=${encodeURIComponent(S.pref)}">${esc(S.pref)}の主な市区（政令市・中核市・23区・人口20万人以上の市）の案件も見る →</a>`;
+    if (LV === 'pref' && S.pref && (D.related || []).includes(S.pref)) rel = `<a href="../city/?pref=${encodeURIComponent(S.pref)}">${esc(S.pref)}${(D.allPrefs || []).includes(S.pref) ? 'のすべての市町村' : 'の主な市区（政令市・中核市・23区・人口20万人以上の市）'}の案件も見る →</a>`;
     if (LV === 'city' && PREFS.includes(S.pref)) rel = `<a href="../pref/?pref=${encodeURIComponent(S.pref)}">${esc(S.pref)}（都道府県）の案件も見る →</a>`;
     $('#related').innerHTML = rel;
     if (!hits.length) { stateEl.innerHTML = out ? outsideHTML(out) : emptyHTML(); list.innerHTML = ''; moreBtn.hidden = true; return; }

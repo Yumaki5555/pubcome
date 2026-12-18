@@ -125,11 +125,13 @@ def main(base=HERE):
     for p in prefs:
         kinds[p.get("kind", "")] = kinds.get(p.get("kind", ""), 0) + 1
     # 都道府県版で県を選んだとき「この県の市区の案件も見る」を出すため、市区町村版で見回っている都道府県を渡す
-    related = []
+    related, all_prefs = [], listed.get("all_municipalities", [])
     if level == "pref":
         city_areas = HERE.parent / "市区町村レベル" / "areas.json"
         if city_areas.exists():
-            related = sorted({a["pref"] for a in json.loads(city_areas.read_text(encoding="utf-8"))["areas"]})
+            city_list = json.loads(city_areas.read_text(encoding="utf-8"))
+            related = sorted({a["pref"] for a in city_list["areas"]})
+            all_prefs = city_list.get("all_municipalities", [])
     payload = {
         "level": level,
         "updated": data["updated"],
@@ -141,6 +143,7 @@ def main(base=HERE):
         "unsupported": unsupported,
         "scope": CITY_SCOPE if level == "city" else "",
         "related": related,
+        "allPrefs": all_prefs,   # 市区町村版で、すべての市町村を見回っている都道府県
         "counts": counts,
         "newDays": config.get("new_days", 7),
     }
@@ -176,7 +179,9 @@ def main(base=HERE):
 
 
 # 市区町村版で集めている範囲（人口は総務省「住民基本台帳に基づく人口」令和8年1月1日現在。areas.json の kind「一般市」）
-CITY_SCOPE = "政令指定都市・中核市・東京23区と、人口20万人以上の市"
+# 茨城県はすべての市町村（areas.json の all_municipalities。2026-12-18 追加、kind「茨城県の市町村」）
+CITY_SCOPE = "政令指定都市・中核市・東京23区と、人口20万人以上の市、茨城県のすべての市町村"
+ALL_MUNICIPALITIES = 1741   # 全国の市町村（792市・743町・183村）と東京23区の数
 
 INTRO = {
     "pref": "47都道府県の公式ホームページから毎日自動で集めた、いま意見を募集している案件です。このサイトに載っていなくても、実際には募集していることがあります。",
@@ -200,13 +205,16 @@ def info_html(level, updated, groups, officials, count_of, kinds=None, unsupport
     else:
         k = kinds or {}
         target = (f"政令指定都市{k.get('政令市', 0)}・中核市{k.get('中核市', 0)}・東京23区と、"
-                  f"人口20万人以上の市{k.get('一般市', 0)}の計{len(officials)}か所です"
+                  f"人口20万人以上の市{k.get('一般市', 0)}、"
+                  f"茨城県のすべての市町村（{sum(1 for o in officials if o['pref'] == '茨城県')}）の"
+                  f"計{len(officials)}か所です"
                   "（人口は総務省「住民基本台帳に基づく人口」令和8年1月1日現在）。")
         if unsupported:
             names = "・".join(e(u["name"]) for u in unsupported)
-            target += (f"人口20万人以上の{names}は、ホームページの作りの都合で自動では集められないため、"
-                       "下の一覧から各市の公式ページをご確認ください。")
-        target += "<b>それ以外の市町村（約1,600）は、まだ自動収集の対象外です。</b>お住まいの市町村の公式ホームページでご確認ください。"
+            target += (f"このほか、人口20万人以上の{names}は、ホームページの作りの都合で自動では集められないため、"
+                       "下の一覧から各市町村の公式ページをご確認ください。")
+        rest = round((ALL_MUNICIPALITIES - len(officials) - len(unsupported)) / 10) * 10
+        target += f"<b>それ以外の市町村（約{rest:,}）は、まだ自動収集の対象外です。</b>お住まいの市町村の公式ホームページでご確認ください。"
         label = "市区"
     return f"""<section class="info" aria-labelledby="info-h"><h2 id="info-h">このページの情報について</h2><dl>
 <div><dt>出典</dt><dd>各{label}の公式ホームページから、毎日自動で集めています。案件ごとに、元のページを「出典」として示しています。</dd></div>

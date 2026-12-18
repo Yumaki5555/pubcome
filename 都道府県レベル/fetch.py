@@ -344,7 +344,7 @@ HUB_LINK = re.compile(r"募集中|募集している|実施中|現在|今年度|
 YEAR_LINK = re.compile(r"(令和\s*(\d+|元)|(?<=\()(\d{1,2}|元)|20\d\d)\s*年度")
 CASE_LINK = re.compile(r"案|計画|条例|規則|規制|考え方|方針|ビジョン|プラン|戦略|指針|構想|評価書|基準|意見|募集|改正|改定|見直し|について|コメント")
 # ページ名がこうなっていれば、1件の案件ではなく「案件の一覧ページ」（川口市の「〜意見募集 案件一覧」など）
-LIST_PAGE = re.compile(r"案件一覧|一覧\s*$")
+LIST_PAGE = re.compile(r"案件一覧|一覧\s*$|実施状況")   # 「実施状況」は案件のリンクが並ぶ一覧（牛久市・墨田区・水戸市）
 FILE_EXT = re.compile(r"\.(pdf|docx?|xlsx?|pptx?|zip|csv|jpg|png)(\?|#|$)", re.I)
 # 案件名は見出しや太字で書かれ、リンクの文字は「担当課ホームページ」（新宿区）「詳細はこちらをご覧ください。」（葛飾区）
 # だけ、という一覧
@@ -584,8 +584,13 @@ def crawl_prefecture(pref, cache, today, log):
         body = page["text"]
         start, end, pos = find_period(body, today)
         # 募集期間が2つ以上書かれているページは、個別の案件ではなく一覧ページとみなして奥へ進む
-        period_hits = sum(1 for m in PERIOD_WORDS.finditer(body)
-                          if find_dates(body[m.end(): m.end() + 160], today))
+        def count_periods(t):
+            return sum(1 for m in PERIOD_WORDS.finditer(t) if find_dates(t[m.end(): m.end() + 160], today))
+        # 題名や見出しに募集期間が入っている案件ページ（墨田区など）は、同じ期間が本文と合わせて何度も
+        # 数えられて一覧と見誤るので、題名・見出しの分は差し引く
+        period_hits = max(0, count_periods(body)
+                          - count_periods(unicodedata.normalize("NFKC", page.get("title", "")))
+                          - count_periods(unicodedata.normalize("NFKC", page.get("h1", ""))))
         is_list = bool(LIST_PAGE.search(page.get("h1", "")) or LIST_PAGE.search(link_text))
         queued = False
         if (period_hits >= 3 or is_list or not end) and depth < MAX_DEPTH:
@@ -773,7 +778,9 @@ def main(list_file=PREF_FILE, data_file=DATA_FILE):
             items.append(it)
     # 同じ案件が2回見つかったときは1つにまとめる
     def short_title(it):
-        return re.sub(r"[「」『』()（）\s]|案|素案|について.*$|への.*$|に(対|関)する.*$", "", it["title"])[:12]
+        # 先頭の「【募集期間:令和8年12月11日から…】」は外す（墨田区。残すと締切が同じ別の案件が1つにまとめられてしまう）
+        t = re.sub(r"^【[^】]*(期間|\d+月\d+日)[^】]*】", "", it["title"])
+        return re.sub(r"[「」『』()（）\s]|案|素案|について.*$|への.*$|に(対|関)する.*$", "", t)[:12]
     # 同じページが一覧表と案件ページの両方から見つかったとき。締切が食い違うことがある
     # （埼玉県は一覧表に10/30、案件ページに10/31と書いていた）ので、間に合わなくならないよう早いほうを使う
     # （どちらを残すかの順番を変えると案件番号が変わり、投稿済みのリンクや要約が使えなくなるので変えない）

@@ -1,5 +1,8 @@
 {
- "_説明": "市区町村のパブリックコメント一覧ページの住所です（政令指定都市・中核市・東京23区と、人口20万人以上の市＝総務省「住民基本台帳に基づく人口」令和8年1月1日現在）。取れなくなったら url を書き換えてください。unsupported は対象の人口だが自動で読めない市（理由つき）。",
+ "_説明": "市区町村のパブリックコメント一覧ページの住所です。政令指定都市・中核市・東京23区、人口20万人以上の市（総務省「住民基本台帳に基づく人口」令和8年1月1日現在）、all_municipalities の県（茨城県、2026-12-18 追加）のすべての市町村。取れなくなったら url を書き換えてください。unsupported は対象だが自動で読めない市（理由つき）。",
+ "all_municipalities": [
+  "茨城県"
+ ],
  "areas": [
   {
    "name": "札幌市",
@@ -804,6 +807,258 @@
    "pref": "佐賀県",
    "kind": "一般市",
    "url": "https://www.city.saga.lg.jp/shisei/koho-kocho/2/1/index.html"
+  },
+  {
+   "name": "土浦市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.tsuchiura.lg.jp/kankyo-kotsu-machizukuri/shohiseikatsu/page023806.html"
+  },
+  {
+   "name": "石岡市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.ishioka.lg.jp/shiseijoho/kocho_shimin/public_comment/pabukome_now/"
+  },
+  {
+   "name": "結城市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.yuki.lg.jp/shisei/publiccomment/"
+  },
+  {
+   "name": "龍ケ崎市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.ryugasaki.ibaraki.jp/shisei/koho/public_comments/ikenboshuchu/index.html"
+  },
+  {
+   "name": "取手市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.toride.ibaraki.jp/shise/kohokocho/p-comment/index.html"
+  },
+  {
+   "name": "牛久市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.ushiku.lg.jp/shisei/johohasshin/koho-kocho/public-comment/"
+  },
+  {
+   "name": "ひたちなか市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.hitachinaka.lg.jp/shisei/koho/1003252/index.html"
+  },
+  {
+   "name": "守谷市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.moriya.ibaraki.jp/shisei/koho_koucho/1005485/index.html"
+  },
+  {
+   "name": "那珂市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.naka.lg.jp/gyousei/public-comment/"
+  },
+  {
+   "name": "坂東市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.bando.lg.jp/page/dir011327.html"
+  },
+  {
+   "name": "桜川市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.sakuragawa.lg.jp/shisei/news/"
+  },
+  {
+   "name": "神栖市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.kamisu.ibaraki.jp/shisei/kocho/1003069/index.html"
+  },
+  {
+   "name": "鉾田市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.hokota.lg.jp/page/dir000553.html"
+  },
+  {
+   "name": "つくばみらい市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.tsukubamirai.lg.jp/gyousei/public-comment/page001479.html"
+  },
+  {
+   "name": "小美玉市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.omitama.lg.jp/"
+  },
+  {
+   "name": "茨城町",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.town.ibaraki.lg.jp/gyousei/gyousei/publiccomment/index.html"
+  },
+  {
+   "name": "東海村",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.vill.tokai.ibaraki.jp/sonseijoho/kocho_koho/publiccomment/index.html"
+  },
+  {
+   "name": "利根町",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.town.tone.ibaraki.jp/chosei/kouhou-kouchou/kouhou-publiccomment/"
+  },
+  {
+   "name": "鹿嶋市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.kashima.ibaraki.jp/soshiki/27/2041.html"
+  },
+  {
+   "name": "城里町",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.town.shirosato.lg.jp/gyousei/public-comment/"
+  },
+  {
+   "name": "笠間市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.kasama.lg.jp/page/dir001656.html"
+  },
+  {
+   "name": "かすみがうら市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.kasumigaura.lg.jp/page/dir000838.html"
+  },
+  {
+   "name": "行方市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.namegata.ibaraki.jp/shisei/public-comment/"
+  },
+  {
+   "name": "境町",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.town.ibaraki-sakai.lg.jp/page/dir000116.html"
+  },
+  {
+   "name": "日立市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.hitachi.lg.jp/shisei/koho_kocho/1009203/1010635.html"
+  },
+  {
+   "name": "古河市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.ibaraki-koga.lg.jp/bunrui/shiseimatidukuri/measures_plans/1/index.html"
+  },
+  {
+   "name": "下妻市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.shimotsuma.lg.jp/shisei/koho-kocho/publiccomment/"
+  },
+  {
+   "name": "常総市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.joso.lg.jp/kurashi_gyousei/shisei/kouhou_kouchou/public_comment/"
+  },
+  {
+   "name": "常陸太田市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.hitachiota.ibaraki.jp/shisei/koho-kocho/public-comment/"
+  },
+  {
+   "name": "常陸大宮市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.hitachiomiya.lg.jp/kurashi_gyousei/gyousei/public_comment/"
+  },
+  {
+   "name": "大子町",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.town.daigo.ibaraki.jp/news.php?type=0"
+  },
+  {
+   "name": "五霞町",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.town.goka.lg.jp/"
+  },
+  {
+   "name": "八千代町",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.town.ibaraki-yachiyo.lg.jp/"
+  },
+  {
+   "name": "高萩市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.takahagi.ibaraki.jp/kurashi/news/"
+  },
+  {
+   "name": "北茨城市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.kitaibaraki.lg.jp/"
+  },
+  {
+   "name": "潮来市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.itako.lg.jp/shisei/shi-info/"
+  },
+  {
+   "name": "筑西市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.chikusei.lg.jp/machidukuri/shiminkyoudou/comment-procedure/"
+  },
+  {
+   "name": "美浦村",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.vill.miho.lg.jp/gyousei/gyousei-news/"
+  },
+  {
+   "name": "阿見町",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.town.ami.lg.jp/"
+  },
+  {
+   "name": "河内町",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.town.ibaraki-kawachi.lg.jp/news.php?type=0"
+  },
+  {
+   "name": "大洗町",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.town.oarai.lg.jp/news/"
+  },
+  {
+   "name": "稲敷市",
+   "pref": "茨城県",
+   "kind": "茨城県の市町村",
+   "url": "https://www.city.inashiki.lg.jp/page/page008907.html"
   }
  ],
  "unsupported": [
