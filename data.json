@@ -1,40 +1,7 @@
 {
- "updated": "2026-12-18T10:12+09:00",
+ "updated": "2026-12-19T10:01+09:00",
  "source": "list",
  "items": [
-  {
-   "id": "495260140",
-   "title": "化学物質の安全性に係る情報提供に関する指針を廃止する告示案に関する御意見の募集について",
-   "category": "環境保全",
-   "ministry": "厚生労働省",
-   "published": "2026-08-20T23:59:00+09:00",
-   "deadline": "2026-09-19T12:00:00+09:00",
-   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260140&Mode=0",
-   "first_seen": "2026-09-28",
-   "tags": []
-  },
-  {
-   "id": "155260928",
-   "title": "一般乗用旅客自動車運送事業者に対する行政処分等の基準の改正案に関する意見募集について",
-   "category": "陸運",
-   "ministry": "国土交通省",
-   "published": "2026-08-21T23:59:00+09:00",
-   "deadline": "2026-09-19T23:59:00+09:00",
-   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260928&Mode=0",
-   "first_seen": "2026-09-28",
-   "tags": []
-  },
-  {
-   "id": "495260146",
-   "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律第四条第五項第三号の規定に基づき厚生労働大臣が指定する要指導医薬品の一部を改正する件（案）に関する御意見の募集について",
-   "category": "厚生",
-   "ministry": "厚生労働省",
-   "published": "2026-08-20T23:59:00+09:00",
-   "deadline": "2026-09-20T00:00:00+09:00",
-   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260146&Mode=0",
-   "first_seen": "2026-09-28",
-   "tags": []
-  },
   {
    "id": "495260158",
    "title": "事業場における労働者の健康保持増進のための指針の一部を改正する件（案）に関する御意見の募集について",
@@ -13128,6 +13095,36 @@
    }
   },
   {
+   "id": "495260307",
+   "title": "「歯科におけるオンライン診療の適切な実施に関する指針」の改訂（案）に関する御意見の募集について",
+   "category": "厚生",
+   "ministry": "厚生労働省",
+   "published": "2026-12-18T23:59:00+09:00",
+   "deadline": "2026-12-24T00:00:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260307&Mode=0",
+   "first_seen": "2026-12-19",
+   "tags": [],
+   "detail": {
+    "rule_name": "歯科におけるオンライン診療の適切な実施に関する指針",
+    "law": "医療法等の一部を改正する法律(令和７年法律第87号)",
+    "guide_files": [
+     {
+      "name": "意見公募要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325932"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "歯科におけるオンライン診療の適切な実施に関する指針（案）",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325933"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "厚生労働省医政局歯科保健課"
+   }
+  },
+  {
    "id": "595320124",
    "title": "電気事業法第５２条に基づく火力設備に対する溶接自主検査ガイド（２０２３０３１０保局第２号）等 の一部を改正する規程に対する意見公募について",
    "category": "工業",
@@ -15620,6 +15617,45 @@
    }
   },
   {
+   "id": "145210808",
+   "title": "「巧妙化・複雑化するサイバー攻撃への対策の在り方に関する検討会取りまとめ」（案）に対する意見募集",
+   "category": "電気通信",
+   "ministry": "総務省",
+   "published": "2026-12-19T23:59:00+09:00",
+   "deadline": "2027-01-14T23:59:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210808&Mode=0",
+   "first_seen": "2026-12-19",
+   "tags": [],
+   "detail": {
+    "rule_name": "－",
+    "law": "－",
+    "guide_files": [
+     {
+      "name": "意見公募要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325982"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "「巧妙化・複雑化するサイバー攻撃への対策の在り方に関する検討会取りまとめ」（案）",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325983"
+     }
+    ],
+    "other_files": [
+     {
+      "name": "意見書提出様式",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325984"
+     },
+     {
+      "name": "報道資料",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325985"
+     }
+    ],
+    "note": "",
+    "contact": "総務省サイバーセキュリティ統括官室\n電話：03-5253-5749"
+   }
+  },
+  {
    "id": "495260306",
    "title": "予防接種法施行令等の一部を改正する政令案に関する御意見の募集について",
    "category": "厚生",
@@ -15938,6 +15974,36 @@
    }
   },
   {
+   "id": "095261000",
+   "title": "人工知能戦略専門調査会 制度の在り方検討ワーキンググループとりまとめ（案）に関する御意見の募集について",
+   "category": "産業一般",
+   "ministry": "内閣府",
+   "published": "2026-12-18T23:59:00+09:00",
+   "deadline": "2027-01-17T11:00:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095261000&Mode=0",
+   "first_seen": "2026-12-19",
+   "tags": [],
+   "detail": {
+    "rule_name": "制度の在り方検討ワーキンググループ\nとりまとめ（案）",
+    "law": "人工知能関連技術の研究開発及び活用の推進に関する法律（令和七年法律第五十三号） 第28条\n人工知能戦略本部令（令和七年政令第二百八十一号） 第1条、第２条",
+    "guide_files": [
+     {
+      "name": "意見募集要領、意見様式",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325886"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "制度の在り方検討ワーキンググループとりまとめ(案)",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325887"
+     }
+    ],
+    "other_files": [],
+    "note": "人工知能戦略専門調査会制度の在り方検討ワーキンググループとりまとめ(案)に関する御意見の募集",
+    "contact": "内閣府科学技術・イノベーション推進事務局\n03-5253-2111"
+   }
+  },
+  {
    "id": "595320126",
    "title": "「セキュア・ソフトウェア開発フレームワーク導入ガイダンス（案）」等に対する意見公募について",
    "category": "IT社会化推進",
@@ -16050,6 +16116,36 @@
    }
   },
   {
+   "id": "495260308",
+   "title": "アレルギー疾患対策の推進に関する基本的な指針の一部を改正する件（案）に関する御意見の募集について",
+   "category": "厚生",
+   "ministry": "厚生労働省",
+   "published": "2026-12-19T23:59:00+09:00",
+   "deadline": "2027-01-17T23:59:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260308&Mode=0",
+   "first_seen": "2026-12-19",
+   "tags": [],
+   "detail": {
+    "rule_name": "アレルギー疾患対策の推進に関する基本的な指針の一部を改正する件",
+    "law": "アレルギー疾患対策基本法第 11 条第６項及び同条第７項において準用する同条第４項",
+    "guide_files": [
+     {
+      "name": "意見公募要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325893"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "概要",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325894"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "厚生労働省健康・生活衛生局がん・疾病対策課"
+   }
+  },
+  {
    "id": "145210811",
    "title": "住民基本台帳法施行令等の一部を改正する政令（案）に対する意見募集",
    "category": "地方自治",
@@ -16154,6 +16250,135 @@
     "other_files": [],
     "note": "",
     "contact": "農林水産省輸出・国際局知的財産課種苗室\n電話：03-3502-8111（内線4290）"
+   }
+  },
+  {
+   "id": "145210815",
+   "title": "地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第三条各号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める省令第四条及び第五条の規定に基づき、第四条に規定する機能要件の標準の細目並びに実装区分及び適合基準日並びに第五条に規定する帳票要件の標準の細目並びに実装区分及び適合基準日を定める告示の一部を改正する告示（案）に対する意見募集について",
+   "category": "地方自治",
+   "ministry": "総務省",
+   "published": "2026-12-19T23:59:00+09:00",
+   "deadline": "2027-01-18T23:59:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210815&Mode=0",
+   "first_seen": "2026-12-19",
+   "tags": [],
+   "detail": {
+    "rule_name": "地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第三条各号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める省令第四条及び第五条の規定に基づき、第四条に規定する機能要件の標準の細目並びに実装区分及び適合基準日並びに第五条に規定する帳票要件の標準の細目並びに実装区分及び適合基準日を定める告示の一部を改正する告示",
+    "law": "地方公共団体情報システムの標準化に関する法律（令和３年法律第40号）第６条第２項",
+    "guide_files": [
+     {
+      "name": "意見公募要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325948"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "住民記録システムの標準化基準を定める告示の一部を改正する告示（案）",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325949"
+     }
+    ],
+    "other_files": [
+     {
+      "name": "概要資料",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325950"
+     },
+     {
+      "name": "報道資料",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325951"
+     }
+    ],
+    "note": "",
+    "contact": "総務省自治行政局住民制度課デジタル基盤推進室（03-5253-5364）"
+   }
+  },
+  {
+   "id": "145210816",
+   "title": "地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第四条各号及び第七条第二号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める省令の一部を改正する省令（案）等に対する意見募集について",
+   "category": "地方自治",
+   "ministry": "総務省",
+   "published": "2026-12-19T23:59:00+09:00",
+   "deadline": "2027-01-18T23:59:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210816&Mode=0",
+   "first_seen": "2026-12-19",
+   "tags": [],
+   "detail": {
+    "rule_name": "別紙のとおり",
+    "law": "地方公共団体情報システムの標準化に関する法律（令和３年法律第40号）第６条第２項",
+    "guide_files": [
+     {
+      "name": "意見公募要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325959"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "戸籍附票システムの標準化基準を定める省令の一部を改正する省令（案）",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325960"
+     },
+     {
+      "name": "住民記録システムの標準化基準を定める告示の一部を改正する告示（案）",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325961"
+     },
+     {
+      "name": "戸籍附票システムの標準化基準を定める告示の一部を改正する告示（案）",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325962"
+     },
+     {
+      "name": "（別紙）定めようとする命令等の題名",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325963"
+     }
+    ],
+    "other_files": [
+     {
+      "name": "概要資料",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325964"
+     },
+     {
+      "name": "報道資料",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325965"
+     }
+    ],
+    "note": "",
+    "contact": "総務省自治行政局住民制度課デジタル基盤推進室（03-5253-5364）"
+   }
+  },
+  {
+   "id": "145210814",
+   "title": "「デジタル空間における情報流通の諸課題への対処に関する検討会 権利侵害情報への対処の強化等に関する報告書（案）」についての意見募集",
+   "category": "電気通信",
+   "ministry": "総務省",
+   "published": "2026-12-19T23:59:00+09:00",
+   "deadline": "2027-01-18T23:59:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210814&Mode=0",
+   "first_seen": "2026-12-19",
+   "tags": [],
+   "detail": {
+    "rule_name": "ー",
+    "law": "ー",
+    "guide_files": [
+     {
+      "name": "意見募集要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325990"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "報告書（案）",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325991"
+     }
+    ],
+    "other_files": [
+     {
+      "name": "報道資料",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325992"
+     },
+     {
+      "name": "意見募集要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325993"
+     }
+    ],
+    "note": "",
+    "contact": "総務省情報流通行政局情報流通振興課制度企画室\nTEL:03-5253-5209"
    }
   },
   {
