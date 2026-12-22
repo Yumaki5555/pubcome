@@ -1,51 +1,7 @@
 {
- "updated": "2026-12-22T12:00+09:00",
+ "updated": "2026-12-23T08:08+09:00",
  "source": "list",
  "items": [
-  {
-   "id": "495260154",
-   "title": "労働安全衛生規則の一部を改正する省令案に関する御意見の募集について",
-   "category": "労働",
-   "ministry": "厚生労働省",
-   "published": "2026-08-24T23:59:00+09:00",
-   "deadline": "2026-09-23T15:20:00+09:00",
-   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260154&Mode=0",
-   "first_seen": "2026-09-28",
-   "tags": []
-  },
-  {
-   "id": "155261228",
-   "title": "「事業場認定に関する一般方針」等の一部改正に対する意見公募について",
-   "category": "航空",
-   "ministry": "国土交通省",
-   "published": "2026-08-25T23:59:00+09:00",
-   "deadline": "2026-09-24T00:00:00+09:00",
-   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261228&Mode=0",
-   "first_seen": "2026-09-28",
-   "tags": []
-  },
-  {
-   "id": "195260051",
-   "title": "「環境影響評価法施行令の一部を改正する政令案」等に関する意見の募集（パブリックコメント）について",
-   "category": "環境保全",
-   "ministry": "環境省",
-   "published": "2026-08-25T23:59:00+09:00",
-   "deadline": "2026-09-24T00:00:00+09:00",
-   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260051&Mode=0",
-   "first_seen": "2026-09-28",
-   "tags": []
-  },
-  {
-   "id": "495260156",
-   "title": "「医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律第三十六条の七第一項第一号及び第二号の規定に基づき厚生労働大臣が指定する第一類医薬品及び第二類医薬品の一部を改正する件（案）」及び「医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則第一条の二第三項第五号の規定に基づき特別の注意を要するものとして厚生労働大臣が指定する第二類医薬品の一部を改正する件（案）」に関する御意見の募集について",
-   "category": "厚生",
-   "ministry": "厚生労働省",
-   "published": "2026-08-25T23:59:00+09:00",
-   "deadline": "2026-09-24T00:00:00+09:00",
-   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260156&Mode=0",
-   "first_seen": "2026-09-28",
-   "tags": []
-  },
   {
    "id": "141000238",
    "title": "医療的ケア児等及び重症心身障害者並びにそれらの家族に対する支援に関する法律施行令案に関する御意見の募集について",
@@ -14188,6 +14144,39 @@
    }
   },
   {
+   "id": "141000253",
+   "title": "地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第二条各号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める内閣府令の一部を改正する内閣府令案に関する御意見の募集について",
+   "category": "社会福祉",
+   "ministry": "こども家庭庁",
+   "published": "2026-12-23T23:59:00+09:00",
+   "deadline": "2027-01-06T00:00:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000253&Mode=0",
+   "first_seen": "2026-12-23",
+   "tags": [
+    "子育て",
+    "社会保障"
+   ],
+   "detail": {
+    "rule_name": "地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第二条各号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める内閣府令の一部を改正する内閣府令",
+    "law": "地方公共団体情報システムの標準化に関する法律（令和３年法律第40号）第６条第１項",
+    "guide_files": [
+     {
+      "name": "意見募集要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326129"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "概要",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326130"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "こども家庭庁成育局保育政策課企画法令係"
+   }
+  },
+  {
    "id": "495260289",
    "title": "食品衛生法施行規則に係る情報通信技術を活用した行政の推進等に関する省令案に関する御意見の募集について",
    "category": "厚生",
@@ -14215,6 +14204,45 @@
     "other_files": [],
     "note": "",
     "contact": "厚生労働省健康・生活衛生局食品監視安全課（03-5253-1111）"
+   }
+  },
+  {
+   "id": "155260823",
+   "title": "伊勢鉄道株式会社の鉄道事業に係る旅客運賃上限変更認可申請に関する意見募集について",
+   "category": "陸運",
+   "ministry": "国土交通省",
+   "published": "2026-12-23T23:59:00+09:00",
+   "deadline": "2027-01-06T23:59:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260823&Mode=0",
+   "first_seen": "2026-12-23",
+   "tags": [],
+   "detail": {
+    "rule_name": "伊勢鉄道株式会社の鉄道事業に係る旅客運賃上限変更認可",
+    "law": "鉄道事業法第１６条第１項",
+    "guide_files": [
+     {
+      "name": "意見募集要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325805"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "鉄道事業の旅客運賃上限変更認可申請書（写し)",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325806"
+     }
+    ],
+    "other_files": [
+     {
+      "name": "意見提出様式（Word）",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325807"
+     },
+     {
+      "name": "意見提出様式（ＰＤＦ）",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325808"
+     }
+    ],
+    "note": "",
+    "contact": "国土交通省中部運輸局鉄道部監理課\n電話：052-952-8030"
    }
   },
   {
@@ -16452,6 +16480,38 @@
    }
   },
   {
+   "id": "495260315",
+   "title": "障害者の日常生活及び社会生活を総合的に支援するための法律施行規則等の一部を改正する命令案に関する御意見の募集について",
+   "category": "社会福祉",
+   "ministry": "厚生労働省",
+   "published": "2026-12-22T23:59:00+09:00",
+   "deadline": "2027-01-20T19:00:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260315&Mode=0",
+   "first_seen": "2026-12-23",
+   "tags": [
+    "社会保障"
+   ],
+   "detail": {
+    "rule_name": "障害者の日常生活及び社会生活を総合的に支援するための法律施行規則等の一部を改正する命令案",
+    "law": "（１）第１条関係\n障害者の日常生活及び社会生活を総合的に支援するための法律第20条第１項、第22条第１項、第24条第１項、第30条第１項第３号イ、第51条の20第１項、第71条第２項及び第73条第５項\n介護保険法施行令等の一部を改正する政令（案）による改正後の令第19条第２号及び第３号\n（２）第２条関係\n障害者の日常生活及び社会生活を総合的に支援するための法律第73条第５項\n（３）第３条関係\n障害者の日常生活及び社会生活を総合的に支援するための法律第73条第５項\n（４）第４条関係\n介護保険法第46条第８項",
+    "guide_files": [
+     {
+      "name": "意見公募要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326134"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "概要",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326135"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "厚生労働省社会・援護局障害保健福祉部障害福祉課\n電話：03-5253-1111（内線3148）"
+   }
+  },
+  {
    "id": "290612021",
    "title": "「行政手続における特定の個人を識別するための番号の利用等に関する法律別表の主務省令で定める事務を定める命令及び行政手続における特定の個人を識別するための番号の利用等に関する法律第十九条第八号に基づく利用特定個人情報の提供に関する命令の一部を改正する命令案」について",
    "category": "行政手続",
@@ -16615,6 +16675,199 @@
     ],
     "note": "",
     "contact": "こども家庭庁成育局安全対策課"
+   }
+  },
+  {
+   "id": "155261040",
+   "title": "特定タンカーに係る特定賠償義務履行担保契約等に関する特別措置法の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令案について",
+   "category": "海運",
+   "ministry": "国土交通省",
+   "published": "2026-12-22T23:59:00+09:00",
+   "deadline": "2027-01-21T18:15:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261040&Mode=0",
+   "first_seen": "2026-12-23",
+   "tags": [],
+   "detail": {
+    "rule_name": "特定タンカーに係る特定賠償義務履行担保契約等に関する特別措置法の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令案",
+    "law": "特定船舶に係る特定賠償義務履行担保契約等に関する特別措置法（平成二十四年法律第五十二号）第二条第十五号、第八条及び第十五条",
+    "guide_files": [
+     {
+      "name": "意見公募要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326136"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "【概要】省令案",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326137"
+     },
+     {
+      "name": "【本体】省令案",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326138"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "国土交通省海事局安全政策課意見募集担当\n電話番号０３－５２５３－８１１１（内線４３－５６７）"
+   }
+  },
+  {
+   "id": "155260943",
+   "title": "運行管理業務の一元化に係る通達改正案について",
+   "category": "陸運",
+   "ministry": "国土交通省",
+   "published": "2026-12-23T23:59:00+09:00",
+   "deadline": "2027-01-21T23:59:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260943&Mode=0",
+   "first_seen": "2026-12-23",
+   "tags": [],
+   "detail": {
+    "rule_name": "運行管理業務の一元化実施要領",
+    "law": "道路運送法及び貨物自動車運送事業法",
+    "guide_files": [
+     {
+      "name": "意見公募要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326149"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "概要",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326150"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "国土交通省物流・自動車局安全政策課意見募集担当\n電話番号０３－５２５３－８１１１（内線４１－６１３）"
+   }
+  },
+  {
+   "id": "155260735",
+   "title": "特殊な許容応力度及び特殊な材料強度を定める件の一部を改正する告示案に関する意見募集について",
+   "category": "建築、住宅",
+   "ministry": "国土交通省",
+   "published": "2026-12-23T23:59:00+09:00",
+   "deadline": "2027-01-22T00:00:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260735&Mode=0",
+   "first_seen": "2026-12-23",
+   "tags": [],
+   "detail": {
+    "rule_name": "特殊な許容応力度及び特殊な材料強度を定める件の一部を改正する告示",
+    "law": "建築基準法施行令（昭和25年政令第338号）第94条",
+    "guide_files": [
+     {
+      "name": "意見募集要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326108"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "概要",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326109"
+     },
+     {
+      "name": "案文",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326110"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "国土交通省住宅局建築指導課"
+   }
+  },
+  {
+   "id": "155261011",
+   "title": "「旅客運送船舶運航事業者に対する行政処分等の基準について」の改正案に係る意見募集",
+   "category": "海運",
+   "ministry": "国土交通省",
+   "published": "2026-12-23T23:59:00+09:00",
+   "deadline": "2027-01-22T00:00:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261011&Mode=0",
+   "first_seen": "2026-12-23",
+   "tags": [],
+   "detail": {
+    "rule_name": "旅客運送船舶運航事業者に対する行政処分等の基準について",
+    "law": "海上運送法第17条、第19条第２項、第19条の14",
+    "guide_files": [
+     {
+      "name": "意見公募要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326121"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "「旅客運送船舶運航事業者に対する行政処分等の基準について」の改正案等について",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326122"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "海事局安全政策課"
+   }
+  },
+  {
+   "id": "195260089",
+   "title": "「今後の自動車排出ガス総合対策の在り方について（答申）」案に関する意見募集（パブリック・コメント）について",
+   "category": "環境保全",
+   "ministry": "環境省",
+   "published": "2026-12-23T23:59:00+09:00",
+   "deadline": "2027-01-22T00:00:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260089&Mode=0",
+   "first_seen": "2026-12-23",
+   "tags": [],
+   "detail": {
+    "rule_name": "今後の自動車排出ガス総合対策の在り方について（答申）",
+    "law": "－",
+    "guide_files": [
+     {
+      "name": "意見募集要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326046"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "【別紙】「今後の自動車排出ガス総合対策の在り方について（答申）」案",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326047"
+     }
+    ],
+    "other_files": [
+     {
+      "name": "【参考資料】今後の自動車排出ガス総合対策の在り方（答申）参考資料集",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326048"
+     }
+    ],
+    "note": "",
+    "contact": "環境省水・大気環境局モビリティ環境対策課"
+   }
+  },
+  {
+   "id": "495260314",
+   "title": "健康増進法施行規則の一部を改正する省令案に関する御意見の募集について",
+   "category": "厚生",
+   "ministry": "厚生労働省",
+   "published": "2026-12-23T23:59:00+09:00",
+   "deadline": "2027-01-22T00:00:00+09:00",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260314&Mode=0",
+   "first_seen": "2026-12-23",
+   "tags": [],
+   "detail": {
+    "rule_name": "健康増進法施行規則の一部を改正する省令案",
+    "law": "健康増進法（平成14年法律第103号） 第35条第６項",
+    "guide_files": [
+     {
+      "name": "意見公募要領",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326111"
+     }
+    ],
+    "draft_files": [
+     {
+      "name": "健康増進法施行規則の一部を改正する省令案について（概要）",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000326112"
+     }
+    ],
+    "other_files": [],
+    "note": "",
+    "contact": "厚生労働省健康・生活衛生局健康課\n代表番号：03-5253-1111（内線2349）"
    }
   },
   {
