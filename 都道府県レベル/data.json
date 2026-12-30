@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:10+09:00",
+ "updated": "2026-12-30T11:28+09:00",
  "status": {
   "北海道": {
    "url": "https://www.pref.hokkaido.lg.jp/public.html",
@@ -2261,7 +2261,7 @@
    "url": "https://www.pref.nara.lg.jp/n137/p129017.html",
    "start": "2026-12-10",
    "deadline": "2027-01-08",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-15",
    "tags": [],
    "detail": {
@@ -3705,7 +3705,7 @@
    "url": "https://www.pref.nara.lg.jp/n162/p120022.html",
    "start": "2026-12-12",
    "deadline": "2027-01-10",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-15",
    "tags": [],
    "detail": {
@@ -4197,7 +4197,7 @@
    "url": "https://www.pref.nara.lg.jp/n039/60538.html",
    "start": "2026-12-14",
    "deadline": "2027-01-12",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-15",
    "tags": [],
    "detail": {
@@ -5993,7 +5993,7 @@
    "url": "https://www.pref.nara.lg.jp/n081/p001036.html",
    "start": "2026-12-17",
    "deadline": "2027-01-15",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-18",
    "tags": [],
    "detail": {
@@ -7163,7 +7163,7 @@
    "url": "https://www.pref.nara.lg.jp/n034/p101133.html",
    "start": "2026-12-17",
    "deadline": "2027-01-17",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-18",
    "tags": [],
    "detail": {
@@ -7188,7 +7188,7 @@
    "url": "https://www.pref.nara.lg.jp/n083/p004025.html",
    "start": "2026-12-18",
    "deadline": "2027-01-17",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-19",
    "tags": [],
    "detail": {
@@ -7587,7 +7587,7 @@
    "url": "https://www.pref.nara.lg.jp/n066/14366.html",
    "start": "2026-12-18",
    "deadline": "2027-01-18",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-19",
    "tags": [
     "社会保障"
@@ -8893,7 +8893,7 @@
    "url": "https://www.pref.nara.lg.jp/n038/p147097.html",
    "start": "2026-12-22",
    "deadline": "2027-01-20",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-22",
    "tags": [],
    "detail": {
@@ -8930,7 +8930,7 @@
    "url": "https://www.pref.nara.lg.jp/n118/p043045.html",
    "start": "2026-12-22",
    "deadline": "2027-01-20",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-22",
    "tags": [],
    "detail": {
@@ -11679,7 +11679,7 @@
    "url": "https://www.pref.nara.lg.jp/n111/p060042.html",
    "start": "2026-12-25",
    "deadline": "2027-01-24",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-25",
    "tags": [],
    "detail": {
@@ -12685,7 +12685,7 @@
    "url": "https://www.pref.nara.lg.jp/n055/p087023.html",
    "start": "2026-12-28",
    "deadline": "2027-01-26",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-28",
    "tags": [
     "子育て"
@@ -22690,6 +22690,16 @@
    "checked": "2026-12-28",
    "first_seen": "2026-11-06"
   },
+  "https://www.pref.chiba.lg.jp/suiho/iken/r8/shidouyoukouiken2026.html": {
+   "id": "d21aec6f0f",
+   "pref": "千葉県",
+   "title": "千葉県浄化槽取扱指導要綱改正案",
+   "url": "https://www.pref.chiba.lg.jp/suiho/iken/r8/shidouyoukouiken2026.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
   "https://www.pref.chiba.lg.jp/suisan/iken/r8/kajiki.html": {
    "id": "36611e987c",
    "pref": "千葉県",
@@ -22709,6 +22719,16 @@
    "deadline": null,
    "checked": "2026-12-28",
    "first_seen": "2026-10-26"
+  },
+  "https://www.pref.chiba.lg.jp/juutaku/iken/2026/iken.html": {
+   "id": "d5f98ea98a",
+   "pref": "千葉県",
+   "title": "千葉県県営住宅設置管理条例の一部を改正する条例(案)の概要",
+   "url": "https://www.pref.chiba.lg.jp/juutaku/iken/2026/iken.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
   },
   "https://www.pref.chiba.lg.jp/kankou/iken/2026/shukuhakuzeiseido.html": {
    "id": "653f5154d6",
@@ -26287,6 +26307,72 @@
    "checked": "2026-12-28",
    "first_seen": "2026-12-22"
   },
+  "https://www.pref.ishikawa.lg.jp/syoko/kenkoukeiei.html": {
+   "id": "47104fe057",
+   "pref": "石川県",
+   "title": "「コロナ時代だからこそ取り組む健康経営」講演会について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/kenkoukeiei.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/keieijizokusienkin/puropozaru.html": {
+   "id": "377f3bd200",
+   "pref": "石川県",
+   "title": "「石川県経営持続支援金及び石川県版家賃支援給付金管理運営事業」業務委託先の公募について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/keieijizokusienkin/puropozaru.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkei_shisatsu.html": {
+   "id": "819d1c786e",
+   "pref": "石川県",
+   "title": "岐阜県IoT活用先進企業視察ツアーの参加者募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkei_shisatsu.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkeiseminer.html": {
+   "id": "7f927c1d3d",
+   "pref": "石川県",
+   "title": "AI・IoT導入セミナー・交流会(岐阜県・石川県企業交流会)参加企業の募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/jouhou/documents/gihukenrenkeiseminer.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/iot/ai-iot_h30-2.html": {
+   "id": "1c6360353e",
+   "pref": "石川県",
+   "title": "AI・IoTを活用した業務効率化・省力化支援事業(2次公募)について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/iot/ai-iot_h30-2.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/jouhou/shouryokuka_ai_iot.html": {
+   "id": "57c7e7cf24",
+   "pref": "石川県",
+   "title": "AI・IoTを活用した業務効率化・省力化支援事業について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/jouhou/shouryokuka_ai_iot.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
   "https://www.pref.ishikawa.lg.jp/syoko/fund/index.html": {
    "id": "0eab93ab52",
    "pref": "石川県",
@@ -26296,6 +26382,17 @@
    "deadline": null,
    "checked": "2026-12-29",
    "first_seen": "2026-12-23"
+  },
+  "https://www.pref.ishikawa.lg.jp/syoko/hitozukurikoubo2ji.html": {
+   "id": "197bffcbe1",
+   "pref": "石川県",
+   "title": "石川県民間提案型地域人づくり事業(処遇改善プロセス)の2次募集について",
+   "url": "https://www.pref.ishikawa.lg.jp/syoko/hitozukurikoubo2ji.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
   },
   "https://www.pref.fukui.lg.jp/doc/kouho/pabukome/publicjissi2.html": {
    "id": "68b09f22a6",
@@ -31779,6 +31876,17 @@
     "contact": ""
    }
   },
+  "https://www.pref.osaka.lg.jp/o070050/fumin/public/seido.html": {
+   "id": "5a4e510b0c",
+   "pref": "大阪府",
+   "title": "あなたの意見でより良い暮らしに!パブリックコメント制度を活用しよう!",
+   "url": "https://www.pref.osaka.lg.jp/o070050/fumin/public/seido.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
   "https://www.pref.osaka.lg.jp/fuseiunei/kouchou/publiccomment/shikyuuninteijimu/index.html": {
    "id": "8781b66ced",
    "pref": "大阪府",
@@ -31912,6 +32020,16 @@
    "checked": "2026-12-29",
    "first_seen": "2026-12-23"
   },
+  "https://www.pref.osaka.lg.jp/o100080/kokuho/iryouseido/08pabukome.html": {
+   "id": "35b511ed43",
+   "pref": "大阪府",
+   "title": "「大阪府国民健康保険運営方針」の中間見直し",
+   "url": "https://www.pref.osaka.lg.jp/o100080/kokuho/iryouseido/08pabukome.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
   "https://www.pref.osaka.lg.jp/o140020/sokei/tochiriyou_keikaku/public_result.html": {
    "id": "edaa9da974",
    "pref": "大阪府",
@@ -31921,6 +32039,26 @@
    "deadline": null,
    "checked": "2026-12-29",
    "first_seen": "2026-12-23"
+  },
+  "https://www.pref.osaka.lg.jp/o130210/ju_keikan/huminikenkekka2026.html": {
+   "id": "b530b8dd01",
+   "pref": "大阪府",
+   "title": "「大阪府営住宅ストック総合活用計画(案)」",
+   "url": "https://www.pref.osaka.lg.jp/o130210/ju_keikan/huminikenkekka2026.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.pref.osaka.lg.jp/o130160/kyojyuanteikakuhokeikaku.html": {
+   "id": "0d60eabd23",
+   "pref": "大阪府",
+   "title": "「大阪府居住安定確保計画(「大阪府賃貸住宅供給促進計画」及び「大阪府高齢者居住安定確保計画」)(案)」",
+   "url": "https://www.pref.osaka.lg.jp/o130160/kyojyuanteikakuhokeikaku.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
   },
   "https://www.pref.osaka.lg.jp/o130160/kenso/sumauvision/visionr8kekka.html": {
    "id": "4afe730ecb",
@@ -32180,6 +32318,16 @@
    "checked": "2026-12-28",
    "first_seen": "2026-09-28"
   },
+  "https://www.pref.nara.lg.jp/guide/shuwa.html": {
+   "id": "3747a17fdb",
+   "pref": "奈良県",
+   "title": "手話リンクのご案内",
+   "url": "https://www.pref.nara.lg.jp/guide/shuwa.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
   "https://www.pref.nara.lg.jp/privacy.html": {
    "id": "dacb389c28",
    "pref": "奈良県",
@@ -32190,6 +32338,16 @@
    "checked": "2026-12-30",
    "first_seen": "2026-11-30"
   },
+  "https://www.pref.nara.lg.jp/n018/p162008.html#02ae101d86": {
+   "id": "7efd652a7b",
+   "pref": "奈良県",
+   "title": "開発許可制度等に関する審査基準の見直しに対する意見の募集について",
+   "url": "https://www.pref.nara.lg.jp/n018/p162008.html",
+   "start": "2026-11-06",
+   "deadline": "2026-12-05",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
   "https://www.pref.nara.lg.jp/n137/p129017.html#0af2fc617e": {
    "id": "f07a9cd918",
    "pref": "奈良県",
@@ -32197,7 +32355,7 @@
    "url": "https://www.pref.nara.lg.jp/n137/p129017.html",
    "start": "2026-12-10",
    "deadline": "2027-01-08",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-15"
   },
   "https://www.pref.nara.lg.jp/n162/p120022.html#9ede13dd27": {
@@ -32207,7 +32365,7 @@
    "url": "https://www.pref.nara.lg.jp/n162/p120022.html",
    "start": "2026-12-12",
    "deadline": "2027-01-10",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-15"
   },
   "https://www.pref.nara.lg.jp/n039/60538.html#1fdcbc47b2": {
@@ -32217,7 +32375,7 @@
    "url": "https://www.pref.nara.lg.jp/n039/60538.html",
    "start": "2026-12-14",
    "deadline": "2027-01-12",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-15"
   },
   "https://www.pref.nara.lg.jp/n034/p101133.html#4d9c168e2b": {
@@ -32227,7 +32385,7 @@
    "url": "https://www.pref.nara.lg.jp/n034/p101133.html",
    "start": "2026-12-17",
    "deadline": "2027-01-17",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-18"
   },
   "https://www.pref.nara.lg.jp/n081/p001036.html#a20648b03e": {
@@ -32237,7 +32395,7 @@
    "url": "https://www.pref.nara.lg.jp/n081/p001036.html",
    "start": "2026-12-17",
    "deadline": "2027-01-15",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-18"
   },
   "https://www.pref.nara.lg.jp/n066/14366.html#4aa6086dd8": {
@@ -32247,7 +32405,7 @@
    "url": "https://www.pref.nara.lg.jp/n066/14366.html",
    "start": "2026-12-18",
    "deadline": "2027-01-18",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-19"
   },
   "https://www.pref.nara.lg.jp/n083/p004025.html#748cfe5b2f": {
@@ -32257,7 +32415,7 @@
    "url": "https://www.pref.nara.lg.jp/n083/p004025.html",
    "start": "2026-12-18",
    "deadline": "2027-01-17",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-19"
   },
   "https://www.pref.nara.lg.jp/n038/p147097.html#cd27cd4bd0": {
@@ -32267,7 +32425,7 @@
    "url": "https://www.pref.nara.lg.jp/n038/p147097.html",
    "start": "2026-12-22",
    "deadline": "2027-01-20",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-22"
   },
   "https://www.pref.nara.lg.jp/n118/p043045.html#dd2d005484": {
@@ -32277,7 +32435,7 @@
    "url": "https://www.pref.nara.lg.jp/n118/p043045.html",
    "start": "2026-12-22",
    "deadline": "2027-01-20",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-22"
   },
   "https://www.pref.nara.lg.jp/n111/p060042.html#a2d1eaf30c": {
@@ -32287,7 +32445,7 @@
    "url": "https://www.pref.nara.lg.jp/n111/p060042.html",
    "start": "2026-12-25",
    "deadline": "2027-01-24",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-25"
   },
   "https://www.pref.nara.lg.jp/n055/p087023.html#013bb736a1": {
@@ -32297,7 +32455,7 @@
    "url": "https://www.pref.nara.lg.jp/n055/p087023.html",
    "start": "2026-12-28",
    "deadline": "2027-01-26",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-28"
   },
   "https://www.pref.nara.lg.jp/n137/p129017.html": {
@@ -32500,6 +32658,17 @@
     "contact": "福祉保険部 医療政策局地域医療連携課\n同じカテゴリから探す\n健康・福祉分野\n「奈良県保健医療計画の中間見直し」(案)に対する意見の募集について\n地域福祉計画\nなら健康長寿基本計画\n奈良県感染症予防計画\n第4期奈良県食育推進計画"
    }
   },
+  "https://www.pref.nara.lg.jp/n066/14366.html": {
+   "id": "ee4963565c",
+   "pref": "奈良県",
+   "title": "奈良県高齢者福祉計画・第10期介護保険事業支援計画・認知症施策推進計画(案)に対する意見募集について",
+   "url": "https://www.pref.nara.lg.jp/n066/14366.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
   "https://www.pref.nara.lg.jp/n083/p004025.html": {
    "id": "876ad5d171",
    "pref": "奈良県",
@@ -32671,6 +32840,126 @@
     "howto": "以下のいずれかの方法で提出してください。\nなお、電話や匿名による意見の提出はお受けできませんので、あらかじめご了承ください。\n(1)意見提出フォームの場合\n【意見提出フォーム】より、意見を入力し、ご提出ください。\n(2)その他の場合\n県で定めた奈良県第3次こどもの貧困の解消に向けた対策及び第5次ひとり親家庭等自立促進計画(案)\nに関する「意見提出用紙」(Word版・PDF版)により、以下のいずれかの方法で提出して\nください。",
     "contact": "地域創造部 こども・女性局こども家庭課\n同じカテゴリから探す\n児童福祉全般\n奈良県第3次こどもの貧困の解消に向けた対策及び第5次ひとり親家庭等自立促進計画(案)に対するパブリックコメント(県民の意見募集)について\nこども食堂\nヤングケアラー支援\nこどもの貧困の解消に向けた対策及びひとり親家庭等自立促進計画(子どもの貧困対策及びひとり親家庭等自立促進計画)\nこどもの生活に関する実態調査"
    }
+  },
+  "https://www.pref.nara.lg.jp/kenseijouhou/unei/index.html": {
+   "id": "e8ba05a07f",
+   "pref": "奈良県",
+   "title": "県政運営・計画",
+   "url": "https://www.pref.nara.lg.jp/kenseijouhou/unei/index.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.pref.nara.lg.jp/kenseijouhou/unei/kenseikeikaku/kenkou/chiikifukushi/index.html": {
+   "id": "3048d84019",
+   "pref": "奈良県",
+   "title": "地域福祉計画",
+   "url": "https://www.pref.nara.lg.jp/kenseijouhou/unei/kenseikeikaku/kenkou/chiikifukushi/index.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.pref.nara.lg.jp/kenseijouhou/unei/kenseikeikaku/kenkou/kenkouchouju/index.html": {
+   "id": "9930308f0d",
+   "pref": "奈良県",
+   "title": "なら健康長寿基本計画",
+   "url": "https://www.pref.nara.lg.jp/kenseijouhou/unei/kenseikeikaku/kenkou/kenkouchouju/index.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.pref.nara.lg.jp/n085/48674.html": {
+   "id": "2ae2739be4",
+   "pref": "奈良県",
+   "title": "奈良県感染症予防計画",
+   "url": "https://www.pref.nara.lg.jp/n085/48674.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.pref.nara.lg.jp/n084/49583.html": {
+   "id": "7d4257562e",
+   "pref": "奈良県",
+   "title": "第4期奈良県食育推進計画",
+   "url": "https://www.pref.nara.lg.jp/n084/49583.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.pref.nara.lg.jp/n064/18493.html": {
+   "id": "9db4f6cf40",
+   "pref": "奈良県",
+   "title": "奈良県障害者計画",
+   "url": "https://www.pref.nara.lg.jp/n064/18493.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.pref.nara.lg.jp/n064/28092.html": {
+   "id": "b138a009b4",
+   "pref": "奈良県",
+   "title": "奈良県工賃向上計画",
+   "url": "https://www.pref.nara.lg.jp/n064/28092.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.pref.nara.lg.jp/n064/34900.html": {
+   "id": "3b903cea95",
+   "pref": "奈良県",
+   "title": "奈良県障害者計画",
+   "url": "https://www.pref.nara.lg.jp/n064/34900.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.pref.nara.lg.jp/n082/54919.html": {
+   "id": "d171f304a8",
+   "pref": "奈良県",
+   "title": "奈良県医師確保計画",
+   "url": "https://www.pref.nara.lg.jp/n082/54919.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.pref.nara.lg.jp/n084/35009.html": {
+   "id": "b6f68c33c7",
+   "pref": "奈良県",
+   "title": "なら歯と口腔の健康づくり計画",
+   "url": "https://www.pref.nara.lg.jp/n084/35009.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.pref.nara.lg.jp/n081/2740.html": {
+   "id": "f83a0f63e1",
+   "pref": "奈良県",
+   "title": "奈良県保健医療計画",
+   "url": "https://www.pref.nara.lg.jp/n081/2740.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.pref.nara.lg.jp/n084/19963.html": {
+   "id": "7b4aeaaeb4",
+   "pref": "奈良県",
+   "title": "健康なら21計画",
+   "url": "https://www.pref.nara.lg.jp/n084/19963.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
   },
   "https://www.pref.wakayama.lg.jp/prefg/032600/d00223341.html#fd7f4d254b": {
    "id": "8da83d1ef3",

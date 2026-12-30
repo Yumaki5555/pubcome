@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:17+09:00",
+ "updated": "2026-12-30T11:31+09:00",
  "status": {
   "札幌市": {
    "url": "https://www.city.sapporo.jp/somu/pub-comment/index.html",
@@ -75,7 +75,7 @@
   },
   "大阪市": {
    "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-7-0-0-0-0-0-0-0.html",
-   "error": "HTTP Error 408: ",
+   "error": null,
    "open": 18,
    "checked": "2026-12-30"
   },
@@ -327,7 +327,7 @@
   },
   "吹田市": {
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/index.html",
-   "error": "HTTP Error 408: ",
+   "error": null,
    "open": 20,
    "checked": "2026-12-30"
   },
@@ -339,13 +339,13 @@
   },
   "枚方市": {
    "url": "https://www.city.hirakata.osaka.jp/category/6-4-5-0-0.html",
-   "error": "HTTP Error 408: ",
-   "open": 1,
+   "error": null,
+   "open": 2,
    "checked": "2026-12-30"
   },
   "八尾市": {
    "url": "https://www.city.yao.osaka.jp/shisei/kouchou/1010466/index.html",
-   "error": "HTTP Error 408: ",
+   "error": null,
    "open": 2,
    "checked": "2026-12-30"
   },
@@ -387,7 +387,7 @@
   },
   "奈良市": {
    "url": "https://www.city.nara.lg.jp/site/ikenboshu/",
-   "error": "HTTP Error 408: Request Timeout",
+   "error": null,
    "open": 5,
    "checked": "2026-12-30"
   },
@@ -4133,7 +4133,7 @@
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046091.html",
    "start": "2026-12-01",
    "deadline": "2027-01-05",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-01",
    "tags": [
     "社会保障"
@@ -4172,7 +4172,7 @@
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046060.html",
    "start": "2026-12-01",
    "deadline": "2027-01-05",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-01",
    "tags": [
     "社会保障"
@@ -4203,7 +4203,7 @@
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046043.html",
    "start": "2026-12-01",
    "deadline": "2027-01-05",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-01",
    "tags": [
     "社会保障"
@@ -4250,7 +4250,7 @@
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046130.html",
    "start": "2026-12-01",
    "deadline": "2027-01-05",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-01",
    "tags": [],
    "detail": {
@@ -6798,7 +6798,7 @@
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046094.html",
    "start": "2026-12-07",
    "deadline": "2027-01-08",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-07",
    "tags": [],
    "detail": {
@@ -7531,7 +7531,7 @@
    "url": "https://www.city.takatsuki.osaka.jp/site/public-comment/184439.html",
    "start": "2026-12-09",
    "deadline": "2027-01-08",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-09",
    "detail": {
     "files": [
@@ -11397,7 +11397,7 @@
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046101.html",
    "start": "2026-12-10",
    "deadline": "2027-01-15",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-10",
    "tags": [],
    "detail": {
@@ -11430,7 +11430,7 @@
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046102.html",
    "start": "2026-12-10",
    "deadline": "2027-01-15",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-10",
    "tags": [],
    "detail": {
@@ -11463,7 +11463,7 @@
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046065.html",
    "start": "2026-12-10",
    "deadline": "2027-01-15",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-10",
    "tags": [],
    "detail": {
@@ -14167,7 +14167,7 @@
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046063.html",
    "start": "2026-12-14",
    "deadline": "2027-01-18",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-14",
    "tags": [],
    "detail": {
@@ -17877,7 +17877,7 @@
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046008.html",
    "start": "2026-12-14",
    "deadline": "2027-01-22",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-14",
    "tags": [],
    "detail": {
@@ -18069,7 +18069,7 @@
    "url": "https://www.city.osaka.lg.jp/templates/jorei_boshu/kikikanrishitsu/0000691520.html",
    "start": "2026-12-23",
    "deadline": "2027-01-22",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-23",
    "detail": {
     "files": [
@@ -19144,7 +19144,7 @@
    "url": "https://www.city.osaka.lg.jp/templates/kisoku_boshu/kankyo/0000693749.html",
    "start": "2026-12-23",
    "deadline": "2027-01-24",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-23",
    "detail": {
     "files": [
@@ -21497,7 +21497,8 @@
   "f4122b598c": "c25154241e",
   "c70a98ed7a": "af11283299",
   "5c03131417": "5f5d66d2fc",
-  "64243cb479": "f5aa9ea2ad"
+  "64243cb479": "f5aa9ea2ad",
+  "7dd56c9f33": "c3b77bfc30"
  },
  "pages": {
   "https://www.city.sapporo.jp/s036/190501.html#d5f471c8c4": {
@@ -27552,6 +27553,59 @@
    "checked": "2026-12-20",
    "first_seen": "2026-12-18"
   },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-7-1-0-0-0-0-0-0.html": {
+   "id": "49ca245dd7",
+   "pref": "大阪市",
+   "title": "条例・基本計画等に関する意見募集(パブリック・コメント)",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-7-1-0-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/templates/jorei_boshu/0-Curr.html": {
+   "id": "bd997fd077",
+   "pref": "大阪市",
+   "title": "条例・基本計画等で意見を受け付けている案件(予定を含む)",
+   "url": "https://www.city.osaka.lg.jp/templates/jorei_boshu/0-Curr.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-7-2-0-0-0-0-0-0.html": {
+   "id": "3a1b823213",
+   "pref": "大阪市",
+   "title": "規則・審査基準・行政指導指針等に関する意見募集(意見公募)",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-7-2-0-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.city.osaka.lg.jp/somu/page/0000003671.html": {
+   "id": "6a4b9e188b",
+   "pref": "大阪市",
+   "title": "規則等を定める際の意見公募手続について",
+   "url": "https://www.city.osaka.lg.jp/somu/page/0000003671.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/templates/kisoku_boshu/0-Curr.html": {
+   "id": "55aa95772c",
+   "pref": "大阪市",
+   "title": "規則・審査基準・行政指導指針等で意見を受け付けている案件",
+   "url": "https://www.city.osaka.lg.jp/templates/kisoku_boshu/0-Curr.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
   "https://www.city.osaka.lg.jp/templates/jorei_boshu/kenko/0000550741.html": {
    "id": "510444cd7d",
    "pref": "大阪市",
@@ -27819,7 +27873,7 @@
    "url": "https://www.city.osaka.lg.jp/templates/jorei_boshu/kikikanrishitsu/0000691520.html",
    "start": "2026-12-23",
    "deadline": "2027-01-22",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-23",
    "detail": {
     "files": [
@@ -28276,6 +28330,96 @@
     "contact": ""
    }
   },
+  "https://www.city.osaka.lg.jp/templates/jorei_boshu/kensetsu/0000689191.html": {
+   "id": "75bf10f239",
+   "pref": "大阪市",
+   "title": "持続可能なみちづくり基本方針(行政素案)について",
+   "url": "https://www.city.osaka.lg.jp/templates/jorei_boshu/kensetsu/0000689191.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/templates/jorei_boshu/kensetsu/0000689529.html": {
+   "id": "b5537f5717",
+   "pref": "大阪市",
+   "title": "「大阪市無電柱化推進計画(改定素案)」及び「大阪市無電柱化整備計画(改定素案)」について",
+   "url": "https://www.city.osaka.lg.jp/templates/jorei_boshu/kensetsu/0000689529.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/templates/jorei_boshu/toshikeikaku/0000671605.html": {
+   "id": "8db061f07e",
+   "pref": "大阪市",
+   "title": "「大阪市景観計画」等の変更",
+   "url": "https://www.city.osaka.lg.jp/templates/jorei_boshu/toshikeikaku/0000671605.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/templates/jorei_boshu/ictsenryakushitsu/0000666101.html": {
+   "id": "e0b2d88f85",
+   "pref": "大阪市",
+   "title": "大阪市CXサービスグランドデザイン(基本方針)(案)",
+   "url": "https://www.city.osaka.lg.jp/templates/jorei_boshu/ictsenryakushitsu/0000666101.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/templates/jorei_boshu/toshiseibi/0000670665.html": {
+   "id": "cc8b30bb1e",
+   "pref": "大阪市",
+   "title": "大阪市密集住宅市街地整備プログラム(中間見直し案)",
+   "url": "https://www.city.osaka.lg.jp/templates/jorei_boshu/toshiseibi/0000670665.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/templates/jorei_boshu/keizaisenryaku/0000671662.html": {
+   "id": "3a6e456871",
+   "pref": "大阪市",
+   "title": "「第4次大阪市文化振興計画(案)」",
+   "url": "https://www.city.osaka.lg.jp/templates/jorei_boshu/keizaisenryaku/0000671662.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/templates/jorei_boshu/shimin/0000670831.html": {
+   "id": "1cf614c509",
+   "pref": "大阪市",
+   "title": "「新たな男女共同参画基本計画~第4次大阪市男女きらめき計画~(素案)」について",
+   "url": "https://www.city.osaka.lg.jp/templates/jorei_boshu/shimin/0000670831.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/templates/jorei_boshu/toshikeikaku/0000661988.html": {
+   "id": "e58100b32b",
+   "pref": "大阪市",
+   "title": "大阪市における建築物の駐車施設設置基準の見直し案について",
+   "url": "https://www.city.osaka.lg.jp/templates/jorei_boshu/toshikeikaku/0000661988.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/templates/jorei_boshu/96-Curr.html": {
+   "id": "57eebc7b03",
+   "pref": "大阪市",
+   "title": "計画調整局 条例・基本計画等で意見を受け付けている案件（予定を含む）",
+   "url": "https://www.city.osaka.lg.jp/templates/jorei_boshu/96-Curr.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
   "https://www.city.osaka.lg.jp/templates/kisoku_boshu/kankyo/0000693749.html": {
    "id": "2b48c9f217",
    "pref": "大阪市",
@@ -28283,7 +28427,7 @@
    "url": "https://www.city.osaka.lg.jp/templates/kisoku_boshu/kankyo/0000693749.html",
    "start": "2026-12-23",
    "deadline": "2027-01-24",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-23",
    "detail": {
     "files": [
@@ -28303,6 +28447,496 @@
     "howto": "送付、ファックス、電子メール、持参のいずれかの方法により、受付期間内に環境局事業部事業管理課路上喫煙対策担当あて提出してください。なお、様式は問いません。\n送付による応募先\n〒545-8550\n大阪市阿倍野区阿倍野筋1-5-1 あべのルシアス13階\n大阪市環境局事業部事業管理課路上喫煙対策担当あて\nファックスによる応募先(ファックス番号)\n06-6630-3581\n電子メールによる応募先\nrokitsu-boushi@city.osaka.lg.jp\n窓口提出先\n大阪市阿倍野区阿倍野筋1-5-1 あべのルシアス13階\n大阪市環境局事業部事業管理課路上喫煙対策担当",
     "contact": ""
    }
+  },
+  "https://www.city.osaka.lg.jp/templates/kisoku_boshu/kensetsu/0000684968.html": {
+   "id": "09c9e1910a",
+   "pref": "大阪市",
+   "title": "誓約書取扱要領の改正に係る意見公募について",
+   "url": "https://www.city.osaka.lg.jp/templates/kisoku_boshu/kensetsu/0000684968.html",
+   "start": "2026-10-01",
+   "deadline": "2026-10-30",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "detail": {
+    "files": [
+     {
+      "name": "誓約書取扱要領",
+      "url": "https://www.city.osaka.lg.jp/templates/kisoku_boshu/cmsfiles/contents/0000684/684968/seiyakusyotoriatsukaiyouryou.pdf"
+     },
+     {
+      "name": "新旧対照表",
+      "url": "https://www.city.osaka.lg.jp/templates/kisoku_boshu/cmsfiles/contents/0000684/684968/sinkyuutaisyouhyou.pdf"
+     }
+    ],
+    "howto": "郵便、ファックス、電子メール、持参のいずれかの方法により提出してください。\n(いずれも令和8年10月30日(金曜日)必着)\n送付による応募先\n〒559-0034\n大阪市住之江区南港北2-1-10 ATCビルITM棟6階\n大阪市建設局総務部管理課あて\nファックスによる応募先(ファックス番号)\n06-6615-6576\n電子メールによる応募先\nla0009@city.osaka.lg.jp\n窓口提出先\n大阪市住之江区南港北2-1-10 ATCビルITM棟6階",
+    "contact": ""
+   }
+  },
+  "https://www.city.osaka.lg.jp/templates/kisoku_boshu/shimin/0000685170.html": {
+   "id": "5062f6ed4b",
+   "pref": "大阪市",
+   "title": "「困難な問題を抱える女性の一時的な居住の場を提供する民間事業への市営住宅活用実施要綱」の一部改正(案)について",
+   "url": "https://www.city.osaka.lg.jp/templates/kisoku_boshu/shimin/0000685170.html",
+   "start": "2026-09-14",
+   "deadline": "2026-10-13",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "detail": {
+    "files": [
+     {
+      "name": "意見公募要領",
+      "url": "https://www.city.osaka.lg.jp/templates/kisoku_boshu/cmsfiles/contents/0000685/685170/youryou1.pdf"
+     },
+     {
+      "name": "改正内容一覧（案）",
+      "url": "https://www.city.osaka.lg.jp/templates/kisoku_boshu/cmsfiles/contents/0000685/685170/kaiseinaiyouichiran.pdf"
+     },
+     {
+      "name": "新旧対照表（困難な問題を抱える女性の一時的な居住の場を提供する民間事業への市営住宅活用実施要綱の一部を改正する要綱（案））",
+      "url": "https://www.city.osaka.lg.jp/templates/kisoku_boshu/cmsfiles/contents/0000685/685170/shinkyu1.pdf"
+     },
+     {
+      "name": "改正後全文（案）",
+      "url": "https://www.city.osaka.lg.jp/templates/kisoku_boshu/cmsfiles/contents/0000685/685170/zenbun.pdf"
+     }
+    ],
+    "howto": "送付、ファックス、電子メール、持参のいずれかの方法により、令和8年10月13日(火曜日)までに市⺠局ダイバーシティ推進室男女共同参画課あて提出してください。なお、様式は問いません。\n送付による応募先\n〒530-8201 大阪市北区中之島1丁目3番20号\n大阪市市⺠局ダイバーシティ推進室男女共同参画課あて\nファックスによる応募先(ファックス番号)\n06-6202-7073\n電子メールによる応募先\ndanjokyoudousankaku@city.osaka.lg.jp\n窓口提出先\n大阪市北区中之島1丁目3番20号 大阪市役所4階北側\n市⺠局ダイバーシティ推進室男女共同参画課\n注意事項",
+    "contact": ""
+   }
+  },
+  "https://www.city.osaka.lg.jp/templates/kisoku_boshu/kodomo/0000686547.html": {
+   "id": "aaf8232dfa",
+   "pref": "大阪市",
+   "title": "大阪市特定教育・保育施設及び特定地域型保育事業の確認に関する審査基準の一部改正(案)について",
+   "url": "https://www.city.osaka.lg.jp/templates/kisoku_boshu/kodomo/0000686547.html",
+   "start": "2026-09-11",
+   "deadline": "2026-10-13",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "detail": {
+    "files": [
+     {
+      "name": "大阪市特定教育・保育施設及び特定地域型保育事業の確認に関する審査基準の一部改正（案）",
+      "url": "https://www.city.osaka.lg.jp/templates/kisoku_boshu/cmsfiles/contents/0000686/686547/sinsakijunnan.pdf"
+     },
+     {
+      "name": "新旧対照表",
+      "url": "https://www.city.osaka.lg.jp/templates/kisoku_boshu/cmsfiles/contents/0000686/686547/sinkyuutaishouhyou.pdf"
+     }
+    ],
+    "howto": "1 送付",
+    "contact": ""
+   }
+  },
+  "https://www.city.osaka.lg.jp/templates/kisoku_boshu/toshikeikaku/0000671628.html": {
+   "id": "c7cc67c975",
+   "pref": "大阪市",
+   "title": "「重点届出区域におけるデジタルサイネージ等取扱要綱」等の一部改正について",
+   "url": "https://www.city.osaka.lg.jp/templates/kisoku_boshu/toshikeikaku/0000671628.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/templates/kisoku_boshu/ictsenryakushitsu/0000673434.html": {
+   "id": "de5474baa9",
+   "pref": "大阪市",
+   "title": "大阪市個人番号の利用等に関する条例施行規則の一部改正について",
+   "url": "https://www.city.osaka.lg.jp/templates/kisoku_boshu/ictsenryakushitsu/0000673434.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/templates/kisoku_boshu/toshikeikaku/0000673286.html": {
+   "id": "e84dba3360",
+   "pref": "大阪市",
+   "title": "建築物における駐車施設の附置等に関する条例施行規則の一部を改正する規則案及び同条例施行基準の一部を改正する基準案について",
+   "url": "https://www.city.osaka.lg.jp/templates/kisoku_boshu/toshikeikaku/0000673286.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/templates/kisoku_boshu/toshikeikaku/0000672028.html": {
+   "id": "e16cf1df8e",
+   "pref": "大阪市",
+   "title": "大阪市総合設計許可取扱要綱等の改正について",
+   "url": "https://www.city.osaka.lg.jp/templates/kisoku_boshu/toshikeikaku/0000672028.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/templates/kisoku_boshu/101-Curr.html": {
+   "id": "528701bfb1",
+   "pref": "大阪市",
+   "title": "大阪都市計画局 規則・審査基準・行政指導指針等で意見を受け付けている案件",
+   "url": "https://www.city.osaka.lg.jp/templates/kisoku_boshu/101-Curr.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/templates/kisoku_boshu/96-Curr.html": {
+   "id": "a55c81000e",
+   "pref": "大阪市",
+   "title": "計画調整局 規則・審査基準・行政指導指針等で意見を受け付けている案件",
+   "url": "https://www.city.osaka.lg.jp/templates/kisoku_boshu/96-Curr.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-1-0-0-0-0-0-0.html": {
+   "id": "ba823386e5",
+   "pref": "大阪市",
+   "title": "副首都推進局の行政への意見募集(パブリック・コメント)",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-1-0-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-1-1-0-0-0-0-0.html": {
+   "id": "241b66ed22",
+   "pref": "大阪市",
+   "title": "条例・基本計画など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-1-1-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-1-2-0-0-0-0-0.html": {
+   "id": "d7b9650461",
+   "pref": "大阪市",
+   "title": "規則・審査基準・行政指導指針など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-1-2-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-5-0-0-0-0-0-0.html": {
+   "id": "bd0d17dadd",
+   "pref": "大阪市",
+   "title": "市政改革室の行政への意見募集(パブリック・コメント)",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-5-0-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-5-1-0-0-0-0-0.html": {
+   "id": "6c37fbf00c",
+   "pref": "大阪市",
+   "title": "条例・基本計画など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-5-1-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-5-2-0-0-0-0-0.html": {
+   "id": "a29fbe574f",
+   "pref": "大阪市",
+   "title": "規則・審査基準・行政指導指針など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-5-2-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-2-0-0-0-0-0-0.html": {
+   "id": "832ae0fc6b",
+   "pref": "大阪市",
+   "title": "デジタル統括室の行政への意見募集(パブリック・コメント)",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-2-0-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-2-1-0-0-0-0-0.html": {
+   "id": "8faa677326",
+   "pref": "大阪市",
+   "title": "条例・基本計画など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-2-1-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-2-2-0-0-0-0-0.html": {
+   "id": "3cc835dad5",
+   "pref": "大阪市",
+   "title": "規則・審査基準・行政指導指針など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-2-2-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-9-1-0-0-0-0-0.html": {
+   "id": "476797e945",
+   "pref": "大阪市",
+   "title": "条例・基本計画など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-9-1-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-9-2-0-0-0-0-0.html": {
+   "id": "c5cf00f6cb",
+   "pref": "大阪市",
+   "title": "規則・審査基準・行政指導指針など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-9-2-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-29-0-0-0-0-0-0.html": {
+   "id": "218e322d42",
+   "pref": "大阪市",
+   "title": "都市交通局の行政への意見募集(パブリック・コメント)",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-29-0-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-29-1-0-0-0-0-0.html": {
+   "id": "aeb6dac833",
+   "pref": "大阪市",
+   "title": "条例・基本計画など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-29-1-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-29-2-0-0-0-0-0.html": {
+   "id": "27a756d5d7",
+   "pref": "大阪市",
+   "title": "規則・審査基準・行政指導指針など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-29-2-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-7-0-0-0-0-0-0.html": {
+   "id": "e3c3f5d21d",
+   "pref": "大阪市",
+   "title": "政策企画室の行政への意見募集(パブリック・コメント)",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-7-0-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-7-1-0-0-0-0-0.html": {
+   "id": "fc9606e7ac",
+   "pref": "大阪市",
+   "title": "条例・基本計画など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-7-1-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-7-2-0-0-0-0-0.html": {
+   "id": "4fc9b870d5",
+   "pref": "大阪市",
+   "title": "規則・審査基準・行政指導指針など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-7-2-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-8-0-0-0-0-0-0.html": {
+   "id": "2d7419fe10",
+   "pref": "大阪市",
+   "title": "危機管理室の行政への意見募集(パブリック・コメント)",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-8-0-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-8-1-0-0-0-0-0.html": {
+   "id": "3a3d4c707c",
+   "pref": "大阪市",
+   "title": "条例・基本計画など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-8-1-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-8-2-0-0-0-0-0.html": {
+   "id": "97dc924593",
+   "pref": "大阪市",
+   "title": "規則・審査基準・行政指導指針など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-8-2-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-10-1-0-0-0-0-0.html": {
+   "id": "f4b66fc58e",
+   "pref": "大阪市",
+   "title": "条例・基本計画など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-10-1-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-10-2-0-0-0-0-0.html": {
+   "id": "de4af44ff7",
+   "pref": "大阪市",
+   "title": "規則・審査基準・行政指導指針など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-10-2-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-11-1-0-0-0-0-0.html": {
+   "id": "662b103610",
+   "pref": "大阪市",
+   "title": "条例・基本計画など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-11-1-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-11-2-0-0-0-0-0.html": {
+   "id": "ee9117bf0c",
+   "pref": "大阪市",
+   "title": "規則・審査基準・行政指導指針など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-11-2-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-12-0-0-0-0-0-0.html": {
+   "id": "e8ba967c67",
+   "pref": "大阪市",
+   "title": "契約管財局の行政への意見募集(パブリック・コメント)",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-12-0-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-12-1-0-0-0-0-0.html": {
+   "id": "0c1220cf41",
+   "pref": "大阪市",
+   "title": "条例・基本計画など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-12-1-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-12-2-0-0-0-0-0.html": {
+   "id": "d3493efee5",
+   "pref": "大阪市",
+   "title": "規則・審査基準・行政指導指針など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-12-2-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-30-0-0-0-0-0-0.html": {
+   "id": "6b55e5a78c",
+   "pref": "大阪市",
+   "title": "大阪都市計画局の行政への意見募集(パブリック・コメント)",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-30-0-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-30-1-0-0-0-0-0.html": {
+   "id": "5cfd127486",
+   "pref": "大阪市",
+   "title": "条例・基本計画など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-30-1-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-30-2-0-0-0-0-0.html": {
+   "id": "179c855498",
+   "pref": "大阪市",
+   "title": "規則・審査基準・行政指導指針など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-30-2-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-13-0-0-0-0-0-0.html": {
+   "id": "f3eed13dac",
+   "pref": "大阪市",
+   "title": "計画調整局の行政への意見募集(パブリック・コメント)",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-13-0-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-13-1-0-0-0-0-0.html": {
+   "id": "b59de2a2f0",
+   "pref": "大阪市",
+   "title": "条例・基本計画など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-13-1-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-13-2-0-0-0-0-0.html": {
+   "id": "75e2230ae1",
+   "pref": "大阪市",
+   "title": "規則・審査基準・行政指導指針など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-13-2-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-14-1-0-0-0-0-0.html": {
+   "id": "72515f9a77",
+   "pref": "大阪市",
+   "title": "条例・基本計画など",
+   "url": "https://www.city.osaka.lg.jp/shisei/category/3065-1-5-14-1-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
   },
   "https://www.city.sakai.lg.jp/kosodate/library/oshirase/pskihonkousouikenbosyu.html#74e9e5590b": {
    "id": "af636adac3",
@@ -28695,7 +29329,7 @@
    "url": "https://www.city.sakai.lg.jp/kurashi/jutaku/jutaku/singikai/sumaiplan_publiccoments.html",
    "start": "2026-12-16",
    "deadline": "2027-01-15",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-16",
    "detail": {
     "files": [
@@ -28975,6 +29609,27 @@
     "howto": "次のいずれかの方法でご提出ください。\nなお、口頭(電話等含む。)では受け付けておりませんので、ご了承ください。\n意見提出用紙(参考様式)\nWord版(ワード:68KB)",
     "contact": ""
    }
+  },
+  "https://www.city.sakai.lg.jp/shigikai/kekka/giketsukekka/sanpiichiran051220.html": {
+   "id": "0e041365d4",
+   "pref": "堺市",
+   "title": "主な議案に対する会派等の賛否一覧",
+   "url": "https://www.city.sakai.lg.jp/shigikai/kekka/giketsukekka/sanpiichiran051220.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.city.sakai.lg.jp/shigikai/kekka/kaketsu.html": {
+   "id": "52eedd6d7d",
+   "pref": "堺市",
+   "title": "可決された意見書・決議",
+   "url": "https://www.city.sakai.lg.jp/shigikai/kekka/kaketsu.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
   },
   "https://www.city.sakai.lg.jp/shisei/gaiyo/annai/gyoseikiko/kyoi/chuotosho/somu.html#74e9e5590b": {
    "id": "e269fffe10",
@@ -29884,6 +30539,106 @@
     "howto": "",
     "contact": "保健福祉局保健福祉部保健福祉企画総務課\n所在地: 〒700-8544 岡山市北区大供一丁目1番1号 [所在地の地図]\n電話: 086-803-1204 ファクス: 086-803-1779\nお問い合わせフォーム\nPAGE\nTOP"
    }
+  },
+  "https://com.city.okayama.jp/cmsform/enquete.php?id=989": {
+   "id": "e130dc6ba5",
+   "pref": "岡山市",
+   "title": "支線バス「FLAt」に関するパブリックコメント(ご意見募集)",
+   "url": "https://com.city.okayama.jp/cmsform/enquete.php?id=989",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://com.city.okayama.jp/cmsform/enquete.php?id=995": {
+   "id": "d84909644d",
+   "pref": "岡山市",
+   "title": "「収滞納に関する税務事務に係る特定個人情報保護評価書(案)」に関する意見募集(パブリックコメント)",
+   "url": "https://com.city.okayama.jp/cmsform/enquete.php?id=995",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://com.city.okayama.jp/cmsform/enquete.php?id=987": {
+   "id": "f5e947a5c4",
+   "pref": "岡山市",
+   "title": "第2期岡山市文化芸術推進計画(素案)への意見募集(パブリックコメント)",
+   "url": "https://com.city.okayama.jp/cmsform/enquete.php?id=987",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://com.city.okayama.jp/cmsform/enquete.php?id=988": {
+   "id": "7bb9a3d819",
+   "pref": "岡山市",
+   "title": "第3期岡山連携中枢都市圏ビジョンの素案に対するご意見(パブリックコメント)の募集",
+   "url": "https://com.city.okayama.jp/cmsform/enquete.php?id=988",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://com.city.okayama.jp/cmsform/enquete.php?id=976": {
+   "id": "39531af705",
+   "pref": "岡山市",
+   "title": "第3期岡山市スポーツ推進計画(素案)への意見募集(パブリックコメント)",
+   "url": "https://com.city.okayama.jp/cmsform/enquete.php?id=976",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://com.city.okayama.jp/cmsform/enquete.php?id=964": {
+   "id": "ba5ce4940d",
+   "pref": "岡山市",
+   "title": "岡山市住生活基本計画(素案)への意見募集(パブリックコメント)",
+   "url": "https://com.city.okayama.jp/cmsform/enquete.php?id=964",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://com.city.okayama.jp/cmsform/enquete.php?id=965": {
+   "id": "d39b1bbf87",
+   "pref": "岡山市",
+   "title": "岡山市営住宅等長寿命化計画(素案)への意見募集(パブリックコメント)",
+   "url": "https://com.city.okayama.jp/cmsform/enquete.php?id=965",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://com.city.okayama.jp/cmsform/enquete.php?id=958": {
+   "id": "1046393ab5",
+   "pref": "岡山市",
+   "title": "岡山市障害者プラン及び第8期岡山市障害福祉計画・第4期岡山市障害児福祉計画(素案)に対する意見募集(パブリックコメント)",
+   "url": "https://com.city.okayama.jp/cmsform/enquete.php?id=958",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://com.city.okayama.jp/cmsform/enquete.php?id=967": {
+   "id": "85f3a85e9e",
+   "pref": "岡山市",
+   "title": "岡山市第10期高齢者保健福祉計画・介護保険事業計画(地域包括ケア計画)素案に対する意見募集(パブリックコメント)",
+   "url": "https://com.city.okayama.jp/cmsform/enquete.php?id=967",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://com.city.okayama.jp/cmsform/enquete.php?id=963": {
+   "id": "813ec26b7e",
+   "pref": "岡山市",
+   "title": "岡山市地域共生社会推進計画(地域福祉計画)第3次改訂版(素案)への意見募集(パブリックコメント)",
+   "url": "https://com.city.okayama.jp/cmsform/enquete.php?id=963",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
   },
   "https://www.city.hiroshima.lg.jp/saigaiinfo/bousai-plan/index.html": {
    "id": "76c1f6d8f8",
@@ -39022,6 +39777,16 @@
    "checked": "2026-12-30",
    "first_seen": "2026-12-24"
   },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9421.html": {
+   "id": "d28b40e97a",
+   "pref": "横須賀市",
+   "title": "ごみ収集袋について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9421.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
   "https://www.city.yokosuka.kanagawa.jp/voicebank/9407.html": {
    "id": "a88dc70af8",
    "pref": "横須賀市",
@@ -39031,6 +39796,786 @@
    "deadline": null,
    "checked": "2026-12-29",
    "first_seen": "2026-12-26"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9413.html": {
+   "id": "9f7d8fef39",
+   "pref": "横須賀市",
+   "title": "ソレイユの丘について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9413.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9419.html": {
+   "id": "b66af70c07",
+   "pref": "横須賀市",
+   "title": "「よこすか海岸通り」の歩道利用について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9419.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9410.html": {
+   "id": "c973274c70",
+   "pref": "横須賀市",
+   "title": "浦賀の開発について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9410.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9416.html": {
+   "id": "33d185235d",
+   "pref": "横須賀市",
+   "title": "平和中央公園について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9416.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9408.html": {
+   "id": "db3415dbc5",
+   "pref": "横須賀市",
+   "title": "くりはま花の国ナガミヒナゲシについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9408.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9411.html": {
+   "id": "de042e464d",
+   "pref": "横須賀市",
+   "title": "水道料金・下水道使用料の改定と浦賀地区再開発について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9411.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9414.html": {
+   "id": "beb78442f9",
+   "pref": "横須賀市",
+   "title": "狂犬病ワクチン注射登録について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9414.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9417.html": {
+   "id": "29629acb45",
+   "pref": "横須賀市",
+   "title": "青少年会館の有効活用について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9417.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9420.html": {
+   "id": "90f207bee5",
+   "pref": "横須賀市",
+   "title": "ごみ・資源物回収の集積所について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9420.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9422.html": {
+   "id": "265c9d5921",
+   "pref": "横須賀市",
+   "title": "「YYのりものフェスタ2026」について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9422.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9425.html": {
+   "id": "46157db797",
+   "pref": "横須賀市",
+   "title": "久里浜行政センター前の歩道の雑草について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9425.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9429.html": {
+   "id": "7e34f62082",
+   "pref": "横須賀市",
+   "title": "馬堀海岸遊歩道の清掃について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9429.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9437.html": {
+   "id": "5050702c78",
+   "pref": "横須賀市",
+   "title": "久里浜コミュニティセンターの調理室の備品について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9437.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9423.html": {
+   "id": "eed989e4f8",
+   "pref": "横須賀市",
+   "title": "浦賀中学校へ通じる道路のガードの設置について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9423.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9426.html": {
+   "id": "aac39fcf03",
+   "pref": "横須賀市",
+   "title": "街路樹の剪定について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9426.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9430.html": {
+   "id": "305c14cf8d",
+   "pref": "横須賀市",
+   "title": "日本ユニセフ協会への個人住民税の寄付金税額控除について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9430.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9431.html": {
+   "id": "815c2fea5b",
+   "pref": "横須賀市",
+   "title": "水道料金・下水道使用料の支払い方法について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9431.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9435.html": {
+   "id": "8e8252823f",
+   "pref": "横須賀市",
+   "title": "市民病院の患者対応への意見について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9435.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9438.html": {
+   "id": "520d61d969",
+   "pref": "横須賀市",
+   "title": "サブアリーナプールの利用について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9438.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9424.html": {
+   "id": "e106f9d015",
+   "pref": "横須賀市",
+   "title": "水道料金・下水道使用料の改定について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9424.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9427.html": {
+   "id": "22e2ca7e59",
+   "pref": "横須賀市",
+   "title": "スマートインターチェンジの整備について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9427.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9428.html": {
+   "id": "dfb8bb529c",
+   "pref": "横須賀市",
+   "title": "市・県民税の納税通知書について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9428.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9432.html": {
+   "id": "69bd3dc0fd",
+   "pref": "横須賀市",
+   "title": "敷地内に侵入する猫の対策について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9432.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9434.html": {
+   "id": "21a250875b",
+   "pref": "横須賀市",
+   "title": "隣接地の樹木の越境について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9434.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9436.html": {
+   "id": "c521c8c1a6",
+   "pref": "横須賀市",
+   "title": "田浦地域のソーラーパネルについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9436.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9439.html": {
+   "id": "fd7ebf7b89",
+   "pref": "横須賀市",
+   "title": "日産自動車追浜工場の跡地について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9439.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9440.html": {
+   "id": "8b2bd7d665",
+   "pref": "横須賀市",
+   "title": "美しい街並み作りについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9440.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9443.html": {
+   "id": "9d5952689a",
+   "pref": "横須賀市",
+   "title": "市営温水プールの料金改定や駐車料金などについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9443.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9445.html": {
+   "id": "3b048df4f7",
+   "pref": "横須賀市",
+   "title": "まちかど里親制度について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9445.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9448.html": {
+   "id": "3fc02ff11b",
+   "pref": "横須賀市",
+   "title": "不登校の子ども達への進路情報の提供について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9448.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9441.html": {
+   "id": "b1c38a274b",
+   "pref": "横須賀市",
+   "title": "公園における受動喫煙対策の推進について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9441.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9442.html": {
+   "id": "23e7277704",
+   "pref": "横須賀市",
+   "title": "国際交流の拠点について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9442.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9446.html": {
+   "id": "468b9190af",
+   "pref": "横須賀市",
+   "title": "佐島の丘プール改修工事の不具合について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9446.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9444.html": {
+   "id": "0b86099c29",
+   "pref": "横須賀市",
+   "title": "高齢者世帯へのエアコン購入補助について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9444.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9449.html": {
+   "id": "b5b3e5da15",
+   "pref": "横須賀市",
+   "title": "市有地花壇の撤去など環境整備について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9449.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9447.html": {
+   "id": "ab29204205",
+   "pref": "横須賀市",
+   "title": "子育て世帯への支援や環境整備について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9447.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9456.html": {
+   "id": "48ab69d956",
+   "pref": "横須賀市",
+   "title": "障害福祉サービスの利用について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9456.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9450.html": {
+   "id": "848bfe98a5",
+   "pref": "横須賀市",
+   "title": "歩道の手すり設置や店舗の誘致について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9450.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9453.html": {
+   "id": "13f24c7416",
+   "pref": "横須賀市",
+   "title": "衣笠青少年の家跡地の売却と子どもの居場所について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9453.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9452.html": {
+   "id": "d5c166b8a7",
+   "pref": "横須賀市",
+   "title": "子育て世帯が過ごしやすいまちづくりについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9452.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9455.html": {
+   "id": "dd884d3d11",
+   "pref": "横須賀市",
+   "title": "京急田浦駅周辺の喫煙及び受動喫煙対策について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9455.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9451.html": {
+   "id": "819d326a1d",
+   "pref": "横須賀市",
+   "title": "「二十歳のつどい」の会場について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9451.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9454.html": {
+   "id": "e5136df264",
+   "pref": "横須賀市",
+   "title": "保育料の算定について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9454.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9457.html": {
+   "id": "5882010029",
+   "pref": "横須賀市",
+   "title": "市道に越境する民有地法面の樹木の対応について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9457.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9461.html": {
+   "id": "bb9675c15b",
+   "pref": "横須賀市",
+   "title": "カラス対策などについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9461.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9462.html": {
+   "id": "e851a92ef5",
+   "pref": "横須賀市",
+   "title": "危険木や斜面に関する現地確認や安全対策の要望について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9462.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9464.html": {
+   "id": "5a58db4635",
+   "pref": "横須賀市",
+   "title": "市営住宅入居のしおりなどについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9464.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9465.html": {
+   "id": "23edc3fbc4",
+   "pref": "横須賀市",
+   "title": "イノシシ被害について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9465.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9467.html": {
+   "id": "df7739f61f",
+   "pref": "横須賀市",
+   "title": "ごみ集積所の問題について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9467.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9471.html": {
+   "id": "ca6c3a5cee",
+   "pref": "横須賀市",
+   "title": "学童保育の定員不足と低学年の受け入れについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9471.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9459.html": {
+   "id": "26709b8926",
+   "pref": "横須賀市",
+   "title": "道の駅の設置について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9459.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9463.html": {
+   "id": "3116bbfd51",
+   "pref": "横須賀市",
+   "title": "中学校へのAI英語学習の導入について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9463.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9466.html": {
+   "id": "a450aff069",
+   "pref": "横須賀市",
+   "title": "総合福祉会館の共有スペースの使用について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9466.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9473.html": {
+   "id": "1b7568d09c",
+   "pref": "横須賀市",
+   "title": "浦賀隧道の側溝の清掃実施について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9473.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9458.html": {
+   "id": "0dcc58cd26",
+   "pref": "横須賀市",
+   "title": "花火大会の警備要望について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9458.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9460.html": {
+   "id": "9839e57cdd",
+   "pref": "横須賀市",
+   "title": "地元出身のピアノデュオへの祝意と大使制度について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9460.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9468.html": {
+   "id": "82bf509aa7",
+   "pref": "横須賀市",
+   "title": "三春コミュニティセンター屋外広場の遊具設置について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9468.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9469.html": {
+   "id": "50fc0ea8a4",
+   "pref": "横須賀市",
+   "title": "災害情報のスピード感のある発信について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9469.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9470.html": {
+   "id": "206e05e8bc",
+   "pref": "横須賀市",
+   "title": "都市公園における禁煙ガイドラインについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9470.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9472.html": {
+   "id": "36b3c2110f",
+   "pref": "横須賀市",
+   "title": "台風25号の被害箇所の可視化と今後の防災への活用について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9472.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9474.html": {
+   "id": "8f7f19505a",
+   "pref": "横須賀市",
+   "title": "市有地からの蔦や枝の越境及び担当部署の対応について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9474.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9477.html": {
+   "id": "d5aa2c463a",
+   "pref": "横須賀市",
+   "title": "観光事業及びeスポーツの推進について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9477.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9478.html": {
+   "id": "385f2fe984",
+   "pref": "横須賀市",
+   "title": "公共施設の利用及び設備について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9478.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9483.html": {
+   "id": "f0e651f085",
+   "pref": "横須賀市",
+   "title": "市役所のイメージアップについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9483.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9481.html": {
+   "id": "57edabdd06",
+   "pref": "横須賀市",
+   "title": "高齢者の免許返納後の移動手段について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9481.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9475.html": {
+   "id": "816160869f",
+   "pref": "横須賀市",
+   "title": "すこやかんの清掃スタッフについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9475.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9479.html": {
+   "id": "fdec27394f",
+   "pref": "横須賀市",
+   "title": "総合福祉会館と市民活動サポートセンターについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9479.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9480.html": {
+   "id": "872c2032aa",
+   "pref": "横須賀市",
+   "title": "ごみの不法投棄について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9480.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9482.html": {
+   "id": "b2f74d072b",
+   "pref": "横須賀市",
+   "title": "高齢難聴者補聴器購入助成の要件について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9482.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9484.html": {
+   "id": "0db7c2a93d",
+   "pref": "横須賀市",
+   "title": "賃貸住宅に住む子育て世帯への住宅支援について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9484.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9476.html": {
+   "id": "6ec66322f9",
+   "pref": "横須賀市",
+   "title": "湘南鷹取5丁目プール公園の跡地利用について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9476.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9488.html": {
+   "id": "087b1bc0f2",
+   "pref": "横須賀市",
+   "title": "横須賀の街づくりについて",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9488.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9490.html": {
+   "id": "2f6a990cb0",
+   "pref": "横須賀市",
+   "title": "市営住宅の衛生被害及び住民の安否の相談について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9490.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9492.html": {
+   "id": "1a58135f15",
+   "pref": "横須賀市",
+   "title": "中学校の休日利用者の喫煙について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9492.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9494.html": {
+   "id": "bf7e8609ce",
+   "pref": "横須賀市",
+   "title": "救急医療体制の適正化について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9494.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9487.html": {
+   "id": "bf8b45d3bc",
+   "pref": "横須賀市",
+   "title": "介護保険課の対応について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9487.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9491.html": {
+   "id": "cb9c8ec262",
+   "pref": "横須賀市",
+   "title": "路上へのごみ等の放置について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9491.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.yokosuka.kanagawa.jp/voicebank/9485.html": {
+   "id": "0965a5c206",
+   "pref": "横須賀市",
+   "title": "小学校の卓球台の破損について",
+   "url": "https://www.city.yokosuka.kanagawa.jp/voicebank/9485.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
   },
   "https://www.city.yokosuka.kanagawa.jp/1210/cof/451.html": {
    "id": "f8af1570b9",
@@ -43034,7 +44579,7 @@
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046101.html",
    "start": "2026-12-10",
    "deadline": "2027-01-15",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-10"
   },
   "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046094.html#6c2fc40a6f": {
@@ -43044,7 +44589,7 @@
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046094.html",
    "start": "2026-12-07",
    "deadline": "2027-01-08",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-07"
   },
   "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046102.html#59fce30858": {
@@ -43054,7 +44599,7 @@
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046102.html",
    "start": "2026-12-10",
    "deadline": "2027-01-15",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-10"
   },
   "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046091.html#2d3fcbaa75": {
@@ -43064,7 +44609,7 @@
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046091.html",
    "start": "2026-12-01",
    "deadline": "2027-01-05",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-01"
   },
   "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046065.html#a9700ae5e7": {
@@ -43074,7 +44619,7 @@
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046065.html",
    "start": "2026-12-10",
    "deadline": "2027-01-15",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-10"
   },
   "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046063.html#fad3543253": {
@@ -43084,7 +44629,7 @@
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046063.html",
    "start": "2026-12-14",
    "deadline": "2027-01-18",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-14"
   },
   "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046060.html#5bb25c02cb": {
@@ -43094,7 +44639,7 @@
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046060.html",
    "start": "2026-12-01",
    "deadline": "2027-01-05",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-01"
   },
   "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046043.html#88bff19c6b": {
@@ -43104,7 +44649,7 @@
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046043.html",
    "start": "2026-12-01",
    "deadline": "2027-01-05",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-01"
   },
   "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046130.html#5e3add12c5": {
@@ -43114,7 +44659,7 @@
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046130.html",
    "start": "2026-12-01",
    "deadline": "2027-01-05",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-01"
   },
   "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046008.html#ad54483873": {
@@ -43124,7 +44669,7 @@
    "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046008.html",
    "start": "2026-12-14",
    "deadline": "2027-01-22",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-14"
   },
   "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1046101.html": {
@@ -43455,6 +45000,108 @@
     "contact": "土木部 総務交通室\n〒565-0855 大阪府吹田市佐竹台1丁目6番3号 (総合防災センター(DRC Suita) 7階)\n電話番号:\n【交通】(開発協議・仮ナンバー等) 06-6155-3531\n【交通】(市営自転車駐車場等) 06-6872-6136\n【交通】(シェアサイクル関係) 06-6872-6136\n【総務】 06-6872-1651\nファクス番号:06-6872-1652"
    }
   },
+  "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1045785.html": {
+   "id": "f7d2b071e9",
+   "pref": "吹田市",
+   "title": "令和8年度 吹田市開発事業の手続等に関する条例施行規則及び同施行基準の一部改正の骨子案に対する意見募集について",
+   "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1045785.html",
+   "start": "2026-11-02",
+   "deadline": "2026-12-01",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "detail": {
+    "files": [
+     {
+      "name": "吹田市開発事業の手続等に関する条例施行規則及び同施行基準の一部改正の骨子案",
+      "url": "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/045/785/kosshian.pdf"
+     },
+     {
+      "name": "吹田市開発事業の手続等に関する条例施行規則（現行）",
+      "url": "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/045/785/sekokisoku.pdf"
+     },
+     {
+      "name": "吹田市開発事業の手続等に関する条例施行基準（現行）",
+      "url": "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/045/785/sekokijun.pdf"
+     },
+     {
+      "name": "意見提出用紙",
+      "url": "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/045/785/teishutuyoshi.pdf"
+     },
+     {
+      "name": "意見提出用紙",
+      "url": "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/045/785/teishyutuyoshi.doc"
+     }
+    ],
+    "howto": "意見提出できる人",
+    "contact": "都市計画部 開発審査室\n〒564-8550 大阪府吹田市泉町1丁目3番40号 (低層棟2階 213番窓口)\n電話番号:\n【開発条例】 06-6384-1974\n【開発許可】 06-6384-1975\n【建築許認可】 06-6384-1972\n【建築審査】 06-6384-1984\n【監察】 06-6384-1994"
+   }
+  },
+  "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1045358.html": {
+   "id": "744987633b",
+   "pref": "吹田市",
+   "title": "吹田市バリアフリー推進構想(素案)",
+   "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1045358.html",
+   "start": "2026-09-24",
+   "deadline": "2026-10-23",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "detail": {
+    "files": [
+     {
+      "name": "吹田市バリアフリー推進構想（素案）",
+      "url": "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/045/358/suitabarrierfree.pdf"
+     },
+     {
+      "name": "1.意見提出用紙",
+      "url": "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/045/358/ikensho.doc"
+     },
+     {
+      "name": "2.意見提出用紙",
+      "url": "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/045/358/ikensho.pdf"
+     }
+    ],
+    "howto": "意見提出できる人",
+    "contact": "土木部 総務交通室\n〒565-0855 大阪府吹田市佐竹台1丁目6番3号 (総合防災センター(DRC Suita) 7階)\n電話番号:\n【交通】(開発協議・仮ナンバー等) 06-6155-3531\n【交通】(市営自転車駐車場等) 06-6872-6136\n【交通】(シェアサイクル関係) 06-6872-6136\n【総務】 06-6872-1651\nファクス番号:06-6872-1652"
+   }
+  },
+  "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1045347.html": {
+   "id": "e363c8c189",
+   "pref": "吹田市",
+   "title": "外郭団体のあり方に関する指針の一部改正の骨子案に対する意見募集について",
+   "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1045347.html",
+   "start": "2026-09-25",
+   "deadline": "2026-10-26",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "detail": {
+    "files": [
+     {
+      "name": "外郭団体のあり方に関する指針の一部改正の骨子案",
+      "url": "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/045/347/kossiann.pdf"
+     },
+     {
+      "name": "意見提出用紙",
+      "url": "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/045/347/wordkojinjyouhou.doc"
+     },
+     {
+      "name": "意見提出用紙",
+      "url": "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/045/347/PDFkosinnjyouhounasi.pdf"
+     }
+    ],
+    "howto": "意見提出できる人",
+    "contact": "行政経営部 企画財政室\n〒564-8550 大阪府吹田市泉町1丁目3番40号(高層棟5階 502番窓口)\n電話番号:\n【企画調整・庶務グループ】 06-6384-1632\n【実施計画・財政グループ】 06-6384-1287\n【行政改革・管理グループ】 06-6384-1743\nファクス番号:06-6368-7343\nお問い合わせは専用フォームをご利用ください。"
+   }
+  },
+  "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1045455.html": {
+   "id": "a40f3b2fe9",
+   "pref": "吹田市",
+   "title": "吹田市火災予防条例の一部改正の骨子案",
+   "url": "https://www.city.suita.osaka.jp/shisei/1018939/1018943/1042104/1045455.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
   "https://www.city.takatsuki.osaka.jp/site/public-comment/187935.html": {
    "id": "4f007de5cf",
    "pref": "高槻市",
@@ -43754,7 +45401,7 @@
    "url": "https://www.city.takatsuki.osaka.jp/site/public-comment/184439.html",
    "start": "2026-12-09",
    "deadline": "2027-01-08",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "first_seen": "2026-12-09",
    "detail": {
     "files": [
@@ -43781,6 +45428,71 @@
     ],
     "howto": "住所及び氏名(団体の場合は、所在地、団体名及び代表者名。以下同じ。)を記入し、令和9年1月8日(金曜日)までに、長寿介護課に持参するか、郵送、ファクスまたは市ホームページの簡易電子申込によりご提出ください。\n郵送(当日消印有効)または持参\n意見提出用紙 (PDF:28KB)\n意見提出用紙 (EXCEL:32KB)\n〒569-8501(住所不要)\n高槻市長寿介護課宛て(市役所本館1階7番)\nファクス\nファクス 072‐674‐7183\n高槻市健康福祉部長寿介護課宛て\nホームページ\n簡易電子申込のページへ<外部リンク>\n閲覧場所",
     "contact": ""
+   }
+  },
+  "https://www.city.takatsuki.osaka.jp/life/5/52/": {
+   "id": "5584644c83",
+   "pref": "高槻市",
+   "title": "国民保護・危機事案",
+   "url": "https://www.city.takatsuki.osaka.jp/life/5/52/",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.takatsuki.osaka.jp/life/9/96/": {
+   "id": "71cb805f0d",
+   "pref": "高槻市",
+   "title": "計画・審議会",
+   "url": "https://www.city.takatsuki.osaka.jp/life/9/96/",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.hirakata.osaka.jp/category/6-10-0-0-0-0-0-0-0-0.html": {
+   "id": "02c2ce53d2",
+   "pref": "枚方市",
+   "title": "情報公開・条例",
+   "url": "https://www.city.hirakata.osaka.jp/category/6-10-0-0-0-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.hirakata.osaka.jp/category/6-16-0-0-0-0-0-0-0-0.html": {
+   "id": "b2e6eeadda",
+   "pref": "枚方市",
+   "title": "市役所・施設案内",
+   "url": "https://www.city.hirakata.osaka.jp/category/6-16-0-0-0-0-0-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.hirakata.osaka.jp/category/6-16-0-0-0.html": {
+   "id": "d6342deeb9",
+   "pref": "枚方市",
+   "title": "市役所・施設案内",
+   "url": "https://www.city.hirakata.osaka.jp/category/6-16-0-0-0.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.hirakata.osaka.jp/0000032072.html": {
+   "id": "7dd56c9f33",
+   "pref": "枚方市",
+   "title": "パブリックコメント一覧表",
+   "url": "https://www.city.hirakata.osaka.jp/0000032072.html",
+   "start": "2026-12-23",
+   "deadline": "2027-02-22",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "detail": {
+    "files": [],
+    "howto": "",
+    "contact": "「枚方市立小中学校における働き方改革推進プラン(素案)」(別ウインドウで開く)\n令和8年12月23日\n~令和9年2月22日\n教職員課\n050-7105-8040(直通)\n実施予定のパブリックコメント\n現在、実施予定の案件はありません。\n※ 各案件の資料(予定案件を除く)は、担当部署及び市役所別館6階行政資料コーナーでもご覧いただけます。案件についてのお問い合わせは、担当部署にお願いします。"
    }
   },
   "https://www.city.hirakata.osaka.jp/0000054733.html#8c6ca42759": {
@@ -43868,6 +45580,16 @@
    "deadline": null,
    "checked": "2026-12-30",
    "first_seen": "2026-11-30"
+  },
+  "https://www.city.neyagawa.osaka.jp/site/privacy.html": {
+   "id": "5b4b938f99",
+   "pref": "寝屋川市",
+   "title": "個人情報の取り扱いについて",
+   "url": "https://www.city.neyagawa.osaka.jp/site/privacy.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
   },
   "https://www.city.neyagawa.osaka.jp/organization_list/keieikikaku/kikakunika/public_comment/1379644998426.html": {
    "id": "35da45066b",
@@ -45542,6 +47264,89 @@
     "contact": ""
    }
   },
+  "https://www.city.nara.lg.jp/site/ikenboshu/280072.html": {
+   "id": "9a813606be",
+   "pref": "奈良市",
+   "title": "奈良市水道水源保護条例(案)に対する意見募集",
+   "url": "https://www.city.nara.lg.jp/site/ikenboshu/280072.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.city.nara.lg.jp/site/ikenboshu/list507-1485.html": {
+   "id": "d57644db73",
+   "pref": "奈良市",
+   "title": "意見募集の指針",
+   "url": "https://www.city.nara.lg.jp/site/ikenboshu/list507-1485.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.city.nara.lg.jp/site/gigaschool/": {
+   "id": "6d0989524e",
+   "pref": "奈良市",
+   "title": "奈良市版GIGAスクール構想",
+   "url": "https://www.city.nara.lg.jp/site/gigaschool/",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.nara.lg.jp/life/7/50/": {
+   "id": "53f31b25e9",
+   "pref": "奈良市",
+   "title": "条例・規則",
+   "url": "https://www.city.nara.lg.jp/life/7/50/",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.nara.lg.jp/site/userguide/56052.html": {
+   "id": "fe1a486269",
+   "pref": "奈良市",
+   "title": "個人情報の取り扱いについて",
+   "url": "https://www.city.nara.lg.jp/site/userguide/56052.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.nara.lg.jp/site/shisetsu/8327.html": {
+   "id": "a42f061115",
+   "pref": "奈良市",
+   "title": "市庁舎フロア案内",
+   "url": "https://www.city.nara.lg.jp/site/shisetsu/8327.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.nara.lg.jp/site/ikenboshu/list507.html": {
+   "id": "3dcd780908",
+   "pref": "奈良市",
+   "title": "意見募集の指針",
+   "url": "https://www.city.nara.lg.jp/site/ikenboshu/list507.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "list": true
+  },
+  "https://www.city.nara.lg.jp/site/ikenboshu/4619.html": {
+   "id": "5b0f25c7c6",
+   "pref": "奈良市",
+   "title": "パブリックコメント手続に関する指針",
+   "url": "https://www.city.nara.lg.jp/site/ikenboshu/4619.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
   "https://www.city.wakayama.wakayama.jp/shisei/koucho_iken/index.html": {
    "id": "9f9c95786a",
    "pref": "和歌山市",
@@ -46370,6 +48175,46 @@
    "deadline": null,
    "checked": "2026-12-29",
    "first_seen": "2026-12-11"
+  },
+  "https://www.city.kurashiki.okayama.jp/cityinfo/plan/index.html": {
+   "id": "6157243e54",
+   "pref": "倉敷市",
+   "title": "総合計画・施策",
+   "url": "https://www.city.kurashiki.okayama.jp/cityinfo/plan/index.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.kurashiki.okayama.jp/cityinfo/city-plan/index.html": {
+   "id": "5d2aacba0c",
+   "pref": "倉敷市",
+   "title": "建設・都市計画・まちづくり",
+   "url": "https://www.city.kurashiki.okayama.jp/cityinfo/city-plan/index.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.kurashiki.okayama.jp/about/1008316.html": {
+   "id": "7f46b91887",
+   "pref": "倉敷市",
+   "title": "著作権について",
+   "url": "https://www.city.kurashiki.okayama.jp/about/1008316.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.city.kurashiki.okayama.jp/about/1008317.html": {
+   "id": "224ee3fc7e",
+   "pref": "倉敷市",
+   "title": "倉敷市ホームページへのリンク設定について",
+   "url": "https://www.city.kurashiki.okayama.jp/about/1008317.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
   },
   "https://www.city.kure.lg.jp/soshiki/31/bannerbosyu.html": {
    "id": "6510164bb4",
@@ -67798,6 +69643,686 @@
    "pref": "大子町",
    "title": "大子町職員の新型コロナウイルス感染について (8月8日)",
    "url": "https://www.town.daigo.ibaraki.jp/page/page006417.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page006412.html": {
+   "id": "997a43a966",
+   "pref": "大子町",
+   "title": "大子町職員の新型コロナウイルス感染について (8月5日)",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page006412.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page006404.html": {
+   "id": "ebba8935c1",
+   "pref": "大子町",
+   "title": "大子町職員の新型コロナウイルス感染について (8月3日)",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page006404.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page006401.html": {
+   "id": "c19e090f5b",
+   "pref": "大子町",
+   "title": "大子町職員の新型コロナウイルス感染について (8月2日)",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page006401.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page006398.html": {
+   "id": "f00737af1b",
+   "pref": "大子町",
+   "title": "大子町職員の新型コロナウイルス感染について (8月1日)",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page006398.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page006384.html": {
+   "id": "c5dc1946af",
+   "pref": "大子町",
+   "title": "大子町職員の新型コロナウイルス感染について (7月28日)",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page006384.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005641.html": {
+   "id": "79c793501b",
+   "pref": "大子町",
+   "title": "熱中症予防の啓発放送について(大塚製薬連携事業)",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005641.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page006287.html": {
+   "id": "d9f9c0df3d",
+   "pref": "大子町",
+   "title": "【注意喚起】自治体偽サイト出現について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page006287.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page006279.html": {
+   "id": "bc63abff20",
+   "pref": "大子町",
+   "title": "災害時における停電復旧の連携等に関する基本協定の締結について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page006279.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page006166.html": {
+   "id": "72f5df783f",
+   "pref": "大子町",
+   "title": "大子町交流拠点施設基本構想の策定について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page006166.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page006154.html": {
+   "id": "ffcf74f2d5",
+   "pref": "大子町",
+   "title": "大子町職員の新型コロナウイルス感染について (4月5日)",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page006154.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page004670.html": {
+   "id": "38570508e6",
+   "pref": "大子町",
+   "title": "【4/4更新】公共施設や観光施設の利用について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page004670.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page006138.html": {
+   "id": "31b2fea378",
+   "pref": "大子町",
+   "title": "大子町統計書について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page006138.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page006141.html": {
+   "id": "2fab4812ab",
+   "pref": "大子町",
+   "title": "八溝山山頂付近での熊と思われるフンの発見について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page006141.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page006074.html": {
+   "id": "2dbec66226",
+   "pref": "大子町",
+   "title": "大子町職員の新型コロナウイルス感染について (2月20日)",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page006074.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page006050.html": {
+   "id": "f1fb2407e0",
+   "pref": "大子町",
+   "title": "安全衛生優良企業について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page006050.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page006048.html": {
+   "id": "e30786b9c3",
+   "pref": "大子町",
+   "title": "人材確保等支援助成金(テレワークコース)のご案内",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page006048.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page006023.html": {
+   "id": "f84824c521",
+   "pref": "大子町",
+   "title": "フォレスパ大子スタッフの新型コロナウイルス感染について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page006023.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005313.html": {
+   "id": "fb3fa1613d",
+   "pref": "大子町",
+   "title": "騒音規制法・振動規制法",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005313.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005944.html": {
+   "id": "ef615946b9",
+   "pref": "大子町",
+   "title": "一酸化炭素中毒事故の防止について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005944.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005837.html": {
+   "id": "21bdcf8e21",
+   "pref": "大子町",
+   "title": "令和元年東日本台風犠牲者への黙とうについて",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005837.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005822.html": {
+   "id": "37f8f63fc3",
+   "pref": "大子町",
+   "title": "農業に関する支援について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005822.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005851.html": {
+   "id": "3fe46b9bfe",
+   "pref": "大子町",
+   "title": "防災用土のう袋の配布について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005851.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005831.html": {
+   "id": "8c0747f8d2",
+   "pref": "大子町",
+   "title": "令和元年台風19号浸水被害記録展の開催について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005831.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005811.html": {
+   "id": "365fc65347",
+   "pref": "大子町",
+   "title": "防災用土のう袋の配布について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005811.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005740.html": {
+   "id": "20c26167af",
+   "pref": "大子町",
+   "title": "大子町土砂災害・洪水ハザードマップ更新業務に係る公募型プロポーザルの実施について(9月14日一部修正)",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005740.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005705.html": {
+   "id": "703443924d",
+   "pref": "大子町",
+   "title": "新型コロナ流行下での回覧板の取扱いについて",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005705.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005593.html": {
+   "id": "2f919d80a2",
+   "pref": "大子町",
+   "title": "祝日の変更に伴う公共施設の開館状況について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005593.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005587.html": {
+   "id": "8821a0aad2",
+   "pref": "大子町",
+   "title": "「いばらきパートナーシップ宣誓制度」について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005587.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005576.html": {
+   "id": "1d251d5bba",
+   "pref": "大子町",
+   "title": "町長及び副町長の新型コロナワクチン接種について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005576.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005568.html": {
+   "id": "b7b740f127",
+   "pref": "大子町",
+   "title": "就職に役立つ「ハロートレーニング」について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005568.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005542.html": {
+   "id": "d6595f6206",
+   "pref": "大子町",
+   "title": "消火器の薬剤詰め替え等補助金交付について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005542.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005855.html": {
+   "id": "b713179884",
+   "pref": "大子町",
+   "title": "災害時における応急対策業務の応援に関する協定調印式について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005855.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005529.html": {
+   "id": "e7da96b3de",
+   "pref": "大子町",
+   "title": "災害時における応急対策業務の応援に関する協定調印式について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005529.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005854.html": {
+   "id": "03b460ee74",
+   "pref": "大子町",
+   "title": "災害時の電源供給に関する協定調印式について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005854.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005524.html": {
+   "id": "bb24d45299",
+   "pref": "大子町",
+   "title": "災害時の電源供給に関する協定調印式について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005524.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005415.html": {
+   "id": "9673035ec5",
+   "pref": "大子町",
+   "title": "大子町個別施設計画の策定について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005415.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005505.html": {
+   "id": "d700b5fce1",
+   "pref": "大子町",
+   "title": "野生の山菜類及びきのこ類の出荷管理について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005505.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005573.html": {
+   "id": "f54deed084",
+   "pref": "大子町",
+   "title": "第三者行為による被害届について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005573.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005500.html": {
+   "id": "f09d7361e6",
+   "pref": "大子町",
+   "title": "「茨城県災害ボランティア活動支援基金」に係る寄附金の募集開始について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005500.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005850.html": {
+   "id": "8c2e0ff6bf",
+   "pref": "大子町",
+   "title": "避難情報の見直しについて(令和3年5月20日施行)",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005850.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005464.html": {
+   "id": "ff05e4a0dc",
+   "pref": "大子町",
+   "title": "避難情報の見直しについて(令和3年5月20日施行)",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005464.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005440.html": {
+   "id": "a243e395e6",
+   "pref": "大子町",
+   "title": "第4次障がい者基本計画・第7期障がい福祉計画・第3期障がい児福祉計画",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005440.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005377.html": {
+   "id": "9909dc90bf",
+   "pref": "大子町",
+   "title": "茨城県北ロングトレイルのAI観光乗合タクシーの利用について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005377.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005369.html": {
+   "id": "0876a158aa",
+   "pref": "大子町",
+   "title": "第2期大子町まち・ひと・しごと創生総合戦略を策定しました",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005369.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005368.html": {
+   "id": "aa5fcd4915",
+   "pref": "大子町",
+   "title": "大子まちなかビジョンを策定しました",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005368.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005365.html": {
+   "id": "48ba148086",
+   "pref": "大子町",
+   "title": "茨城県北ロングトレイルの駐車場について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005365.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005852.html": {
+   "id": "c61253310d",
+   "pref": "大子町",
+   "title": "大子町と損害保険ジャパン株式会社との地方創生に関する包括連携協定調印式について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005852.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005344.html": {
+   "id": "1087404fbf",
+   "pref": "大子町",
+   "title": "大子町と損害保険ジャパン株式会社との地方創生に関する包括連携協定調印式について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005344.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005341.html": {
+   "id": "b7b3159d77",
+   "pref": "大子町",
+   "title": "「LINE」におけるデータ管理について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005341.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005333.html": {
+   "id": "62c8612e15",
+   "pref": "大子町",
+   "title": "在留資格特定技能について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005333.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005323.html": {
+   "id": "33091a2c66",
+   "pref": "大子町",
+   "title": "大子町と東日本旅客鉄道株式会社水戸支社との 地域活性化連携協定締結について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005323.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005288.html": {
+   "id": "84d6c57668",
+   "pref": "大子町",
+   "title": "山火事の予防について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005288.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005853.html": {
+   "id": "3943e6ed6c",
+   "pref": "大子町",
+   "title": "災害時における災害し尿等の収集運搬の協力に関する協定調印式について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005853.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005426.html": {
+   "id": "1e000b8faa",
+   "pref": "大子町",
+   "title": "災害時における災害し尿等の収集運搬の協力に関する協定調印式について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005426.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005079.html": {
+   "id": "fb2603d145",
+   "pref": "大子町",
+   "title": "防災士資格取得補助金制度の創設について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005079.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005008.html": {
+   "id": "141cf74abc",
+   "pref": "大子町",
+   "title": "エキストラボランティア募集について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005008.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page004995.html": {
+   "id": "de47a4b67d",
+   "pref": "大子町",
+   "title": "ブロック塀の安全対策について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page004995.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page004994.html": {
+   "id": "113fb01024",
+   "pref": "大子町",
+   "title": "木造住宅耐震診断士について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page004994.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page006392.html": {
+   "id": "32f1ef9ca0",
+   "pref": "大子町",
+   "title": "エアゾール式簡易消火具における不具合の発生について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page006392.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page009034.html": {
+   "id": "b19cb49ea2",
+   "pref": "大子町",
+   "title": "令和9年度 放課後児童クラブ利用のお知らせ",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page009034.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page008485.html": {
+   "id": "f387dd54dd",
+   "pref": "大子町",
+   "title": "令和8年度 放課後児童クラブ利用のお知らせ",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page008485.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page005749.html": {
+   "id": "30f672e2ab",
+   "pref": "大子町",
+   "title": "令和8年度 集団健診・各種がん検診のご案内",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page005749.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page004982.html": {
+   "id": "596c253be9",
+   "pref": "大子町",
+   "title": "違反対象物について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page004982.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page004647.html": {
+   "id": "cdb1a798f9",
+   "pref": "大子町",
+   "title": "消毒用アルコールの安全な取扱いについて",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page004647.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page004507.html": {
+   "id": "60925602e9",
+   "pref": "大子町",
+   "title": "ガソリンを携行缶で購入する際の「本人確認等」について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page004507.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page006772.html": {
+   "id": "192ddb8b42",
+   "pref": "大子町",
+   "title": "工事発注に係る提出書類様式について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page006772.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page001635.html": {
+   "id": "0550022beb",
+   "pref": "大子町",
+   "title": "控除について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page001635.html",
+   "start": null,
+   "deadline": null,
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  "https://www.town.daigo.ibaraki.jp/page/page006700.html": {
+   "id": "675028f066",
+   "pref": "大子町",
+   "title": "「袋田の滝 トンネル改修プロジェクト」目標額達成について",
+   "url": "https://www.town.daigo.ibaraki.jp/page/page006700.html",
    "start": null,
    "deadline": null,
    "checked": "2026-12-30",
